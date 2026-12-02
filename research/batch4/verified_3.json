@@ -1,0 +1,208 @@
+[
+ {
+  "entry_id": 584,
+  "address": "Bożego Ciała 26",
+  "text": "Kościół ufundował około 1340 r. król Kazimierz Wielki jako świątynię parafialną miasta Kazimierza. [1] Budową kierował warsztat budowlany prowadzony przez rodzinę Czipserów: mistrz Piotr ukończył prezbiterium w 1387 r., a dwa lata później wykonał filary dzielące nawy. [1] W 1405 r. król Władysław Jagiełło i biskup Piotr Wysz osadzili przy kościele kanoników regularnych laterańskich z Kłodzka, którzy w 1412 r. objęli parafię. [1] Po pożarze z 1556 r. odbudowano wieżę, którą w drugim dwudziestoleciu XVII w., za prepozyta Marcina Kłoczyńskiego, podwyższono i nakryto hełmem; od 1899 r. aż do I wojny światowej kościół z przerwami remontowano, a pracami kierował architekt Karol Knaus. [1] Jest to gotycka, trójnawowa bazylika z cegły, w której ściany korpusu wpleciono romboidalne wzory z zendrówki. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 72",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=72"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 73",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=73"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_Bo%C5%BCego_Cia%C5%82a_w_Krakowie",
+  "notes": "Only source: Katalog Zabytków Sztuki IV cz. 4, entry 'Kościół par. p.w. Bożego Ciała', Historia (book pp. 44–45 = PDF scans 72–73). The volume has no year in the OCR, so the title omits it (library_search prints '(None)'). Wikipedia not used as a source. The Katalog says the tower was raised 'w drugim dwudziestoleciu w. XVII' under Kłoczyński (prepozyt 1612–44); text says 'first half of the 17th c.' Verifier: tower dating now uses the Katalog's wording 'w drugim dwudziestoleciu XVII w.'.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Tower: 'w pierwszej połowie XVII w.' -> 'w drugim dwudziestoleciu XVII w.' (the Katalog's own wording, scan 72).",
+    "Removed 'nowego' (miasta Kazimierza): not on the page.",
+    "'warsztat murarzy z rodziny Czipserów' -> 'warsztat budowlany prowadzony przez rodzinę Czipserów' (page: 'strzecha budowlana kierowana przez rodzinę Czipserów').",
+    "Removed the gloss 'ciemnej, zeszklonej cegły' for zendrówka (not on scan 73); patterns are on the korpus, said so.",
+    "Text had 6 sentences: merged the tower and Knaus sentences (both [1]); rephrased the Knaus clause to avoid a near-verbatim run from the Katalog."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=72",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=73"
+   ]
+  }
+ },
+ {
+  "entry_id": 2685,
+  "address": "Krakowska 48",
+  "text": "W 1688 r. biskup krakowski Jan Małachowski zezwolił na założenie klasztoru w Krakowie trynitarzom, którzy przybyli ze Lwowa; był to zakon powołany do wykupywania chrześcijańskich jeńców z niewoli. [1] Zakonnicy urządzili najpierw, w 1689 r., kaplicę w kamienicy na Kazimierzu podarowanej przez starostę oświęcimskiego Józefa Adama Lubowieckiego. [1] Kamień węgielny pod kościół, fundowany przez wojewodzinę inflancką Helenę z Potockich Morsztynową, poświęcono w 1741 r., lecz już w 1743 r. budowę przerwano z braku pieniędzy. [1] Obecną późnobarokową świątynię wzniesiono w latach 1752–1758 pod kierunkiem kazimierskiego majstra murarskiego Jakuba Kłapińskiego, a w 1758 r. została konsekrowana. [1,2] Gdy w 1796 r. trynitarze wymarli, w kościele urządzono magazyn wojskowy, a w 1812 r. świątynię razem z klasztorem przejęli bonifratrzy. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 84",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=84"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 85",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=85"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tej_Tr%C3%B3jcy_w_Krakowie_(ul._Krakowska)",
+  "notes": "Katalog IV cz. 5, entry 'Kościół p.w. św. Trójcy i klasztor bonifratrów', Historia (pp. 66–67 = scans 84–85). GEZ dating 1688 = the bishop's permission. The Katalog's sentence on the design (Franciszek Placidi, 'najpewniej') left out as uncertain. Wikipedia not used.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Last sentence rephrased: 'Po wymarciu trynitarzy w 1796 r. kościół zamieniono na magazyn wojskowy' copied the Katalog verbatim (copyright)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=84",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=85"
+   ]
+  }
+ },
+ {
+  "entry_id": 4719,
+  "address": "Skałeczna 15-16",
+  "text": "Pierwszy kościół na Skałce, romański, powstał zapewne w XI w. i według przekazu Jana Długosza miał kształt wysokiej rotundy; w XIV w., również według Długosza, Kazimierz Wielki ufundował tu kościół gotycki. [1] Od 1472 r. świątynia należy do paulinów, których Jan Długosz sprowadził z Jasnej Góry, aby szerzyli kult św. Stanisława. [1] Grożący zawaleniem stary kościół rozebrano w 1733 r., a obecny, późnobarokowy, zbudowano w latach 1733–1742; zaprojektował go Antoni Gerhard Müntzer z Brzegu, budowę dokończył Antoni Solari z Warszawy, a konsekracja odbyła się w 1751 r. [1,2] W latach 1876–1880, z inicjatywy Józefa Łepkowskiego, kryptę przebudowano tak, by służyła za miejsce pochówku zasłużonych. [2] Do 1923 r. kościół był parafialny, potem parafię przeniesiono do kościoła Bożego Ciała. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 19",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=19"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 20",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=20"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_i_%C5%9Bw._Stanis%C5%82awa_Biskupa_w_Krakowie",
+  "notes": "Katalog IV cz. 5, entry 'Kościół p.w. Michała Archanioła i św. Stanisława bpa oraz klasztor paulinów na Skałce', A. Kościół, Historia (pp. 1–2 = scans 19–20; scan 20's running head is OCR'd as '9'). The Katalog gives the address as ul. Skałeczna 15. 'Od 1472 należy do paulinów' is present tense as the Katalog (1994) describes it. Wikipedia not used.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Text had 6 sentences: merged the first two (both [1]).",
+    "Rephrased two near-verbatim Katalog runs ('według planów architekta Antoniego Gerharda Müntzera z Brzegu'; 'przebudowano kryptę z przeznaczeniem na groby ... zasłużonych')."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=19",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=20"
+   ]
+  }
+ },
+ {
+  "entry_id": 4718,
+  "address": "Skałeczna 12-14",
+  "text": "Zgromadzenie sióstr augustianek powołał w Polsce w 1565 r. prowincjał augustianów o. Szymon Mniszek, a zatwierdzono je w 1583 r. [1] Siostry mieszkały początkowo w drewnianym domu przy ul. Piekarskiej, podarowanym im w 1581 r.; budowę klasztoru w obecnym miejscu rozpoczęto około 1586 r. i ukończono w 1633 r. [1] Podczas najazdu szwedzkiego w latach 1655–1656 klasztor zrabowano i spalono, a odbudowa trwała do około 1665 r. [1] W 1727 r. zakonnice otrzymały od augustianów kaplicę św. Moniki, zwaną Węgierską, przy kościele św. Katarzyny, a w 1728 r. połączono ją z klasztorem gankiem nad ul. Skałeczną. [1,2] W latach 1893–1897 główny budynek klasztorny przebudowano i nadbudowano o drugie piętro, a w latach 1935–1937 przekształcono jego fasadę od ulicy. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 108",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 109",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   }
+  ],
+  "wikipedia": null,
+  "notes": "Katalog IV cz. 5, entry 'Klasztor Zgromadzenia Sióstr św. Augustyna (augustianek)', Historia + I. Główny budynek (pp. 90–91 = scans 108–109); the Katalog gives the address as ul. Skałeczna 12. The donor of the Piekarska house (Wawrzyniec Justimonti) left out to keep it short.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'rozpoczęły/ukończyły' (the sisters) -> impersonal 'rozpoczęto/ukończono' as on scan 108.",
+    "Removed 'krytym' (ganek): the cited pages 108–109 do not describe the walkway as covered."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   ]
+  }
+ },
+ {
+  "entry_id": 4717,
+  "address": "Skałeczna 10",
+  "text": "Budynek wzniósł w latach 1906–1908 budowniczy Władysław Kaczmarski jako szkołę klasztorną sióstr augustianek, staraniem przełożonej Weroniki Sikora i z funduszy zgromadzenia. [3] Siostry korzystały z niego do 1914 r. [3] To dwupiętrowy gmach z cegły, z wejściem w lekko wysuniętej środkowej części zwieńczonej schodkowym szczytem i z fryzem arkadkowym biegnącym wokół całego budynku. [3] W latach 60. XX w. połączono go z głównym budynkiem klasztoru piętrowym łącznikiem z bramą wjazdową. [2] W czasie opracowywania Katalogu Zabytków (wydanego w 1994 r.) budynek dzierżawił Wydział Farmacji Akademii Medycznej. [1,3]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 108",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 109",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 111",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=111"
+   }
+  ],
+  "wikipedia": null,
+  "notes": "Katalog IV cz. 5, Klasztor augustianek, part V 'Budynek dawnej szkoły klasztornej (ul. Skałeczna nr 10)' (p. 93 = scan 111) plus the site description (scan 108: now Zakłady Farmakognozji i Chemii Farmaceutycznej AM) and the 1960s connecting building (scan 109).",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'z inicjatywy przełożonej Weroniki Sikora' (5-word run from the Katalog) -> 'staraniem przełożonej Weroniki Sikora'."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=111"
+   ]
+  }
+ },
+ {
+  "entry_id": 4720,
+  "address": "Skałeczna 16",
+  "skipped": "Katalog IV cz. 5 mentions 'posesja przy ul. Skałecznej nr 16' only as a neighbour of the Skałka complex (scan 19); the Pauline seminary/boarding house of 1933 has no entry. (The archive list on scan 40 mentions 1931 plans by Adolf Szyszko-Bohusz for the Pauline gymnasium 'juvenat', but does not tie them to this address.) The 'Seminarium Częstochowskie' entry is Bernardyńska 3, not this building. No Wikipedia article."
+ },
+ {
+  "entry_id": 5161,
+  "address": "Stradomska 4-6",
+  "text": "Misjonarzy sprowadził do Krakowa z Chełmna w 1682 r. biskup krakowski Jan Małachowski; jeszcze w tym samym roku zaczęli oni skupować działki i domy wzdłuż głównej ulicy Stradomia. [1] W kamienicy kupionej w 1686 r. urządzili na piętrze kaplicę, a kamień węgielny pod kościół położono w 1693 r. [1] Obecną świątynię zbudowano w latach 1719–1728, m.in. z fundacji biskupa sufragana Michała Szembeka, według projektu architekta Kacpra Bażanki; konsekrowano ją w 1732 r. [1,2] Wzorem dla wnętrza były rzymskie dzieła Francesca Borrominiego, a dla fasady kościół Sant'Andrea al Quirinale Gianlorenza Berniniego. [2] Fasada pozostała nieukończona: projekty jej dokończenia i budowy wież z lat 1888–1914 nie zostały zrealizowane, a w 1960 r. odnowiono ją według projektu Wiktora Zina i Stanisława Marczyńskiego. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 46",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=46"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 47",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=47"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawr%C3%B3cenia_%C5%9Bw._Paw%C5%82a_w_Krakowie",
+  "notes": "Katalog IV cz. 5, entry 'Kościół p.w. Nawrócenia św. Pawła Apostoła i dom zgromadzenia xx. misjonarzy', A. Kościół, Historia (pp. 28–29 = scans 46–47); address in the Katalog: ul. Stradom 4, 6. GEZ dating 1687–1689 matches the period of property purchases, not the present church (1719–28, consecrated 1732). OCR gives the house owner as both 'Alberta' and 'Wojciecha' Olkuski, so that detail is omitted. Wikipedia not used.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Rephrased 'Wnętrze wzorowano na rzymskich budowlach Francesca Borrominiego' (near-verbatim Katalog run)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=46",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=47"
+   ]
+  }
+ },
+ {
+  "entry_id": 5168,
+  "address": "Stradomska 12-14",
+  "text": "Klasztor i szpital bożogrobców, czyli kanoników Stróżów Grobu Świętego, ufundował według Długosza Kazimierz Wielki w 1360 r., a według aktu fundacyjnego królowa Elżbieta Łokietkówna w 1375 r. [1] Kościół św. Jadwigi, klasztor i szpital zbudowano za pierwszego przeora (1375–1389), a prace przy kościele zakończono po 1451 r. kosztem kasztelana krakowskiego Jana z Czyżowa. [1] Po zniszczeniach szwedzkich z 1656 r. zabudowania odbudowano w stylu barokowym, a kościół ponownie konsekrowano w 1674 r. [1] W 1796 r. zabudowania przejęli Austriacy, a po 1798 r. przerobili kościół i klasztor na jeden klasycystyczny gmach, w który wtopiono zachodnią część dawnego kościoła. [1,2] Mieścił się tu potem m.in. austriacki urząd celny (do 1815 r.), poczta (1847–1859), komenda krakowskiego korpusu wojsk austriackich (1859–1918), a do 1939 r. dowództwo krakowskiego okręgu Wojska Polskiego. [1]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 122",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=122"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 123",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=123"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jadwigi_w_Krakowie_(na_Stradomiu)",
+  "notes": "Katalog IV cz. 4, entry 'Dawny kościół p.w. św. Jadwigi i klasztor bożogrobców (obecnie dom ul. Stradom nr 12/14)', Historia (pp. 94–95 = scans 122–123). The first prior's surname is split by OCR ('Świe…borowskiego'), so it is left out. The 1884 owner list (Nowolecki 1884, lc. 9) gives C. k. Skarb wojskowy, consistent with the military use. Wikipedia not used.",
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'w który wtopiono dawny kościół' -> 'zachodnią część dawnego kościoła' (scans 122–123: only the western part / two western bays are absorbed into the building).",
+    "Rephrased 'W 1796 r. kościół i klasztor zajęli Austriacy, którzy po 1798 r.' (verbatim Katalog run)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=122",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=123"
+   ]
+  }
+ }
+]
