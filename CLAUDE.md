@@ -178,8 +178,8 @@ as a normal description with its numbered sources and NO public AI label
 promote their own texts.
 
 ## Known limitations
-- Iteration 4 (branch `iteration-4`): batch 4 = 46 texts (`"batch": 4`,
-  `ai_draft_unverified`, labelled) from the Katalog Zabytków t. IV parts 2–7
+- Iteration 4 (branch `iteration-4`, PR #3): batch 4 = 46 texts (`"batch": 4`,
+  approved by the owner 2026-12-02, no AI label) from the Katalog Zabytków t. IV parts 2–7
   (Old Town and Kazimierz/Stradom churches, Judaica, Zwierzyniec; years
   1971–1995 in library.json), Chmiel, Bałaban, Nowolecki; review doc
   "Opisy AI do sprawdzenia — iteracja 4"
@@ -192,8 +192,9 @@ promote their own texts.
 - Residents ("Mieszkańcy i firmy w 1913 r."): `data/research/residents_1913.json`
   `[{street, number, year, entries:[{name, occupation, scan, page}],
   sources[], checked_on_image: true, status, verification}]` → build.py puts
-  it in `numbers[n].residents`, the page shows it with its sources and an AI
-  note until the owner approves. Every name is read on the page image of the
+  it in `numbers[n].residents`, the page shows it with its sources (AI note
+  only while unapproved). 20 addresses / 90 names, approved by the owner
+  2026-12-02. Every name is read on the page image of the
   1913 address book (PDF rendered with pdftoppm; the OCR alone is not
   trusted — it misreads e.g. "Rynek gł. 37" as 17). The book has a
   street-by-street list of house owners ("Spis właścicieli realności",
@@ -371,3 +372,7 @@ promote their own texts.
   Wikidata-only entries; "who lived here" pilot from the 1913 address book
   (20 addresses, names read on page images, second independent check),
   build + page block + test.
+- 2026-12-02 — Owner approved all 46 batch-4 texts and the 1913 residents
+  lists (status `verified`, approved_by owner); rebuilt; no AI labels left
+  on the site (259 texts, 121 street histories, 20 residents lists, all
+  approved). PR #3 open.

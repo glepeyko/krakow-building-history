@@ -9335,7 +9335,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9353,7 +9353,9 @@
    "changes": [
     "'zakonu' -> 'zakonu jezuitów' (clear reference)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1672,
@@ -9370,7 +9372,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9390,7 +9392,9 @@
    "changes": [
     "'w czasach Katalogu' -> 'według Katalogu (1971)' (the year is in the source title; clearer for visitors)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1673,
@@ -9407,7 +9411,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Marcina_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9423,7 +9427,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1686,
@@ -9444,7 +9450,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Idziego_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9463,7 +9469,9 @@
     "'w czasach opracowania Katalogu' -> 'według Katalogu (1971) … wówczas' (clearer time reference)",
     "'dla kaplicy' -> 'dla jego kaplicy' (whose chapel: St Hyacinth's, as the page says)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1822,
@@ -9476,7 +9484,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9493,7 +9501,9 @@
    "changes": [
     "'według artykułu' -> 'według hasła w Wikipedii' (which article)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 4008,
@@ -9510,7 +9520,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Przemienienia_Pa%C5%84skiego_w_Krakowie_(ul._Pijarska)",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9529,7 +9539,9 @@
    "changes": [
     "split the long first sentence in two (both keep marker [1])"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 3377,
@@ -9554,7 +9566,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9576,7 +9588,9 @@
    "changes": [
     "made clear that 'prałatówka' is this house (Katalog heading 'PRAŁATÓWKA, Plac Mariacki nr 4'); split the long last sentence in two (both [4])"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 3378,
@@ -9597,7 +9611,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9613,7 +9627,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11747250",
@@ -9634,7 +9650,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Micha%C5%82a_w_Krakowie_(Stare_Miasto)",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9654,7 +9670,9 @@
    "changes": [
     "full name 'Ludwika Waryńskiego' for visitors"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11745426",
@@ -9687,7 +9705,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_na_%C5%BB%C5%82obku_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9712,7 +9730,9 @@
     "Sentence 1: split the dangling participle 'spalony' so it is clear the congregation's house was burnt.",
     "Sentence 5: 'je' replaced by 'opuszczone budynki' (clear reference)."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11745018",
@@ -9733,7 +9753,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Ducha_%C5%9Awi%C4%99tego_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9752,7 +9772,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11747525",
@@ -9793,7 +9815,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Urszuli_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9822,7 +9844,9 @@
    "changes": [
     "Sentence 3: awkward 'przypuszczalnie wiązał' rephrased as 'Chmiel przypuszczał, że...'."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 2505,
@@ -9839,7 +9863,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9858,7 +9882,9 @@
    "changes": [
     "Sentence 2: avoid repeating 'dawniej'."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 4001,
@@ -9879,7 +9905,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9897,7 +9923,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11747410",
@@ -9918,7 +9946,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Rocha_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9936,7 +9964,9 @@
    "changes": [
     "Sentence 4: 'spalono podczas obrony' -> 'spłonęła podczas oblężenia', as Wikipedia states it (who set the fire is not in the text). Second clause made to agree with the new subject ('została odbudowana')."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q11747045",
@@ -9961,7 +9991,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Kolety_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -9980,7 +10010,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.206037",
@@ -10001,7 +10033,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10019,7 +10051,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 584,
@@ -10036,7 +10070,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_Bo%C5%BCego_Cia%C5%82a_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10057,7 +10091,9 @@
    "changes": [
     "Last sentence: awkward 'w której ściany korpusu wpleciono' reworded."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 2685,
@@ -10074,7 +10110,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tej_Tr%C3%B3jcy_w_Krakowie_(ul._Krakowska)",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10092,7 +10128,9 @@
     "Sentence 3: 'fundowany' could be read as referring to the cornerstone; reordered.",
     "Sentence 4: ending reworded ('a w 1758 r. ją konsekrowano')."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 4719,
@@ -10109,7 +10147,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_i_%C5%9Bw._Stanis%C5%82awa_Biskupa_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10125,7 +10163,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 4718,
@@ -10142,7 +10182,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10158,7 +10198,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 4717,
@@ -10179,7 +10221,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10195,7 +10237,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5161,
@@ -10212,7 +10256,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawr%C3%B3cenia_%C5%9Bw._Paw%C5%82a_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10227,7 +10271,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5168,
@@ -10244,7 +10290,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jadwigi_w_Krakowie_(na_Stradomiu)",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10263,7 +10309,9 @@
     "Sentence 4: removed the contradiction of turning the church into a building that absorbs part of the church.",
     "Sentence 5: explicit subject ('W gmachu')."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5612,
@@ -10276,7 +10324,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Szpital_Zakonu_Bonifratr%C3%B3w_%C5%9Bw._Jana_Grandego_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10293,7 +10341,9 @@
    "changes": [
     "'pieniądze dało państwo' → 'budowę sfinansowało państwo' (smoother wording)."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1011,
@@ -10310,7 +10360,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Agnieszki_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10328,7 +10378,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5793,
@@ -10345,7 +10397,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10362,7 +10414,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 583,
@@ -10379,7 +10433,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10399,7 +10453,9 @@
    "changes": [
     "Past tense 'opisywał' to match 'mieściły się' (state at the time of the Katalog)."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5959,
@@ -10424,7 +10480,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Ratusz_kazimierski_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10444,7 +10500,9 @@
    "changes": [
     "Fixed ambiguous 'w której' (read as the gmina, not the building)."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5061,
@@ -10469,7 +10527,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10489,7 +10547,9 @@
    "changes": [
     "Dropped 'według Katalogu' – the whole text comes from the Katalog, so the phrase implied the other sentences did not; 'klasztor' → 'gmach klasztoru' for clarity."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 637,
@@ -10514,7 +10574,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10533,7 +10593,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 636,
@@ -10550,7 +10612,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Ma%C5%82gorzaty_i_%C5%9Bw._Judyty",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10569,7 +10631,9 @@
     "Sentence 2: completed the elliptical clause (added the repeated verb 'spłonęła' and the subject 'kaplica').",
     "Removed 'ostatni' – it was 'the latest' only as of the Katalog (1995), not today."
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q9349331",
@@ -10582,7 +10646,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Mizrachi_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10601,7 +10665,9 @@
    "changes": [
     "s4: dangling participle ('Odbudowana…, mieści') rewritten with an explicit subject; 'sąsiednią synagogą' named as the synagogue of Izaak from s2"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 464,
@@ -10618,7 +10684,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Szejrit_Bne_Emuna_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10636,7 +10702,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1289,
@@ -10653,7 +10721,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10666,7 +10734,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 3445,
@@ -10687,7 +10757,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Bne_Emuna_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10707,7 +10777,9 @@
     "s2: removed the repeated 'go … go' and split the clauses",
     "s3: 'budynek opustoszał' clashed with the German carpentry workshop in the same building; now the prayer house was abandoned and devastated (Katalog: 'opuszczony, uległ dewastacji')"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q9349046",
@@ -10724,7 +10796,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10742,7 +10814,9 @@
    "changes": [
     "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 573,
@@ -10759,7 +10833,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10777,7 +10851,9 @@
    "changes": [
     "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q9348972",
@@ -10794,7 +10870,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Ahawat_Tora_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10807,7 +10883,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q9349452",
@@ -10824,7 +10902,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10842,7 +10920,9 @@
    "changes": [
     "s3: 'synagoga' -> 'modlitewnia' to match the term used in s2 (same place, clearer for the reader)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "wd-Q9349584",
@@ -10855,7 +10935,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10874,7 +10954,9 @@
    "changes": [
     "s1: word order ('założyli synagogę w podwórzu przy ul. Ciemnej'); still no house number"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.217175",
@@ -10895,7 +10977,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Izaaka_Jakubowicza_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10915,7 +10997,9 @@
    "changes": [
     "s1: added 'Stojącą tu' so the reader knows which synagogue is meant (no new fact)"
    ]
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 3011,
@@ -10932,7 +11016,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10947,7 +11031,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5281,
@@ -10964,7 +11050,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -10979,7 +11065,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 5285,
@@ -11008,7 +11096,7 @@
    }
   ],
   "wikipedia": null,
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -11027,7 +11115,9 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  },
  {
   "entry_id": 1645,
@@ -11056,7 +11146,7 @@
    }
   ],
   "wikipedia": "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie",
-  "status": "ai_draft_unverified",
+  "status": "verified",
   "researched_at": "2026-11-28",
   "batch": 4,
   "verification": {
@@ -11077,6 +11167,8 @@
   },
   "editor": {
    "changes": []
-  }
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  }
 ]
