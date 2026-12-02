@@ -1,0 +1,1303 @@
+[
+ {
+  "street": "Floriańska",
+  "number": "19",
+  "entries": [
+   {
+    "name": "Arcybractwo Miłosierdzia i Banku Pobożnego",
+    "occupation": "właściciel realności",
+    "scan": 361,
+    "page": 323
+   },
+   {
+    "name": "L. Filipkiewicz i Syn",
+    "occupation": "reklama: magazyn sukien męzkich („naprzeciw Hotelu pod Różą”)",
+    "scan": 105,
+    "page": 73
+   },
+   {
+    "name": "Hajto Władysław",
+    "occupation": "wł. restauracyi",
+    "scan": 130,
+    "page": 98
+   },
+   {
+    "name": "Jaśkiewicz Karolina",
+    "occupation": "wł. realn.",
+    "scan": 145,
+    "page": 113
+   },
+   {
+    "name": "Jaśkiewicz Jan",
+    "occupation": "dentysta-technik",
+    "scan": 145,
+    "page": 113
+   },
+   {
+    "name": "Cesarczyk Ludwik",
+    "occupation": "urzędn. kolej.",
+    "scan": 75,
+    "page": 43
+   },
+   {
+    "name": "Sztorc Ludwik",
+    "occupation": "koncepista kolei",
+    "scan": 281,
+    "page": 249
+   },
+   {
+    "name": "Zgodzinski Bolesław",
+    "occupation": "przykr. kraw.",
+    "scan": 315,
+    "page": 281
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 43 (skan 75)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=75"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 73 (skan 105)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=105"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 98 (skan 130)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=130"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 113 (skan 145)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=145"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 249 (skan 281)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=281"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 281 (skan 315)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=315"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 323 (skan 361)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=361"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Pominięto: brak. Uwaga: spis właścicieli podaje Arcybractwo, a część alfabetyczna Karolinę Jaśkiewicz jako „wł. realn.”.",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Zgodziński Bolesław",
+     "change": "nazwisko: „Zgodziński” → „Zgodzinski” (druk bez kreski nad n, choć ń w „Floryańska” w tym samym wierszu jest wyraźne)"
+    }
+   ],
+   "checked": 8,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Floriańska",
+  "number": "30",
+  "entries": [
+   {
+    "name": "Lebenstein Zofia",
+    "occupation": "wdowa po dyr. banku",
+    "scan": 182,
+    "page": 150
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 150 (skan 182)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=182"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Właściciel w spisie (nr 30, lc. 335): nazwisko „…dzierscy Stanisław i Stanisława” — pierwsza litera nieczytelna na skanie, pominięto.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 1,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Floriańska",
+  "number": "42",
+  "entries": [
+   {
+    "name": "Niedospiał Stanisław",
+    "occupation": "właściciel realności („Hotel polski”)",
+    "scan": 361,
+    "page": 323
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 323 (skan 361)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=361"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Nazwisko czytane ze skanu jako „Niedospiał”; kreska nad s niewidoczna w druku/skanie — nie dodano. W części alfabetycznej nie znaleziono wpisów z tym adresem (OCR).",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 1,
+   "notes": [
+    "Niedospiał Stanisław: l/ł nierozróżnialne na skanie; „Niedospiał” niezmienione"
+   ],
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Floriańska",
+  "number": "45",
+  "entries": [
+   {
+    "name": "Witoszyńska Albertyna",
+    "occupation": "wł. realn.",
+    "scan": 303,
+    "page": 271
+   },
+   {
+    "name": "Michalik Jan",
+    "occupation": "wł. fabr. czek. i cuk.",
+    "scan": 203,
+    "page": 171
+   },
+   {
+    "name": "Sikorowicz Jan",
+    "occupation": "odlewacz żelaza",
+    "scan": 261,
+    "page": 229
+   },
+   {
+    "name": "Kłaput Józef",
+    "occupation": "kelner",
+    "scan": 159,
+    "page": 127
+   },
+   {
+    "name": "Mrozik Antoni",
+    "occupation": "kelner",
+    "scan": 210,
+    "page": 178
+   },
+   {
+    "name": "Kostilek Wilhelm",
+    "occupation": "zawód nieczytelny na skanie",
+    "scan": 165,
+    "page": 133
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 127 (skan 159)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=159"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 133 (skan 165)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=165"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 171 (skan 203)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=203"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 178 (skan 210)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=210"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 229 (skan 261)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=261"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 271 (skan 303)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=303"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: Płoszaj K?zimierz, kelner (s. 200, skan 232) — jedna litera imienia nieczytelna.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 6,
+   "notes": [
+    "Kłaput Józef: l/ł nierozróżnialne na skanie; pisownia „Kłaput” niezmieniona",
+    "Kostilek Wilhelm: zawodu nie da się odczytać ze skanu (druk: „cl spress”?); nazwisko, imię i adres potwierdzone"
+   ],
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Floriańska",
+  "number": "1",
+  "entries": [
+   {
+    "name": "Sielecki Tadeusz",
+    "occupation": "właściciel realności (kamienica „pod Murzynami”)",
+    "scan": 361,
+    "page": 323
+   },
+   {
+    "name": "Barke Zofia",
+    "occupation": "prywatna",
+    "scan": 44,
+    "page": 16
+   },
+   {
+    "name": "Ciepiela Jakób",
+    "occupation": "posługacz poczt.",
+    "scan": 79,
+    "page": 47
+   },
+   {
+    "name": "Korniłowicz Stanisław",
+    "occupation": "słuch. filozofii",
+    "scan": 164,
+    "page": 132
+   },
+   {
+    "name": "Korniłowicz Tadeusz",
+    "occupation": "słuch. medycyny",
+    "scan": 164,
+    "page": 132
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 16 (skan 44)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=44"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 47 (skan 79)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=79"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 132 (skan 164)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=164"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 323 (skan 361)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=361"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: „— Wacław, m. szklarski” (skan 229) — na obrazie Floryańska 11, nie 1; Fugel Stanisław (skan 110) — Floryańska 1b.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 5,
+   "notes": [
+    "Korniłowicz Stanisław: l/ł nierozróżnialne na skanie (także w „słuch.”); pisownia „Korniłowicz” niezmieniona",
+    "Korniłowicz Tadeusz: l/ł nierozróżnialne na skanie; pisownia „Korniłowicz” niezmieniona"
+   ],
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Floriańska",
+  "number": "14",
+  "entries": [
+   {
+    "name": "Starzewska Franc.",
+    "occupation": "właściciel realności (hotel „pod Różą”)",
+    "scan": 361,
+    "page": 323
+   },
+   {
+    "name": "Mayzel dr Kazimierz",
+    "occupation": "komisarz skarbu",
+    "scan": 200,
+    "page": 168
+   },
+   {
+    "name": "Malewski Zygmunt",
+    "occupation": "urz. muzeum techn.",
+    "scan": 195,
+    "page": 163
+   },
+   {
+    "name": "Sulistrzowski Zygmunt",
+    "occupation": "handlowiec",
+    "scan": 276,
+    "page": 244
+   },
+   {
+    "name": "Bukowska Elżbieta",
+    "occupation": "pryw.",
+    "scan": 72,
+    "page": 40
+   },
+   {
+    "name": "Chrzanowski Wincenty",
+    "occupation": "sł. med.",
+    "scan": 78,
+    "page": 46
+   },
+   {
+    "name": "Kęsek Stanisław",
+    "occupation": "sł. med.",
+    "scan": 155,
+    "page": 123
+   },
+   {
+    "name": "Kosibowicz Tadeusz",
+    "occupation": "słuch. medyc.",
+    "scan": 165,
+    "page": 133
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 40 (skan 72)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=72"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 46 (skan 78)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=78"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 123 (skan 155)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=155"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 133 (skan 165)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=165"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 163 (skan 195)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=195"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 168 (skan 200)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=200"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 244 (skan 276)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=276"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 323 (skan 361)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=361"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: Jero?im Jakób, oficyał sąd. (skan 146) — kolejność liter n/m nieczytelna.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 8,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Rynek Główny",
+  "number": "6",
+  "entries": [
+   {
+    "name": "Szarski dr Henryk",
+    "occupation": "I. wiceprez. miasta, star. kongregacyi kupieckiej, wł. realn.",
+    "scan": 279,
+    "page": 247
+   },
+   {
+    "name": "Lehrfreund dr Zygmunt",
+    "occupation": "adwokat — kancelarya (mieszka św. Sebastyana 7)",
+    "scan": 182,
+    "page": 150
+   },
+   {
+    "name": "Kaczmarczyk Andrzej",
+    "occupation": "pom. handl.",
+    "scan": 149,
+    "page": 117
+   },
+   {
+    "name": "Staszewski Michał",
+    "occupation": "pom. handl.",
+    "scan": 271,
+    "page": 239
+   },
+   {
+    "name": "Olszanowska Zofia",
+    "occupation": "sł. uniw.",
+    "scan": 220,
+    "page": 188
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 117 (skan 149)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=149"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 150 (skan 182)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=182"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 188 (skan 220)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=220"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 239 (skan 271)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=271"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 247 (skan 279)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=279"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: Szarski A?am, akademik (skan 278) — litera imienia nieczytelna.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 5,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Rynek Główny",
+  "number": "8",
+  "entries": [
+   {
+    "name": "Porębski August",
+    "occupation": "właściciel realności",
+    "scan": 385,
+    "page": 347
+   },
+   {
+    "name": "Ebertowska Cecylia",
+    "occupation": "warsztat stolarski",
+    "scan": 97,
+    "page": 65
+   },
+   {
+    "name": "Golonka Władysław",
+    "occupation": "tapicer",
+    "scan": 120,
+    "page": 88
+   },
+   {
+    "name": "Rongier Paweł",
+    "occupation": "prof. języka franc.",
+    "scan": 245,
+    "page": 213
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 65 (skan 97)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=97"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 88 (skan 120)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=120"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 213 (skan 245)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=245"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 347 (skan 385)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=385"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 4,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Rynek Główny",
+  "number": "12",
+  "entries": [
+   {
+    "name": "Epstein Juliusz",
+    "occupation": "bankier, wł. r., radca m.",
+    "scan": 100,
+    "page": 68
+   },
+   {
+    "name": "Epstein Jakób",
+    "occupation": "agronom",
+    "scan": 100,
+    "page": 68
+   },
+   {
+    "name": "Franczak Ludwik",
+    "occupation": "wł. kawiarni",
+    "scan": 107,
+    "page": 75
+   },
+   {
+    "name": "Jarski Józef",
+    "occupation": "krawiec",
+    "scan": 144,
+    "page": 112
+   },
+   {
+    "name": "Ripp Amalia",
+    "occupation": "kupcowa",
+    "scan": 244,
+    "page": 212
+   },
+   {
+    "name": "Silberling Józef",
+    "occupation": "pokostnik",
+    "scan": 262,
+    "page": 230
+   },
+   {
+    "name": "Taschner Maurycy",
+    "occupation": "kupiec",
+    "scan": 285,
+    "page": 253
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 68 (skan 100)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=100"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 75 (skan 107)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=107"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 112 (skan 144)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=144"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 212 (skan 244)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=244"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 230 (skan 262)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=262"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 253 (skan 285)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=285"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: Wasserreich ?eodor, krawiec damski (skan 295) — pierwsza litera imienia nieczytelna (T/F). Wpisy „Podgórze Rynek gł. 12” (skany 69, 95) dotyczą Podgórza.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 7,
+   "notes": [
+    "Epstein Jakób: w tym wierszu znaki diakrytyczne wytarte (też „główny”); „Jakób” niezmienione",
+    "Jarski Józef: diakrytyki wytarte w wierszu (też „gł.”); „Józef” niezmienione"
+   ],
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Rynek Główny",
+  "number": "17",
+  "entries": [
+   {
+    "name": "Komornicki Wojciech Władysław",
+    "occupation": "właściciel realności (współwł. Gostkowska Róża Marya i Podlewska Józefa Marya Placyda)",
+    "scan": 385,
+    "page": 347
+   },
+   {
+    "name": "Munnich Józef",
+    "occupation": "współwł. księg. (mieszka Długa 62)",
+    "scan": 211,
+    "page": 179
+   },
+   {
+    "name": "Lepszy Edward",
+    "occupation": "art. malarz",
+    "scan": 183,
+    "page": 151
+   },
+   {
+    "name": "Dziadur Jakób",
+    "occupation": "pom. woź. poczt.",
+    "scan": 96,
+    "page": 64
+   },
+   {
+    "name": "Gawlisowska Florentyna",
+    "occupation": "krawcowa",
+    "scan": 113,
+    "page": 81
+   },
+   {
+    "name": "Gawłowski Karol",
+    "occupation": "woźny banku",
+    "scan": 113,
+    "page": 81
+   },
+   {
+    "name": "Korzeniowski Antoni",
+    "occupation": "akademik",
+    "scan": 164,
+    "page": 132
+   },
+   {
+    "name": "Niewola Jan",
+    "occupation": "słuch. medyc.",
+    "scan": 215,
+    "page": 183
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 64 (skan 96)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=96"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 81 (skan 113)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=113"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 132 (skan 164)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=164"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 151 (skan 183)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=183"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 179 (skan 211)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=211"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 183 (skan 215)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=215"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 347 (skan 385)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=385"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono (obraz pokazuje Rynek gł. 37, nie 17 — błąd OCR): Danielak dr Michał (skan 86), Dyrcz Michał (skan 96). Nie sprawdzono nazwiska nagłówkowego dla „— Klemens, fryzyer” (skan 89), „— Ludwik, mechanik” (skan 123), „— Rudolf, czel. zegarm.” (skan 317) — pominięto. Nazwisko „Munnich” podano jak na skanie (bez widocznego umlautu).",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 8,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Rynek Główny",
+  "number": "47",
+  "entries": [
+   {
+    "name": "Fritsch Herman, Julia i Artur",
+    "occupation": "właściciele realności („Hotel drezdeński”)",
+    "scan": 385,
+    "page": 347
+   },
+   {
+    "name": "Janikowski Ludwik",
+    "occupation": "zarz. hotelu Drezdeń",
+    "scan": 143,
+    "page": 111
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 111 (skan 143)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=143"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 347 (skan 385)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=385"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Jankowski Ludwik",
+     "change": "nazwisko: „Jankowski” → „Janikowski” (wpis „— Ludwik” stoi pod „Janikowski Jan”, s. 111)"
+    }
+   ],
+   "checked": 2,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Sławkowska",
+  "number": "6",
+  "entries": [
+   {
+    "name": "Lenert Franciszek",
+    "occupation": "kupiec, wł. realn.",
+    "scan": 183,
+    "page": 151
+   },
+   {
+    "name": "Królik Andrzej",
+    "occupation": "rymarz i siodlarz",
+    "scan": 171,
+    "page": 139
+   },
+   {
+    "name": "Gwizd Jan",
+    "occupation": "czel. krawiecki",
+    "scan": 129,
+    "page": 97
+   },
+   {
+    "name": "Madeja Michał",
+    "occupation": "szewc",
+    "scan": 193,
+    "page": 161
+   },
+   {
+    "name": "Niedźwiecka Marya",
+    "occupation": "nauczycielka",
+    "scan": 214,
+    "page": 182
+   },
+   {
+    "name": "Niedźwiecka Zofia",
+    "occupation": "urz. Tow. Wzaj. Ub.",
+    "scan": 214,
+    "page": 182
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 97 (skan 129)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=129"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 139 (skan 171)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=171"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 151 (skan 183)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=183"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 161 (skan 193)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=193"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 182 (skan 214)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=214"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Pozostałe trafienia OCR (skany 56, 113, 142, 187, 208, 226, 266) nie sprawdzone na obrazie — pominięto (limit czasu).",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 6,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Sławkowska",
+  "number": "10",
+  "entries": [
+   {
+    "name": "Starzewski dr Tadeusz i Helena",
+    "occupation": "właściciele realności",
+    "scan": 387,
+    "page": 349
+   },
+   {
+    "name": "Smolarski dr Kazimierz",
+    "occupation": "adwokat",
+    "scan": 265,
+    "page": 233
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 233 (skan 265)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=265"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 349 (skan 387)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=387"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Skany 63 i 301 to reklamy z adresem Sławkowska 10 — nie sprawdzone.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 2,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Sławkowska",
+  "number": "32",
+  "entries": [
+   {
+    "name": "Epstein Marya",
+    "occupation": "wł. realn.",
+    "scan": 100,
+    "page": 68
+   },
+   {
+    "name": "Andre Klementyna",
+    "occupation": "pryw.",
+    "scan": 45,
+    "page": 9
+   },
+   {
+    "name": "Staniszewski Jakób",
+    "occupation": "substytut kolej.",
+    "scan": 270,
+    "page": 238
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 9 (skan 45)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=45"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 68 (skan 100)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=100"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 238 (skan 270)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=270"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Andre Klementyna",
+     "change": "strona: s. 13 → s. 9 (nagłówek skanu 45 to „9”; skany są w PDF poza kolejnością, skan 46 = s. 10)"
+    }
+   ],
+   "checked": 3,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Świętego Jana",
+  "number": "12",
+  "entries": [
+   {
+    "name": "Bąkowski dr Klemens",
+    "occupation": "właściciel realności",
+    "scan": 367,
+    "page": 329
+   },
+   {
+    "name": "Skąpski dr Józef",
+    "occupation": "adwokat",
+    "scan": 263,
+    "page": 231
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 231 (skan 263)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=263"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 329 (skan 367)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=367"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 2,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Świętego Jana",
+  "number": "14",
+  "entries": [
+   {
+    "name": "Towarzystwo Zaliczkowe Urzędników w Krakowie",
+    "occupation": "właściciel realności",
+    "scan": 367,
+    "page": 329
+   },
+   {
+    "name": "Szaszewski Władysław",
+    "occupation": "pom. techniczny",
+    "scan": 279,
+    "page": 247
+   },
+   {
+    "name": "Florkiewicz Leon",
+    "occupation": "monter elektr. m.",
+    "scan": 107,
+    "page": 75
+   },
+   {
+    "name": "Nalborczyk Maksymilian",
+    "occupation": "blacharz",
+    "scan": 212,
+    "page": 180
+   },
+   {
+    "name": "Roman Antoni",
+    "occupation": "czel. stolarski",
+    "scan": 245,
+    "page": 213
+   },
+   {
+    "name": "Solawa Jan",
+    "occupation": "czel. fortep.",
+    "scan": 266,
+    "page": 234
+   },
+   {
+    "name": "Zakulski Stanisław",
+    "occupation": "m. ciesielski",
+    "scan": 312,
+    "page": 278
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 75 (skan 107)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=107"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 180 (skan 212)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=212"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 213 (skan 245)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=245"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 234 (skan 266)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=266"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 247 (skan 279)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=279"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 278 (skan 312)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=312"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 329 (skan 367)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=367"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: Chary?ek Józef, woźny sądowy (skan 76) i Pa?czyński Mikołaj, emeryt (skan 224) — litera nazwiska nieczytelna. Głowiński Franciszek (skan 118) nie sprawdzony.",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Zakulski Stanisław",
+     "change": "strona: s. 280 → s. 278 (nagłówek skanu 312)"
+    }
+   ],
+   "checked": 7,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Grodzka",
+  "number": "13",
+  "entries": [
+   {
+    "name": "Schwarz Leon",
+    "occupation": "kupiec, wł. realn.",
+    "scan": 258,
+    "page": 226
+   },
+   {
+    "name": "Weiner dr Filip",
+    "occupation": "adw.",
+    "scan": 297,
+    "page": 265
+   },
+   {
+    "name": "Łaszczyk Józef",
+    "occupation": "czel. blacharski",
+    "scan": 191,
+    "page": 159
+   },
+   {
+    "name": "Smośno Stanisław",
+    "occupation": "listonosz",
+    "scan": 265,
+    "page": 233
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 159 (skan 191)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=191"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 226 (skan 258)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=258"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 233 (skan 265)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=265"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 265 (skan 297)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=297"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Laszczyk Józef",
+     "change": "nazwisko: „Laszczyk” → „Łaszczyk” (wpis „— Józef” pod „Łaszczyk Antoni”, Ł wyraźne w druku)"
+    }
+   ],
+   "checked": 4,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Grodzka",
+  "number": "1",
+  "entries": [
+   {
+    "name": "Sulikowski Aleksander (spadkobiercy) i Helena",
+    "occupation": "właściciele realności",
+    "scan": 364,
+    "page": 326
+   },
+   {
+    "name": "Gajewska Aniela",
+    "occupation": "prac. sukien damskich",
+    "scan": 111,
+    "page": 79
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 79 (skan 111)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=111"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 326 (skan 364)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=364"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Odrzucono: „Grodzka 11” (skany 231, 300). Trafienia „Grodzka 1. 51.” (skany 48, 102, 206) i skan 180 nie sprawdzone.",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 2,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Szeroka",
+  "number": "34",
+  "entries": [
+   {
+    "name": "Silberberg Izydor Abraham",
+    "occupation": "właściciel realności (współwłaściciele: Maks Lobl, Arian Ernestyna, Englander Anna, Gross Adela, Brus Regina, Silberberg Szymon)",
+    "scan": 392,
+    "page": 354
+   },
+   {
+    "name": "Heuberger Wilhelm",
+    "occupation": "czel. malarski",
+    "scan": 134,
+    "page": 102
+   },
+   {
+    "name": "Piorecki Andrzej",
+    "occupation": "czel. ciesielski",
+    "scan": 231,
+    "page": 199
+   },
+   {
+    "name": "Silberstein Efroim",
+    "occupation": "pom. handl.",
+    "scan": 262,
+    "page": 230
+   },
+   {
+    "name": "Silberstein Selig",
+    "occupation": "lakiernik",
+    "scan": 262,
+    "page": 230
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 102 (skan 134)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=134"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 199 (skan 231)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=231"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 230 (skan 262)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=262"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 354 (skan 392)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=392"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "Nie sprawdzono na obrazie: „— Siniche, tandeciarz” (skan 254).",
+  "verification": {
+   "removed": [],
+   "corrected": [
+    {
+     "name": "Silberberg Izydor Abraham",
+     "change": "współwłaściciel: „Maks Löbl” → „Maks Lobl” (tak w druku)"
+    }
+   ],
+   "checked": 5,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ },
+ {
+  "street": "Józefa",
+  "number": "40",
+  "entries": [
+   {
+    "name": "Piller Abraham",
+    "occupation": "właściciel realności",
+    "scan": 368,
+    "page": 330
+   },
+   {
+    "name": "Freundlich Abraham",
+    "occupation": "tragarz",
+    "scan": 108,
+    "page": 76
+   },
+   {
+    "name": "Staubsinger Leib",
+    "occupation": "handlarz",
+    "scan": 271,
+    "page": 239
+   },
+   {
+    "name": "Buchsbaum Sara",
+    "occupation": "wdowa",
+    "scan": 71,
+    "page": 39
+   }
+  ],
+  "sources": [
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 39 (skan 71)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=71"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 76 (skan 108)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=108"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 239 (skan 271)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=271"
+   },
+   {
+    "title": "Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913, s. 330 (skan 368)",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=368"
+   }
+  ],
+  "checked_on_image": true,
+  "notes": "",
+  "verification": {
+   "removed": [],
+   "corrected": [],
+   "checked": 4,
+   "checked_on": "2026-12-02",
+   "method": "niezależna weryfikacja: każdy wpis odczytany z wycinka obrazu strony (pdftoppm 220/400 dpi), z nagłówkiem strony; nazwisko, imię, zawód, ulica, numer; w spisie właścicieli (rozdz. IV) także nagłówek ulicy"
+  },
+  "year": 1913,
+  "status": "ai_draft_unverified"
+ }
+]

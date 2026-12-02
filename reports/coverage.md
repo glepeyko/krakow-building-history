@@ -39,7 +39,7 @@ Same-named streets outside Kraków split into their own street files: 51 (addres
 
 - Old-number index (Nowolecki 1884, `data/research/old_numbers.json`): 1650 rows, 1249 distinct modern addresses, matched to a current OSM address: 1299 rows (78.7%); confidence high 1100, medium 456, low 94.
 - Entries with a historian-sourced text: 219.
-- Addresses with residents/businesses from the 1913 address book (names checked on the page image): 0 (0 names).
+- Addresses with residents/businesses from the 1913 address book (names checked on the page image): 20 (90 names).
 
 ## GEZ register records
 
