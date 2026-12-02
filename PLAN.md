@@ -24,20 +24,110 @@ about its street, its block, and what stands nearby.
   checked, freely readable historians' works (ranked), plus 18 unusable
   ones with reasons. Iteration 3 is built around it.
 
-- **Iteration 3 — done (2026-11-26, PR open).** Library of 16 cached
-  historians' texts (Polona, DBC; IS PAN, IA, RUJ, akademicka, MTG blocked
-  here), old-number index (1,650 rows, 78.7% matched), former names for 121
-  streets, 98 new verified texts (89 addresses with a historian-sourced
-  text), NID rows as entries, Wikidata↔GEZ gap pass, nearby de-duplication,
-  split same-named streets. Waiting: owner review of the 98 texts.
-
-- **Iteration 4 — in progress (branch `iteration-4`).** Katalog Zabytków
+- **Iteration 3 — done, merged 2026-11-28 (PR #2).** Historians' library,
+  old-number index (1,650 rows, 78.7% matched), former names for 121
+  streets, batch 2 (98 texts) and batch 3 (88 texts), NID rows as entries,
+  Wikidata↔GEZ gap pass, nearby de-duplication, split same-named streets.
+  All texts and street histories approved by the owner.
+- **Iteration 4 — done, merged 2026-12-02 (PR #3).** Katalog Zabytków
   parts 2–7 (churches, Judaica), batch 4 (46 texts), "who lived here" pilot
-  from the 1913 address book (names checked on page images).
-- **Next ideas:** more "who lived here" addresses (the owner list in the
-  1913 book covers every house); Katalog cz. 8/11/12 are not online;
-  Rocznik Krakowski house monographs; Kazimierz secular houses (no Katalog
-  volume online) from Bałaban + Nowolecki.
+  from the 1913 address book (20 addresses, 90 names, checked on page
+  images). All approved. Totals: 259 approved texts, 228 addresses with a
+  historian-sourced text.
+
+### Iteration 5 plan — owners for every old house, context for every district, going public
+
+Where we stand (`reports/coverage.md`, 2026-12-02): 94% of addresses show
+something, but mostly "nearby places". A real building description exists for
+9.4% of addresses, a sourced history text for 0.3%, a street story for 25%,
+"who lived here" for 20 addresses. The site is online at
+https://krakow-building-history.glepeyko.workers.dev/ (Cloudflare Workers,
+serving `main`). Iteration 5 goes for **breadth**: one true, sourced,
+personal fact for thousands of houses, a story for every district, and
+links people can share.
+
+**A. Owners and residents at scale (biggest win)**
+1. **"Właściciel w 1884 r."** from the Nowolecki index we already have
+   (`old_numbers.json`): show owner + lc. number on the page for the ~1,100
+   high-confidence rows that match today's address (medium rows only after
+   an agent checks the page image; low rows never). No new research needed.
+2. **"Właściciel w 1913 r." for every house in the 1913 owner list**
+   ("Spis właścicieli realności", scans 351–399 of the 1913 address book,
+   street by street, a few thousand houses). Pipeline: render each scan
+   (`pdftoppm`), two independent agents read each page image into rows
+   `{street_1913, number, owner}`, a script compares the two reads,
+   disagreements go to a third read; map 1913 street names/numbers to
+   today's via `old_numbers.json`, street_history.json and OSM. OCR text is
+   never trusted alone (lesson from the pilot).
+3. Extend the 20-address residents pilot to ~100 more houses on the main
+   streets (Rynek, Floriańska, Grodzka, Sławkowska, św. Jana, Szewska), same
+   double-check rule.
+   Page: one short block "Dawni właściciele" with year, name, source page
+   link; residents stay in their existing block.
+
+**B. Context for every address outside the old town**
+4. **District and former-village stories:** for the 18 dzielnice and the
+   former villages/osiedla inside them (Bieżanów, Prokocim, Łagiewniki,
+   Bronowice, Mogiła, Czyżyny, …): when it became part of Kraków, what it was
+   before, 1–3 key facts. Sources: pl.wikipedia (own wording, linked),
+   Wikidata, Klaś for Nowa Huta, city incorporation acts. Assigned to
+   addresses by OSM boundaries (place=suburb/quarter/village polygons, already
+   in the pbf). Goal: every Kraków address shows a district paragraph.
+5. **More street stories:** match street names to people in Wikidata by
+   name when OSM has no `name:etymology` tag (e.g. "Józefa Dietla" →
+   Józef Dietl), with a type check (human, connection to Poland), and parse
+   naming sentences from the cached pl.wikipedia street articles
+   (`fetch_street_articles.py`). Goal: street stories from 25% to ≥50% of
+   addresses.
+
+**C. Research batch 5 (~80 texts, same research → verifier → editor → owner flow)**
+6. Districts the batches have not reached: Podgórze (Rynek Podgórski,
+   Kalwaryjska, Limanowskiego), Kleparz, Piasek and Nowy Świat (secession
+   houses on Karmelicka, Krupnicza, Dietla), Kazimierz secular houses
+   (Bałaban + Nowolecki), Stradom. Sources: library, Rocznik Krakowski house
+   monographs, zabytek.pl, Wikipedia. Prefer houses where A gives an owner
+   name to anchor the text.
+
+**D. Going public (small, high value)**
+7. A GitHub Action that runs the tests on every push and PR, so a broken
+   build never reaches the live site (it serves `main`).
+8. **Shareable links:** `?ul=Floriańska&nr=14` fills the form and shows the
+   result; the address bar updates after each search (history.replaceState).
+   No design change.
+9. Mobile check of the long result pages (residents, owners, nearby) at
+   375 px; fix only overflow/readability problems, keep the design.
+
+**E. Data fixes**
+10. The 8 ambiguous Wikidata↔GEZ links and the 19 GEZ/OSM district
+    disagreements: check and record decisions in the override files.
+11. ~620 GEZ records without coordinates: geocode from NID coordinates or
+    Wikidata where the address matches.
+
+**Approval (owner):** texts and street/district stories as before, one
+checkbox each. Owner lists (A1–A2) are thousands of rows, too many to tick
+one by one: proposed rule — they are shown only when two independent reads
+agree, and the owner approves per batch after checking a random sample of
+30 rows against the scans (decision 1 below).
+
+**Where it runs:** cloud session, environment `krakow-building-history`
+(all needed hosts are allowed since 2026-11-26), branch `iteration-5`, one
+PR into main. Re-run fetchers 1–5 before the full rebuild.
+
+**Done means:** coverage before/after with new rows (addresses with a 1884
+owner, with a 1913 owner, with a district story), street-story share, the
+double-read agreement rate for A2, review docs (texts + owner-list samples),
+10 spot-check addresses including 3 outside Stare Miasto (on the live site
+after the owner merges), CLAUDE.md updated.
+
+**Decisions needed from the owner before it starts:**
+1. OK to show owner lists after a double read + your sample check per batch
+   (instead of ticking every row)?
+2. OK to add shareable links (`?ul=…&nr=…`)? No visual change.
+
+### Next ideas (later)
+Katalog cz. 8/11/12 are not online; address books 1906–1934 for more
+years ("who lived here" over time); a "zgłoś błąd / dodaj informację" form
+(Phase 4); static per-building pages for search engines (Phase 5).
 
 ### Iteration 3 plan — a historical source library + research batch 2
 

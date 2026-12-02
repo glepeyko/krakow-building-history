@@ -9,8 +9,12 @@ Goal (from the owner): as much information as possible for every Kraków
 address. See `PLAN.md` for the phased plan and what is done.
 
 Repo: https://github.com/glepeyko/krakow-building-history (branch `main`).
+Live site: https://krakow-building-history.glepeyko.workers.dev/ (Cloudflare
+Workers, set up by the owner; it serves the repo's `main` as static files —
+no config for it in the repo). Anything merged into `main` goes public:
+work on a branch and let the owner merge.
 
-## Current state (iteration 3 merged into main 2026-11-28 as PR #2; iteration 4 on branch `iteration-4`)
+## Current state (iterations 3 and 4 merged into main: PR #2 2026-11-28, PR #3 2026-12-02; iteration 5 planned in PLAN.md)
 - Static site: `index.html`, `assets/style.css`, `assets/script.js`.
   No backend. Preview locally with `python -m http.server 8000`
   (also in `.claude/launch.json` as "site").
