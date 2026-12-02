@@ -1,0 +1,66 @@
+[
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11745426",
+  "address": "Świętego Tomasza 11a",
+  "name": "Kościół Najświętszej Marii Panny na Żłobku",
+  "dating": null,
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_na_%C5%BB%C5%82obku_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11745018",
+  "address": "Plac Świętego Ducha 2",
+  "name": "Kościół Ducha Świętego",
+  "dating": "XVI w.",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Ducha_%C5%9Awi%C4%99tego_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11747525",
+  "address": "Świętego Jana 22",
+  "name": "Kościół św. Urszuli",
+  "dating": null,
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Urszuli_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 2505,
+  "address": "Mikołaja Kopernika 9",
+  "name": "Kościół św. Mikołaja",
+  "dating": "wiek XII",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 4001,
+  "address": "Piekarska 4-10",
+  "name": "Zespół klasztorny ss. Miłosierdzia św. Wincentego a Paulo",
+  "dating": "4 ćw. XIX w.",
+  "wikipedia": null
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11747410",
+  "address": "Świętego Sebastiana 10",
+  "name": "Kościół św. Sebastiana i Rocha",
+  "dating": null,
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Rocha_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11747045",
+  "address": "Sukiennicza 4",
+  "name": "Kościół św. Kolety",
+  "dating": null,
+  "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Kolety_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.206037",
+  "address": "Senacka 1",
+  "name": "klasztor karmelitów bosych, ob. muzeum",
+  "dating": "1611 r.",
+  "wikipedia": null
+ }
+]

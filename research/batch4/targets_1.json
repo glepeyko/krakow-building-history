@@ -1,0 +1,74 @@
+[
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 1670,
+  "address": "Grodzka 52",
+  "name": "Kościół Świętych Apostołów Piotra i Pawła",
+  "dating": "1597 - 1599, 1622-1630, 1719-1720, 1727, 1824, 1899-1903",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 1672,
+  "address": "Grodzka 54",
+  "name": "Kościół św. Andrzeja",
+  "dating": "1079 - 1098, XII w., 1316, ok. 1700-1702 kościół, ok. 1325, k. XVI w., XVI/XVII w., 1608-1610, 1642, 1732, 1843,",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 1673,
+  "address": "Grodzka 56",
+  "name": "Kościół św. Marcina",
+  "dating": "1637 - 1640, po 1655",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Marcina_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 1686,
+  "address": "Grodzka 67",
+  "name": "Kościół św. Idziego",
+  "dating": "1 pocz. XIV w., 1595, XVII w., k. XIX w., 1905",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Idziego_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 1822,
+  "address": "Świętego Idziego 1",
+  "name": "Dom kapitulny przy kościele św. Idziego",
+  "dating": "k. XVIII w.",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 4008,
+  "address": "Pijarska 4",
+  "name": "Kościół Przemienienia Pańskiego",
+  "dating": "1718 - 1728",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Przemienienia_Pa%C5%84skiego_w_Krakowie_(ul._Pijarska)"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 3377,
+  "address": "Plac Mariacki 4",
+  "name": "Prałatówka kościoła Mariackiego",
+  "dating": "1618 - 1619",
+  "wikipedia": null
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": 3378,
+  "address": "Plac Mariacki 5",
+  "name": "Wikarówka kościoła Mariackiego",
+  "dating": "1936",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie"
+ },
+ {
+  "group": "srodmiescie-kosciol",
+  "entry_id": "wd-Q11747250",
+  "address": "Senacka 3",
+  "name": "Kościół św. Michała w Krakowie (Stare Miasto)",
+  "dating": null,
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Micha%C5%82a_w_Krakowie_(Stare_Miasto)"
+ }
+]
