@@ -790,6 +790,10 @@ def main():
     wd_stats = Counter()
     wd_entries = []
     # Owner decisions: Wikidata links known to be wrong (data/research/wd_link_overrides.json).
+    # Wikidata-only entries placed at a wrong address: "move" to the right
+    # one or "drop" (e.g. a demolished building the position matched to a neighbour).
+    entry_overrides = {str(o["entry_id"]): o for o in load_json(RESEARCH / "wd_link_overrides.json")
+                       if o.get("action") in ("move", "drop")} if (RESEARCH / "wd_link_overrides.json").exists() else {}
     blocked_links = {(str(o["entry_id"]), o["wikidata"]) for o in load_json(RESEARCH / "wd_link_overrides.json")
                      if o.get("action") == "block"} if (RESEARCH / "wd_link_overrides.json").exists() else set()
     for item in wd:
@@ -840,6 +844,13 @@ def main():
             item["_gez"] = target
             continue
         if street and number and (item.get("wikipedia") or types & WD_BUILDING_TYPES):
+            ov = entry_overrides.get(f'wd-{item["qid"]}')
+            if ov and ov["action"] == "drop":
+                wd_stats["dropped_by_owner"] += 1
+                continue
+            if ov and ov["action"] == "move":
+                street, number = ov["street"], ov["number"]
+                wd_stats["moved_by_owner"] += 1
             wd_entries.append(wd_entry(item, street, number))
             wd_stats[f"new_entry_by_{how}"] += 1
 
