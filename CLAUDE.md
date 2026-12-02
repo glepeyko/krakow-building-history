@@ -10,7 +10,7 @@ address. See `PLAN.md` for the phased plan and what is done.
 
 Repo: https://github.com/glepeyko/krakow-building-history (branch `main`).
 
-## Current state (after iteration 3, 2026-11-26; PR open, not merged)
+## Current state (iteration 3 merged into main 2026-11-28 as PR #2; iteration 4 on branch `iteration-4`)
 - Static site: `index.html`, `assets/style.css`, `assets/script.js`.
   No backend. Preview locally with `python -m http.server 8000`
   (also in `.claude/launch.json` as "site").
@@ -178,8 +178,29 @@ as a normal description with its numbered sources and NO public AI label
 promote their own texts.
 
 ## Known limitations
+- Iteration 4 (branch `iteration-4`): batch 4 = 46 texts (`"batch": 4`,
+  `ai_draft_unverified`, labelled) from the Katalog Zabytków t. IV parts 2–7
+  (Old Town and Kazimierz/Stradom churches, Judaica, Zwierzyniec; years
+  1971–1995 in library.json), Chmiel, Bałaban, Nowolecki; review doc
+  "Opisy AI do sprawdzenia — iteracja 4"
+  (https://claude.ai/artifact/G9MHgWab1hn2qtHxaKtS8v). 228 addresses now have
+  a historian-sourced text. Katalog church volumes are arranged by object,
+  not by street number: search them with `library_search.py --name`.
+  `wd_link_overrides.json` can also `move` or `drop` Wikidata-only entries
+  (Talmud Tora → Estery 6; Reb Arons Klaus dropped from Józefa 25 — it stood
+  at the demolished Józefa 33).
+- Residents ("Mieszkańcy i firmy w 1913 r."): `data/research/residents_1913.json`
+  `[{street, number, year, entries:[{name, occupation, scan, page}],
+  sources[], checked_on_image: true, status, verification}]` → build.py puts
+  it in `numbers[n].residents`, the page shows it with its sources and an AI
+  note until the owner approves. Every name is read on the page image of the
+  1913 address book (PDF rendered with pdftoppm; the OCR alone is not
+  trusted — it misreads e.g. "Rynek gł. 37" as 17). The book has a
+  street-by-street list of house owners ("Spis właścicieli realności",
+  Rozdział IV, scans 351–399); printed page = scan − 32 for scans 71–303,
+  scan − 38 for the owner list.
 - Building descriptions exist for ~9% of addresses (GEZ + Wikidata + NID)
-  plus 213 AI-researched texts, ALL approved by the owner and shown without
+  plus 213 AI-researched texts from batches 1–3, ALL approved by the owner and shown without
   the AI label: 27 from batch 1 (2026-11-20), 98 from batch 2 (approved
   2026-11-26) and 88 from batch 3 (approved in chat 2026-11-28). Review docs:
   "Opisy AI do sprawdzenia — iteracja 3"
@@ -343,3 +364,10 @@ promote their own texts.
 - 2026-11-28 — Owner approved all 88 batch-3 texts and the former street
   names (121 streets): status `verified`, approved_by owner,
   approved_at 2026-11-28; rebuilt; spot-checks show no AI labels.
+- 2026-11-28…12-02 — Iteration 4 (branch `iteration-4`): PR #2 merged into
+  main on the owner's request; Katalog Zabytków parts 2–7 downloaded (26 of
+  27 library sources cached); batch 4: 55 buildings researched → 46 texts
+  (verified + edited, ai_draft_unverified); move/drop overrides for
+  Wikidata-only entries; "who lived here" pilot from the 1913 address book
+  (20 addresses, names read on page images, second independent check),
+  build + page block + test.
