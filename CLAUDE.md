@@ -375,4 +375,4 @@ promote their own texts.
 - 2026-12-02 — Owner approved all 46 batch-4 texts and the 1913 residents
   lists (status `verified`, approved_by owner); rebuilt; no AI labels left
   on the site (259 texts, 121 street histories, 20 residents lists, all
-  approved). PR #3 open.
+  approved). PR #3 merged into main the same day.
