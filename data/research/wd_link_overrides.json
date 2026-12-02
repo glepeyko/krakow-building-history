@@ -86,5 +86,35 @@
     "url": "https://polona.pl/item-view/50db8941-9445-4c8f-82a1-592381887c0f"
    }
   ]
+ },
+ {
+  "entry_id": "wd-Q9349483",
+  "wikidata": "Q9349483",
+  "action": "move",
+  "street": "Estery",
+  "number": "6",
+  "reason": "Synagoga Talmud Tora stoi przy ul. Estery 6 / Warszauera 2 (Wikipedia); punkt w Wikidanych trafił do sąsiedniego numeru Warszauera 6.",
+  "decided_by": "owner (delegated to Claude, 2026-11-26)",
+  "decided_at": "2026-12-02",
+  "sources": [
+   {
+    "title": "Synagoga Talmud Tora w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Talmud_Tora_w_Krakowie"
+   }
+  ]
+ },
+ {
+  "entry_id": "wd-Q9349418",
+  "wikidata": "Q9349418",
+  "action": "drop",
+  "reason": "Synagoga Reb Arons Klaus stała przy ul. Józefa 33 (Bałaban t. 2, s. 641; Wikipedia); dom rozebrano po 1975 r., a punkt w Wikidanych trafił na Józefa 25.",
+  "decided_by": "owner (delegated to Claude, 2026-11-26)",
+  "decided_at": "2026-12-02",
+  "sources": [
+   {
+    "title": "Synagoga Reb Arons Klaus w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Reb_Arons_Klaus_w_Krakowie"
+   }
+  ]
  }
 ]

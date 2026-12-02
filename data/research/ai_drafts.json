@@ -9319,5 +9319,1856 @@
   },
   "approved_by": "owner",
   "approved_at": "2026-11-28"
+ },
+ {
+  "entry_id": 1670,
+  "address": "Grodzka 52",
+  "text": "Kościół wznieśli jezuici; jako pierwszy fundator wystąpił kardynał Jerzy Radziwiłł, a od 1595 r. król Zygmunt III Waza, na którego decyzję wpłynął ks. Piotr Skarga. [1] W 1596 r. Skarga w imieniu króla wykupił przy ulicy Grodzkiej m.in. dworek kasztelana Joachima Ocieskiego i dom Marcina Stadnickiego, a w następnym roku położono kamień węgielny pod świątynię wzorowaną na rzymskim kościele Il Gesù. [1] Budowę prowadzili kolejno Józef Brizio (1597–1599), Jan Maria Bernardoni (1599–1605) i od 1609 r. architekt królewski Jan Trevano, który w 1619 r. wzniósł obecną kopułę; kościół konsekrowano w 1635 r. [2] Po kasacie zakonu jezuitów (1773) świątynia była m.in. kościołem garnizonowym załogi austriackiej (1796–1809), a około 1830 r. przejęła parafię zburzonej kolegiaty Wszystkich Świętych. [2] Po pożarze w 1719 r. kościół wielokrotnie odnawiano; w latach 1899–1903 restauracją kopuły i fasady kierował architekt Zygmunt Hendel. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 84",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=84"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 85",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=85"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'zapewne za sprawą ks. Piotra Skargi' -> 'na którego decyzję wpłynął ks. Piotr Skarga': the Katalog says 'niewątpliwie pod wpływem', not 'zapewne'",
+    "rephrased two 5+-word runs copied from the Katalog (parish from the demolished collegiate church; Hendel restoration)"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=84",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=85"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "'zakonu' -> 'zakonu jezuitów' (clear reference)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1672,
+  "address": "Grodzka 54",
+  "text": "Romański kościół wzniesiono w latach 1079–1098 z fundacji Sieciecha, palatyna księcia Władysława Hermana. [1] W 1320 r. przeszedł na własność klarysek, które przybyły ze Skały i osiadły przy nim w 1316 r.; dotychczasową kolegiatę przeniesiono wtedy do kościoła św. Idziego. [1] Świątynię niszczyły pożary w latach 1455, 1473 i 1658, a około 1700 r. gruntownie przebudowano jej wnętrze – w 1701 r. dekorację stiukową wykonał Baltazar Fontana, a w 1702 r. powstała polichromia. [1] W latach 1947–1950 kościół częściowo zrekonstruowano pod kierunkiem architekta Stefana Świszczowskiego, a w latach 1953–1964 badali go archeolodzy i historycy architektury. [1,2] Kościół ma bazylikowy korpus z dwiema wieżami od zachodu, a empory nad nawami bocznymi, dostępne od strony klasztoru, według Katalogu (1971) służyły zakonnicom za chór. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 79",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=79"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 80",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=80"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'Od 1320 r. należy do klarysek' (present tense, not stated by the 1971 Katalog) -> 'W 1320 r. przeszedł na własność klarysek'",
+    "'Bazylika ma…' -> 'Kościół ma bazylikowy korpus…' (the Katalog describes a basilican nave, not the title 'bazylika'); the nuns' use of the galleries put in the book's time",
+    "note: the Katalog gives the address as Grodzka 56 (GEZ: 54); the text does not state a number",
+    "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=79",
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=80"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "'w czasach Katalogu' -> 'według Katalogu (1971)' (the year is in the source title; clearer for visitors)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1673,
+  "address": "Grodzka 56",
+  "text": "Według Katalogu Zabytków wcześniejszy kościół św. Marcina stał tu być może już w XII w., bliżej ulicy. [1] W 1612 r. Konstancja z Myszkowskich Bużeńska sprowadziła z Niderlandów karmelitanki bose, które w 1618 r. osiadły przy starym kościele, rozebranym w 1634 r. [1] Obecną świątynię zbudowano w latach 1637–1640, prawdopodobnie według projektu architekta królewskiego Jana Trevano, który wcześniej (1619–1621) wymurował dla zakonnic klasztor; konsekrowano ją w 1644 r. [1] W 1657 r. Szwedzi zamienili kościół na zbór, w 1787 r. zakonnice go opuściły, a od 1816 r. służy ewangelikom. [1] W ołtarzu głównym z 1870 r. umieszczono obraz Henryka Siemiradzkiego „Uciszenie burzy na morzu” z 1882 r. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 47",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=47"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 48",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=48"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Marcina_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'nieco bliżej ulicy' -> 'bliżej ulicy' ('nieco' is not in the Katalog for the earlier church)",
+    "painting subject given as its title in quotes instead of a copied phrase"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=47",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=48"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1686,
+  "address": "Grodzka 67",
+  "text": "Kościół zbudowano w pierwszej połowie XIV w.; do 1567 r. patronat nad nim sprawowali benedyktyni z Sieciechowa i ród Tęczyńskich. [1] W 1595 r. cały patronat przejęli dominikanie, którzy – prawdopodobnie kosztem Tęczyńskich – podwyższyli mury prezbiterium, przedłużyli nawę o jedno przęsło i nakryli ją nowym sklepieniem. [1] Do połowy XIX w. kościół otaczała zabudowa, m.in. drewniany zajazd od północy, rozebrany po 1853 r. [1] Stalle prezbiterium złożono w 1629 r. głównie z części późnorenesansowego nagrobka św. Jacka, wykonanego w latach 1581–1583 przez nieznanego rzeźbiarza ze Lwowa dla jego kaplicy w kościele dominikanów. [3] Neogotycka wieżyczka na sygnaturkę pochodzi z 1862 r., a według Katalogu (1971) kościół obsługiwali wówczas księża ormiańskokatoliccy. [1,2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 164",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=164"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 165",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=165"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 166",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=166"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Idziego_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=164",
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=165",
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=166"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "'w czasach opracowania Katalogu' -> 'według Katalogu (1971) … wówczas' (clearer time reference)",
+    "'dla kaplicy' -> 'dla jego kaplicy' (whose chapel: St Hyacinth's, as the page says)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1822,
+  "address": "Świętego Idziego 1",
+  "text": "Barokowy dom kapitulny przy kościele św. Idziego ma dwa adresy, ul. Podzamcze 1 i ul. św. Idziego 1; jego budowę rozpoczęto pod koniec XVIII w., a przebudowano go w 1940 r. [1] To jednopiętrowy budynek nakryty łamanym dachem polskim. [1] W maju 2008 r. wpisano go do rejestru zabytków, a według hasła w Wikipedii w budynku działa samorządowy żłobek nr 1. [1]",
+  "sources": [
+   {
+    "title": "Dom kapitulny przy kościele św. Idziego w Krakowie – Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'stoi na rogu ulic' removed: the article gives two addresses but does not say it stands on a corner",
+    "'powstał pod koniec XVIII w.' -> 'jego budowę rozpoczęto…' (infobox field 'rozpoczęcie budowy')"
+   ],
+   "checked_urls": [
+    "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "'według artykułu' -> 'według hasła w Wikipedii' (which article)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 4008,
+  "address": "Pijarska 4",
+  "text": "Pijarów sprowadził z Włoch do Polski Władysław IV, a w 1654 r. Jan Kazimierz pozwolił im założyć kolegium w Krakowie. [1] W 1663 r. pijarzy otrzymali zgodę na hospicjum na Kazimierzu, a w latach 1673–1674 kupili kamienicę przy ulicy św. Jana, gdzie w 1685 r. konsekrowano kaplicę Przemienienia Pańskiego. [1] W 1695 r. podskarbi Hieronim Lubomirski podarował im sąsiedni plac z browarem i zniszczoną kamienicą „Pod Bażanty”, a w 1718 r. ówczesny rektor kazał rozebrać kamienicę i założyć fundamenty kościoła. [1] Świątynię zbudowano według planów architekta Kacpra Bażanki: dolny kościół był gotowy w 1721 r., a górny konsekrowano w 1728 r. [2] Około 1733 r. dekorację rzeźbiarską i malarską wykonali artyści sprowadzeni z Brna, m.in. Franciszek Eckstein, a fasadę według projektu Franciszka Placidiego wzniesiono w latach 1759–1761. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 113",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=113"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 114",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=114"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Przemienienia_Pa%C5%84skiego_w_Krakowie_(ul._Pijarska)",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'zakonnicy osiedlili się najpierw na Kazimierzu' corrected: the Katalog names a hospice on ul. św. Jana already in 1654 (Baryczka) and the Kazimierz hospice in 1663 -> 'w 1663 r. otrzymali zgodę na hospicjum na Kazimierzu'",
+    "rephrased 5+-word runs copied from the Katalog (Władysław IV sentence, 'kamienicą Pod Bażanty i browarem', 'kościół dolny ukończono w 1721')",
+    "removed the name 'Wincenty Ślegielski' -> 'ówczesny rektor': the page image (scan 113, rendered from the PDF) prints 'Slegielski' with no accent on the S (accents on 'oczyścił' in the same line are clear), so 'Ślegielski' is not supported"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=113",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=114"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "split the long first sentence in two (both keep marker [1])"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 3377,
+  "address": "Plac Mariacki 4",
+  "text": "Według Nowoleckiego (1880) dom powstał z dwóch budynków: jeden w 1377 r. sprzedał Janowi Panczerowi biskup poznański Mikołaj, a później stał się on własnością archiprezbitera kościoła Mariackiego; drugi kupił w 1591 r. od Jana Bielickiego archiprezbiter Hieronim Powodowski. [1] W domu tym zmarł Wincenty Łańcucki, archiprezbiter kościoła Mariackiego, rektor Uniwersytetu Jagiellońskiego i senator Rzeczypospolitej Krakowskiej. [1,2] W 1884 r. budynek (wówczas nr 375) należał do probostwa kościoła Mariackiego. [3] Katalog Zabytków nazywa ten dom prałatówką i opisuje zbiór dzieł sztuki w nim, przeważnie z kościoła Mariackiego, m.in. obrazy z legendą św. Katarzyny z tryptyku Hansa Suessa z Kulmbachu (1514–1515), ufundowanego przez Jana Bonera. [4] Dwa obrazy z tego cyklu zaginęły w czasie II wojny światowej w Niemczech. [4]",
+  "sources": [
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 131",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=157"
+   },
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 132",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 52",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 77",
+    "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=77"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "old number 375 moved from the 1880 sentence to the 1884 sentence: Nowolecki 1884 s. 52 states 'Plac Maryacki 4 (375)'; on the 1880 page it is only aligned by OCR order",
+    "small rewording of a run copied from Nowolecki ('z czasem przeszedł na własność')",
+    "confirmed: Katalog skan 77 heads the collection 'PRAŁATÓWKA, Plac Mariacki nr 4'",
+    "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=157",
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50",
+    "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=77"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "made clear that 'prałatówka' is this house (Katalog heading 'PRAŁATÓWKA, Plac Mariacki nr 4'); split the long last sentence in two (both [4])"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 3378,
+  "address": "Plac Mariacki 5",
+  "text": "Według Nowoleckiego (1880) dom należący do funduszu kościoła Mariackiego zbudowano w 1757 r. na miejscu starego, opuszczonego budynku jako mieszkanie dla wikariuszy i zakrystiana. [1] W 1884 r. właścicielem domów nr 4 i 5 przy placu Mariackim było probostwo kościoła Mariackiego. [2] Wikipedia podaje, że pierwszą wikarówkę wzniesiono tu w 1631 r., a w połowie XVIII w. przebudowano ją według projektu Franciszka Placidiego; z powodu złego stanu rozebrano ją w 1934 r. [3] Po sporze, czy nie zostawić placu Mariackiego otwartego na Mały Rynek, zbudowano nową wikarówkę według projektu Franciszka Mączyńskiego, ukończoną w 1936 r. [3]",
+  "sources": [
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 132",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 52",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+   },
+   {
+    "title": "Wikarówka Kościoła Mariackiego w Krakowie – Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "removed '(wówczas nr 376)': the 'Nr nowy' column is missing from the OCR of Nowolecki 1880 p. 132, the number was inferred from entry order (as instructed, removed unless the page states it)"
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50",
+    "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11747250",
+  "address": "Senacka 3",
+  "text": "Klasztor karmelitów bosych powstał w pierwszej połowie XVII w. z dawniejszych budynków, przede wszystkim renesansowego pałacu zwanego Malowanym Dworem, który w 1610 r. podarował zakonnikom kasztelan bełski Andrzej Tęczyński; kościół św. Michała Archanioła i św. Józefa wzniesiono głównie z datków wiernych w latach 1611–1637. [1] W 1797 r. Austriacy usunęli karmelitów do Czernej, a ich skonfiskowane budynki przeznaczyli na więzienie. [1] W latach 1872–1874 dawny kościół przebudowano na biura sądowe: nawę główną zburzono, tworząc dziedziniec, na piętrze urządzono salę sądową, a wschodnią część prezbiterium zamieniono na dziedziniec straceń. [2] Przy wejściu od ulicy Senackiej 1 umieszczono marmurową tablicę upamiętniającą proces Ludwika Waryńskiego i towarzyszy z lat 1879–1880. [3] W 1954 r. miasto przekazało dawne budynki więzienne Muzeum Archeologicznemu, a podczas remontu w latach 1958–1966 zburzono budynek na południe od bramy przy ulicy Senackiej 3 i postawiono w jego miejscu nowy gmach, z którego korzystała Polska Akademia Nauk. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 74",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 75",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 76",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Micha%C5%82a_w_Krakowie_(Stare_Miasto)",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "rephrased 5+-word runs copied from the Katalog (1797 sentence; Waryński plaque)",
+    "'na miejscu zburzonego domu przy bramie, pod nr 3, postawiono nowy budynek dla PAN' -> the Katalog's wording: the building south of the entrance gate at Senacka 3 was pulled down and a new one, used by PAN, built",
+    "plaque sentence no longer in present tense (the Katalog is from 1978)"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "full name 'Ludwika Waryńskiego' for visitors"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11745426",
+  "address": "Świętego Tomasza 11a",
+  "text": "Kościół Najświętszej Marii Panny „na Żłobku” powstał przy ul. św. Jana na miejscu kamienicy zwanej Bróg, w której mieścił się zbór ewangelicki; w 1591 r. tłum spalił zbór. [1,2] W 1622 r. Zygmunt III oddał opuszczony plac Stanisławowi Lubomirskiemu, a ten w 1624 r. podarował go bernardynom ze Stradomia. [1] Papież Urban VIII zezwolił na budowę kościoła w 1641 r.; stanął on przy klasztorku istniejącym od 1631 r. i w 1647 r. opisywano go jako nowo zbudowany. [2] W 1788 r. prymas Michał Poniatowski usunął bernardynów i oddał kościół bazylianom, którzy go zaniedbali, tak że w 1796 r. budynki opustoszały. [3,4] Na licytacji w 1801 r. opuszczone budynki kupił Maciej Knotz i od 1802 r. urządził w nich oberżę „Pod Królem Węgierskim”, później zwaną Hotelem Saskim, a z dawnego kościoła zrobił salę balową. [5,6]",
+  "sources": [
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 130 (skan 28)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=28"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 131 (skan 29)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=29"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 132 (skan 30)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=30"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 133 (skan 31)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=31"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 145 (skan 43)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=43"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 146 (skan 44)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=44"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_na_%C5%BB%C5%82obku_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "All facts confirmed on Chmiel scans 28-31, 43, 44, 51 (1591 burning, 1622/1624, 1631/1641/1647, 1788, 1796, 1801, 1802, ballroom, 1913/14 cinema).",
+    "Removed the 6th sentence (cinema 'Sztuka' 1913-1914, scan 51) to meet the 2-5 sentence limit; source 7 (scan 51) dropped.",
+    "Address: text places the church on ul. św. Jana and does not claim it stood at św. Tomasza 11a (scan 43 only says the hotel had a side gate/half frontage on św. Tomasza)."
+   ],
+   "checked_urls": [
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=28",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=29",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=30",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=31",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=43",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=44",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=51"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 1: split the dangling participle 'spalony' so it is clear the congregation's house was burnt.",
+    "Sentence 5: 'je' replaced by 'opuszczone budynki' (clear reference)."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11745018",
+  "address": "Plac Świętego Ducha 2",
+  "text": "Kościół Świętego Ducha należał do klasztoru i szpitala duchaków (kanoników de Saxia), których po pobycie w Sławkowie i na Prądniku osadzono w obrębie murów Krakowa w 1244 r. [1,2] Szpital, według Nowoleckiego ufundowany przez biskupa Jana Prandotę dla kobiet i podrzutków, pozostawał pod zarządem zakonu aż do jego wygaśnięcia w 1788 r., a potem służył chorym wenerycznie i umysłowo. [1] Najstarsza wzmianka o samym kościele pochodzi z 1333 r.; po pożarze w 1528 r. odbudował go włoski mistrz murarski Antoni Morosi. [3] Według Wikipedii zakon skasowano w 1783 r., a kościół wyłączono wtedy z kultu i urządzono w nim skład wełny. [3] Mimo protestów, m.in. Jana Matejki, który na znak sprzeciwu zrzekł się honorowego obywatelstwa Krakowa, kościół zburzono w 1892 r. [3]",
+  "sources": [
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 135",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=161"
+   },
+   {
+    "title": "Ambroży Grabowski, Kraków i jego okolice (wyd. 1900) (1900), s. 172",
+    "url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=190"
+   },
+   {
+    "title": "Wikipedia: Kościół Ducha Świętego w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Ducha_%C5%9Awi%C4%99tego_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Ducha_%C5%9Awi%C4%99tego_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Removed the Tomkowicz sentence (theatre 'stood' in 1891 on the hospital site): it reads as contradicting the 1892 demolition of church and hospital (Wikipedia) and the text had 6 sentences; Tomkowicz source dropped, Wikipedia renumbered [4]->[3].",
+    "Disputed end of the order (Nowolecki: lasted to 1788; Wikipedia: dissolved 1783, last member died 5 years later): 1783 sentence now attributed to Wikipedia; 1788 already attributed to Nowolecki.",
+    "Other claims confirmed: 1244 / Sławków / Prądnik (Grabowski s. 172 footnote), Prandota, women and foundlings, syphilis/insane hospital (Nowolecki s. 135), 1333, 1528, Morosi, wool store, Matejko, 1892 (Wikipedia). Text does not claim the church stood at Plac św. Ducha 2."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=161",
+    "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=190",
+    "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page=130",
+    "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Ducha_%C5%9Awi%C4%99tego_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11747525",
+  "address": "Świętego Jana 22",
+  "text": "Kościół św. Urszuli stał na narożniku ulic św. Jana i św. Marka; Chmiel umiejscowił go w narożnej części kamienicy nr 22. [1,4] Według Chmiela w 1609 r. Walerian Montelupi przeznaczył swój narożny dom na szpital i sprowadził do Krakowa bonifratrów, a fundacja miała być podziękowaniem za wyleczenie króla Zygmunta III z febry w 1608 r. przez brata tego zakonu. [1] Kościół, przerobiony z domu Montelupich, powstał po 1615 r.; Chmiel przypuszczał, że jego wezwanie upamiętniało Urszulę, żonę Sebastiana Montelupiego. [1,2] W 1664 r. kazimierski snycerz Jakub Nieśniowski wykonał dla niego nowy, rzeźbiony ołtarz główny. [3] Po przeniesieniu bonifratrów na Kazimierz dekretem króla saskiego Fryderyka Augusta z 1812 r. opuszczone budynki kupił w 1818 r. Maciej Knotz, właściciel oberży przy ul. św. Jana, a od 1830 r. urządzono w nich teatr publiczny, który według Grabowskiego działał tu do 1842 r. [5,6,7,8]",
+  "sources": [
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 227 (skan 133)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=133"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 232 (skan 138)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=138"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 233 (skan 139)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=139"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 236 (skan 142)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=142"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 238 (skan 144)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=144"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 239 (skan 145)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=145"
+   },
+   {
+    "title": "Adam Chmiel, Domy krakowskie: ulica św. Jana, cz. 2 (liczby or. parzyste 2–32) (1924), s. 147 (skan 45)",
+    "url": "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=45"
+   },
+   {
+    "title": "Ambroży Grabowski, Kraków i jego okolice (wyd. 1900) (1900), skan 230",
+    "url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=229"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Urszuli_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "1664 kept: on scan 139 Chmiel's own prose says the altars were remade 'w roku 1664' and the contract body says 'w roku teraźniejszym 1664'; only the contract heading reads 1654 (OCR or misprint).",
+    "Sentence 1: the page (scan 133, 142) does place the church in the corner part of 'dzisiejszej' (1924) kamienica l. or. 22; now attributed to Chmiel.",
+    "1609 foundation now attributed to Chmiel (Grabowski gives 1612, not cited).",
+    "Church dedication: Chmiel writes 'zdaje się' (scan 138) - marked as his supposition.",
+    "1812 decree: marker corrected - the decree starts on scan 144, so [5] added; the painting sentence (scan 144) removed to keep 5 sentences.",
+    "Theatre: scan 45 says the 1830 theatre was set up in the 'budynki bonifraterskie', not specifically 'w dawnym kościele' - corrected to 'w nich' (the buildings).",
+    "Merged the 1812/1818 and 1830/1842 sentences to meet the 2-5 sentence limit."
+   ],
+   "checked_urls": [
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=133",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=138",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=139",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=142",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=144",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=145",
+    "https://dbc.wroc.pl/dlibra/publication/6421/edition/5956/content#scan=45",
+    "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=229"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 3: awkward 'przypuszczalnie wiązał' rephrased as 'Chmiel przypuszczał, że...'."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 2505,
+  "address": "Mikołaja Kopernika 9",
+  "text": "Pierwszy, romański kościół św. Mikołaja wzniesiono przy drodze z Krakowa na Ruś w XI lub w 1. połowie XII w., a w XIV w. pełnił już funkcję parafialną dla Wesołej. [2] Prawo patronatu należało dawniej do opatów tynieckich, którzy według Grabowskiego odstąpili je Akademii Krakowskiej w 1400 r. (Wikipedia podaje, że benedyktyni przekazali kościół Akademii w 1467 r.); proboszczem mógł być niegdyś tylko doktor teologii, członek Akademii. [1,2] Spalony przez Szwedów w 1655 r. kościół odbudowano w latach 1677–1684 w stylu barokowym, a na początku XX w. powiększono go o nawę boczną i zakrystię według projektu Aleksandra Biborskiego. [2] Grabowski wyróżniał wśród jego zabytków brązową chrzcielnicę odlaną w 1536 r. kosztem Stanisława Czayki i jego żony Katarzyny. [1] Obok kościoła stoi XIV-wieczna latarnia umarłych, przeniesiona tu w 1871 r. z dziedzińca szpitala św. Walentego na Kleparzu. [2]",
+  "sources": [
+   {
+    "title": "Ambroży Grabowski, Kraków i jego okolice (wyd. 1900) (1900), s. 196",
+    "url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=214"
+   },
+   {
+    "title": "Wikipedia: Kościół św. Mikołaja w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Disputed date of the transfer to the Academy: Grabowski 1400 vs Wikipedia 1467 - both now stated and attributed; marker [1] -> [1,2].",
+    "'wtedy' -> 'dawniej' (Grabowski: 'niegdyś', not tied to 1400).",
+    "Other claims confirmed (Grabowski s. 196; Wikipedia: XI/1st half XII c., road to Ruś, Wesoła parish in XIV c., 1655, 1677-1684, Biborski, lantern 1871 from św. Walenty)."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=214",
+    "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 2: avoid repeating 'dawniej'."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 4001,
+  "address": "Piekarska 4-10",
+  "text": "Zespół przy ul. Piekarskiej tworzą, licząc od wschodu, dawny dom sierot (nr 4), dawna szkoła (nr 6), dom zgromadzenia z przylegającą kaplicą (nr 8–10) i dawna ochronka (nr 12). [1] Siostry Miłosierdzia św. Wincentego a Paulo (szarytki) przybyły do Krakowa w 1714 r., a na Kazimierz w 1876 r.; ich dom zgromadzenia wzniesiono w latach 1878–1879 na parceli kupionej i przekazanej siostrom przez księżnę Marcelinę Czartoryską. [1,2] Neogotycką kaplicę Matki Boskiej Niepokalanie Poczętej wzniesiono w latach 1887–1889 według projektu architekta Jacka Matusińskiego; budowę zainicjowała i sfinansowała przełożona Barbara Ryszewska. [1] Dom sierot postawiono w latach 1883–1884 na posesji kupionej z funduszy księżnej Marii Ogińskiej, po rozebraniu tzw. Domu Kazimierczyka, a szkołę w latach 1885–1886. [3]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 119",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=119"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 121",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=121"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 122",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=122"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Ogińska: the Katalog (scan 122) says the plot was bought with her funds, not that the orphanage was built with her money - corrected.",
+    "Kaplica: rephrased a 6-word run copied from the Katalog ('z inicjatywy i fundacji przełożonej Barbary Ryszewskiej'); 1887-1889 = start of building / consecration.",
+    "Other claims confirmed on KZS iv-5 scans 119, 121, 122."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=119",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=121",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=122"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11747410",
+  "address": "Świętego Sebastiana 10",
+  "text": "Kościół św. Sebastiana, zwany też kościołem św. Rocha, stał poza murami miasta, na wzniesieniu wśród rozlewisk, a nadana w 2. połowie XIX w. nazwa ulicy św. Sebastiana jest jego pamiątką. [1,3] Wzniesiono go z inicjatywy rajców krakowskich w 1528 r. jako kaplicę szpitala dla chorych wenerycznie, do którego trafiali też chorzy w czasie epidemii. [3] Tomkowicz podaje, że kościół poświęcono w 1598 r. i że początkowo stał na kępie pośród zarybionej sadzawki, a w 1688 r. już wśród bagna. [1] Drewniana świątynia spłonęła w 1655 r. podczas oblężenia Krakowa przez Szwedów i została odbudowana najpóźniej w 1677 r. [3] Uszkodzony przez huragan w 1793 r. kościół opustoszał, a w 1821 r. chorych przeniesiono do szpitala św. Ducha i świątynię zlikwidowano; Grabowski wymienia ją wśród kościołów zburzonych. [3,2]",
+  "sources": [
+   {
+    "title": "Stanisław Tomkowicz, Ulice i place Krakowa w ciągu dziejów: ich nazwy i zmiany postaci (1926), s. 209",
+    "url": "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page=226"
+   },
+   {
+    "title": "Ambroży Grabowski, Kraków i jego okolice (wyd. 1900) (1900), s. 212",
+    "url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=230"
+   },
+   {
+    "title": "Wikipedia: Kościół św. Sebastiana i Rocha w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Rocha_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Rocha_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "kept",
+   "removed": [
+    "No change. All claims confirmed (Tomkowicz s. 209; Grabowski s. 212 list of demolished churches; Wikipedia). Text does not place the church at no. 10 (Wikipedia: near today's ul. św. Sebastiana)."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page=226",
+    "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page=230",
+    "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Rocha_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 4: 'spalono podczas obrony' -> 'spłonęła podczas oblężenia', as Wikipedia states it (who set the fire is not in the text). Second clause made to agree with the new subject ('została odbudowana')."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q11747045",
+  "address": "Sukiennicza 4",
+  "text": "Kaplica św. Kolety należała do klasztoru koletek na Stradomiu, którego zabudowania stoją u zbiegu ulic Koletek i Sukienniczej. [1,4] Koletki przybyły do Krakowa razem z bernardynami w 1453 r.; po pobycie na Kazimierzu przeniesiono je w 1592 r. na Stradom, gdzie według Katalogu Zabytków Sztuki w 1593 r. (Wikipedia podaje 1583 r.) Zygmunt Dembiński ufundował im murowany, piętrowy klasztor, czyli dzisiejsze skrzydło wschodnie. [1,4] Zniszczony przez Szwedów w 1655 r. i odbudowany w latach 1660–1680 klasztor otrzymał w 1739 r., staraniem przełożonej Marianny Rusockiej, osobną kaplicę przy refektarzu, z ołtarzem, w którym stały figury św. Kolety i św. Franciszka. [1,2] Według Katalogu zakon skazano na wymarcie w 1789 r., a w 1820 r. dwie ostatnie siostry przeniesiono do bernardynek przy kościele św. Józefa (Wikipedia podaje lata 1788 i 1823); ołtarz kaplicy trafił do kaplicy św. Anny przy kościele bernardynów. [2,4] Od 1852 r. budynki należały do Towarzystwa Dobroczynności, które urządziło w nich schronisko dla sierot, a w latach 1881–1882 dobudowało skrzydła od ul. Koletek i Sukienniczej na dom starców, z nową kaplicą w narożnym ryzalicie. [2,3]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 115",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=115"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 116",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=116"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 117",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=117"
+   },
+   {
+    "title": "Wikipedia: Kaplica św. Kolety w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Kolety_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Kolety_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Disputed dates now attributed: foundation 1593 (Katalog) vs 1583 (Wikipedia); dissolution 1789 (Katalog) vs 1788 (Wikipedia); last nuns moved 1820 (Katalog) vs 1823 (Wikipedia). Markers [1]->[1,4] and [2]->[2,4].",
+    "Other claims confirmed on KZS iv-5 scans 115-117 (1453, 1592, 1593, 1655, 1660-80, 1739, Rusocka, figures, 1789, 1820, altar to St Anne's chapel, 1852, orphanage, 1881-82 wings, corner risalit chapel).",
+    "Text does not claim the chapel stood at Sukiennicza 4 (Wikipedia: chapel no longer exists; complex at Koletek 12)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=115",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=116",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=117",
+    "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Kolety_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.206037",
+  "address": "Senacka 1",
+  "text": "Budynek przy ul. Senackiej 1 powstał z dawnego kościoła Michała Archanioła i św. Józefa, należącego do klasztoru karmelitów bosych. [1,3] Klasztor urządzono w 1. połowie XVII w. w starszych budynkach, m.in. w renesansowym pałacu zwanym Malowanym Dworem, który Andrzej Tęczyński ofiarował karmelitom w 1610 r., a kościół wznoszono w latach 1611–1637 przede wszystkim z datków wiernych. [1] W 1797 r. Austriacy wysiedlili karmelitów do Czernej, a ich skonfiskowany kościół i klasztor przeznaczono na więzienie. [1] W latach 1872–1874 kościół przebudowano na sąd: rozebrano nawę główną, tworząc dziedziniec, a w transepcie urządzono na piętrze salę rozpraw; wtedy też elewacje otrzymały neorenesansowy wystrój. [2] Przy wejściu umieszczono tablicę poświęconą procesowi Ludwika Waryńskiego i towarzyszy z lat 1879–1880, a w 1954 r. dawne budynki więzienne przekazano Muzeum Archeologicznemu. [3,2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 74",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 75",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 76",
+    "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Rephrased runs of 5+ words copied from the Katalog (copyrighted): 'głównie z ofiar wiernych w (latach)', 'władze austriackie przeniosły ... do Czernej, a ... kościół i klasztor zamieniono na więzienie', 'z tego okresu pochodzi neorenesansowy wystrój elewacji', 'upamiętniająca proces Ludwika Waryńskiego i jego towarzyszy'.",
+    "'należą do Muzeum' (present) -> 'przekazano Muzeum' in 1954 (the 1978 Katalog cannot vouch for today).",
+    "Claims confirmed on KZS iv-3 scans 74-76; Senacka 1 is named there as the former court building = rebuilt church (scans 75, 76)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75",
+    "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 584,
+  "address": "Bożego Ciała 26",
+  "text": "Kościół ufundował około 1340 r. król Kazimierz Wielki jako świątynię parafialną miasta Kazimierza. [1] Budową kierował warsztat budowlany prowadzony przez rodzinę Czipserów: mistrz Piotr ukończył prezbiterium w 1387 r., a dwa lata później wykonał filary dzielące nawy. [1] W 1405 r. król Władysław Jagiełło i biskup Piotr Wysz osadzili przy kościele kanoników regularnych laterańskich z Kłodzka, którzy w 1412 r. objęli parafię. [1] Po pożarze z 1556 r. odbudowano wieżę, którą w drugim dwudziestoleciu XVII w., za prepozyta Marcina Kłoczyńskiego, podwyższono i nakryto hełmem; od 1899 r. aż do I wojny światowej kościół z przerwami remontowano, a pracami kierował architekt Karol Knaus. [1] Jest to gotycka, trójnawowa bazylika z cegły, z romboidalnymi wzorami z zendrówki na ścianach korpusu. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 72",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=72"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 73",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=73"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_Bo%C5%BCego_Cia%C5%82a_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Tower: 'w pierwszej połowie XVII w.' -> 'w drugim dwudziestoleciu XVII w.' (the Katalog's own wording, scan 72).",
+    "Removed 'nowego' (miasta Kazimierza): not on the page.",
+    "'warsztat murarzy z rodziny Czipserów' -> 'warsztat budowlany prowadzony przez rodzinę Czipserów' (page: 'strzecha budowlana kierowana przez rodzinę Czipserów').",
+    "Removed the gloss 'ciemnej, zeszklonej cegły' for zendrówka (not on scan 73); patterns are on the korpus, said so.",
+    "Text had 6 sentences: merged the tower and Knaus sentences (both [1]); rephrased the Knaus clause to avoid a near-verbatim run from the Katalog."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=72",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=73"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Last sentence: awkward 'w której ściany korpusu wpleciono' reworded."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 2685,
+  "address": "Krakowska 48",
+  "text": "W 1688 r. biskup krakowski Jan Małachowski zezwolił na założenie klasztoru w Krakowie trynitarzom, którzy przybyli ze Lwowa; był to zakon powołany do wykupywania chrześcijańskich jeńców z niewoli. [1] Zakonnicy urządzili najpierw, w 1689 r., kaplicę w kamienicy na Kazimierzu podarowanej przez starostę oświęcimskiego Józefa Adama Lubowieckiego. [1] W 1741 r. poświęcono kamień węgielny pod kościół z fundacji wojewodziny inflanckiej Heleny z Potockich Morsztynowej, lecz już w 1743 r. budowę przerwano z braku pieniędzy. [1] Obecną późnobarokową świątynię wzniesiono w latach 1752–1758 pod kierunkiem kazimierskiego majstra murarskiego Jakuba Kłapińskiego, a w 1758 r. ją konsekrowano. [1,2] Gdy w 1796 r. trynitarze wymarli, w kościele urządzono magazyn wojskowy, a w 1812 r. świątynię razem z klasztorem przejęli bonifratrzy. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 84",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=84"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 85",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=85"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tej_Tr%C3%B3jcy_w_Krakowie_(ul._Krakowska)",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Last sentence rephrased: 'Po wymarciu trynitarzy w 1796 r. kościół zamieniono na magazyn wojskowy' copied the Katalog verbatim (copyright)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=84",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=85"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 3: 'fundowany' could be read as referring to the cornerstone; reordered.",
+    "Sentence 4: ending reworded ('a w 1758 r. ją konsekrowano')."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 4719,
+  "address": "Skałeczna 15-16",
+  "text": "Pierwszy kościół na Skałce, romański, powstał zapewne w XI w. i według przekazu Jana Długosza miał kształt wysokiej rotundy; w XIV w., również według Długosza, Kazimierz Wielki ufundował tu kościół gotycki. [1] Od 1472 r. świątynia należy do paulinów, których Jan Długosz sprowadził z Jasnej Góry, aby szerzyli kult św. Stanisława. [1] Grożący zawaleniem stary kościół rozebrano w 1733 r., a obecny, późnobarokowy, zbudowano w latach 1733–1742; zaprojektował go Antoni Gerhard Müntzer z Brzegu, budowę dokończył Antoni Solari z Warszawy, a konsekracja odbyła się w 1751 r. [1,2] W latach 1876–1880, z inicjatywy Józefa Łepkowskiego, kryptę przebudowano tak, by służyła za miejsce pochówku zasłużonych. [2] Do 1923 r. kościół był parafialny, potem parafię przeniesiono do kościoła Bożego Ciała. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 19",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=19"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 20",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=20"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_i_%C5%9Bw._Stanis%C5%82awa_Biskupa_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Text had 6 sentences: merged the first two (both [1]).",
+    "Rephrased two near-verbatim Katalog runs ('według planów architekta Antoniego Gerharda Müntzera z Brzegu'; 'przebudowano kryptę z przeznaczeniem na groby ... zasłużonych')."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=19",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=20"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 4718,
+  "address": "Skałeczna 12-14",
+  "text": "Zgromadzenie sióstr augustianek powołał w Polsce w 1565 r. prowincjał augustianów o. Szymon Mniszek, a zatwierdzono je w 1583 r. [1] Siostry mieszkały początkowo w drewnianym domu przy ul. Piekarskiej, podarowanym im w 1581 r.; budowę klasztoru w obecnym miejscu rozpoczęto około 1586 r. i ukończono w 1633 r. [1] Podczas najazdu szwedzkiego w latach 1655–1656 klasztor zrabowano i spalono, a odbudowa trwała do około 1665 r. [1] W 1727 r. zakonnice otrzymały od augustianów kaplicę św. Moniki, zwaną Węgierską, przy kościele św. Katarzyny, a w 1728 r. połączono ją z klasztorem gankiem nad ul. Skałeczną. [1,2] W latach 1893–1897 główny budynek klasztorny przebudowano i nadbudowano o drugie piętro, a w latach 1935–1937 przekształcono jego fasadę od ulicy. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 108",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 109",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'rozpoczęły/ukończyły' (the sisters) -> impersonal 'rozpoczęto/ukończono' as on scan 108.",
+    "Removed 'krytym' (ganek): the cited pages 108–109 do not describe the walkway as covered."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 4717,
+  "address": "Skałeczna 10",
+  "text": "Budynek wzniósł w latach 1906–1908 budowniczy Władysław Kaczmarski jako szkołę klasztorną sióstr augustianek, staraniem przełożonej Weroniki Sikora i z funduszy zgromadzenia. [3] Siostry korzystały z niego do 1914 r. [3] To dwupiętrowy gmach z cegły, z wejściem w lekko wysuniętej środkowej części zwieńczonej schodkowym szczytem i z fryzem arkadkowym biegnącym wokół całego budynku. [3] W latach 60. XX w. połączono go z głównym budynkiem klasztoru piętrowym łącznikiem z bramą wjazdową. [2] W czasie opracowywania Katalogu Zabytków (wydanego w 1994 r.) budynek dzierżawił Wydział Farmacji Akademii Medycznej. [1,3]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 108",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 109",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 111",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=111"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'z inicjatywy przełożonej Weroniki Sikora' (5-word run from the Katalog) -> 'staraniem przełożonej Weroniki Sikora'."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=108",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=109",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=111"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5161,
+  "address": "Stradomska 4-6",
+  "text": "Misjonarzy sprowadził do Krakowa z Chełmna w 1682 r. biskup krakowski Jan Małachowski; jeszcze w tym samym roku zaczęli oni skupować działki i domy wzdłuż głównej ulicy Stradomia. [1] W kamienicy kupionej w 1686 r. urządzili na piętrze kaplicę, a kamień węgielny pod kościół położono w 1693 r. [1] Obecną świątynię zbudowano w latach 1719–1728, m.in. z fundacji biskupa sufragana Michała Szembeka, według projektu architekta Kacpra Bażanki; konsekrowano ją w 1732 r. [1,2] Wzorem dla wnętrza były rzymskie dzieła Francesca Borrominiego, a dla fasady kościół Sant'Andrea al Quirinale Gianlorenza Berniniego. [2] Fasada pozostała nieukończona: projekty jej dokończenia i budowy wież z lat 1888–1914 nie zostały zrealizowane, a w 1960 r. odnowiono ją według projektu Wiktora Zina i Stanisława Marczyńskiego. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 46",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=46"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 47",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=47"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawr%C3%B3cenia_%C5%9Bw._Paw%C5%82a_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Rephrased 'Wnętrze wzorowano na rzymskich budowlach Francesca Borrominiego' (near-verbatim Katalog run)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=46",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=47"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5168,
+  "address": "Stradomska 12-14",
+  "text": "Klasztor i szpital bożogrobców, czyli kanoników Stróżów Grobu Świętego, ufundował według Długosza Kazimierz Wielki w 1360 r., a według aktu fundacyjnego królowa Elżbieta Łokietkówna w 1375 r. [1] Kościół św. Jadwigi, klasztor i szpital zbudowano za pierwszego przeora (1375–1389), a prace przy kościele zakończono po 1451 r. kosztem kasztelana krakowskiego Jana z Czyżowa. [1] Po zniszczeniach szwedzkich z 1656 r. zabudowania odbudowano w stylu barokowym, a kościół ponownie konsekrowano w 1674 r. [1] W 1796 r. zabudowania przejęli Austriacy, a po 1798 r. przebudowali cały zespół na klasycystyczny gmach, w który wtopiono zachodnią część dawnego kościoła. [1,2] W gmachu mieścił się potem m.in. austriacki urząd celny (do 1815 r.), poczta (1847–1859), komenda krakowskiego korpusu wojsk austriackich (1859–1918), a do 1939 r. dowództwo krakowskiego okręgu Wojska Polskiego. [1]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 122",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=122"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 123",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=123"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jadwigi_w_Krakowie_(na_Stradomiu)",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "'w który wtopiono dawny kościół' -> 'zachodnią część dawnego kościoła' (scans 122–123: only the western part / two western bays are absorbed into the building).",
+    "Rephrased 'W 1796 r. kościół i klasztor zajęli Austriacy, którzy po 1798 r.' (verbatim Katalog run)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=122",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=123"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 4: removed the contradiction of turning the church into a building that absorbs part of the church.",
+    "Sentence 5: explicit subject ('W gmachu')."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5612,
+  "address": "Trynitarska 9-11",
+  "text": "Gmach szpitala bonifratrów przy ul. Trynitarskiej wzniesiono w latach 1897–1906 na miejscu dawnego ogrodu, według projektu Teodora Talowskiego. [1] Budowę zainicjował przeor Laetus Bernatek, a szpital miał uczcić 50 lat rządów cesarza Franciszka Józefa I; budowę sfinansowało państwo, a częściowo prywatni ofiarodawcy. [1] W czasie I wojny światowej budynek zajęło wojsko austriackie i urządziło w nim szpital wojskowy. [1] Po 1929 r., staraniem przeora Kajetana Matyska, nadbudowano drugie piętro i dostawiono dwupiętrową część gospodarczą, która połączyła szpital z klasztorem. [1] Neogotycką fasadę zdobi kuta krata z datami 1848 i 1898, upamiętniającymi jubileusz cesarza, oraz rzeźby z 1906 r., m.in. popiersie św. Jana Bożego. [1]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 100",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=100"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Szpital_Zakonu_Bonifratr%C3%B3w_%C5%9Bw._Jana_Grandego_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Rephrased 'pięćdziesięciolecie panowania cesarza Franciszka Józefa I' (5-word run from the copyrighted Katalog) as '50 lat rządów cesarza Franciszka Józefa I'; all facts confirmed on kzs-iv-5 scan 100 (heading 'Dawny szpital bonifratrów … ul. Trynitarskiej nr 11').",
+    "Source titles updated to the citation printed by library_search now (1 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=100"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "'pieniądze dało państwo' → 'budowę sfinansowało państwo' (smoother wording)."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1011,
+  "address": "Józefa Dietla 30",
+  "text": "Według tradycji wspólnota bernardynek powstała w latach 1453–1454, gdy przebywał w Polsce św. Jan Kapistran, a w 1459 r. kasztelan sandomierski Jan Hińcza z Rogowa ufundował dla sióstr drewniany kościół i klasztor. [1] Pierwsze zabudowania spłonęły w 1476 r., odbudowane jako murowane zniszczył kolejny pożar w 1556 r., a obecny barokowy kościół powstał w latach 1660–1680. [1,2] Po kasacie klasztoru w 1788 r. budynki przeszły w ręce prywatnych właścicieli, a kościół służył kolejno jako magazyn soli (1822–1840), tytoniu (1840–1860) i do 1926 r. żelaza. [1,2] W 1926 r. budynki częściowo wykupiono ze składek publicznych, a w 1929 r. podarowano je państwu, by urządzić w nich kościół garnizonowy i jego probostwo. [1] Po gruntownej restauracji w latach 1932–1936, w której znaczny udział miał Carlo Celano, włoski architekt i rzeźbiarz, kościół ponownie konsekrowano w 1936 r. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 29",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=29"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 30",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=30"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Agnieszki_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Rephrased three 5+-word runs copied from the Katalog ('w czasie pobytu w Polsce św. Jana Kapistrana', 'Skarbowi Państwa na kościół i probostwo garnizonu', 'włoskiego architekta i rzeźbiarza Carlo Celano').",
+    "'budynki sprzedano osobom prywatnym' → 'przeszły w ręce prywatnych właścicieli' (the Katalog names one buyer, Aleksander Romiszewski, then a series of private owners).",
+    "'odbudowane w murze' → 'odbudowane jako murowane' (as the page says); marker of sentence 2 → [1,2] because 'barokowy' is on scan 30.",
+    "Source titles updated to the citation printed by library_search now (2 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=29",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=30"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5793,
+  "address": "Świętego Wawrzyńca 6",
+  "text": "Parterowy budynek przy ul. św. Wawrzyńca 6 należał do zabudowań klasztoru kanoników regularnych przy kościele Bożego Ciała i powstał zapewne w XVII w. [1] Stoi równolegle do ulicy i jest wbudowany w mur, który otacza ogród klasztorny; ten odcinek muru, od strony ul. św. Wawrzyńca, wzniesiono prawdopodobnie w pierwszej połowie XVII w. [1,2] W XIX i XX w. budynek przebudowano; Katalog Zabytków Sztuki odnotował, że w jego czasach mieściła się tu pralnia miejska. [1]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 103",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=103"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 104",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=104"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Removed 'laterańskich': the cited pages say only 'kanoników regularnych'.",
+    "Rephrased 'włączony w mur otaczający ogród klasztorny' (5-word Katalog run); facts confirmed (section VIII on scan 103, wall no. 2 on scan 104).",
+    "Source titles updated to the citation printed by library_search now (2 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=103",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=104"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 583,
+  "address": "Bożego Ciała 24",
+  "text": "Dom przy ul. Bożego Ciała 24 to długi budynek poklasztorny, który zbudowali kanonicy regularni w XVI–XVII w. [1,2] Stoi prostopadle do ulicy i przedłuża ku zachodowi południowe skrzydło przy zachodnim wirydarzu klasztoru Bożego Ciała, a wraz z innymi zabudowaniami zamyka obszerny dziedziniec między klasztorem a kościołem. [1,2] W XIX i XX w. został przekształcony; piwnice pochodzą z XVII w., a wystawki na poddaszu zrekonstruowano po 1957 r. [2] Katalog Zabytków Sztuki opisywał go jako budynek mieszkalny, w którym mieściły się też pomieszczenia instytucji. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 96",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=96"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 4: Kazimierz i Stradom. Kościoły i klasztory, cz. 1 (1987), skan 103",
+    "url": "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=103"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Removed 'laterańscy': the cited pages say only 'kanoników regularnych'.",
+    "Rephrased 'prostopadle do ul. Bożego Ciała, na przedłużeniu pd. skrzydła zach. wirydarza' (near-verbatim Katalog run).",
+    "Sentence 1 marker [2] → [1,2] ('długi dom poklasztorny' is on scan 96).",
+    "Source titles updated to the citation printed by library_search now (2 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=96",
+    "https://repozytorium.ispan.pl/Content/31763/kzs-t04-z04.pdf#page=103"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Past tense 'opisywał' to match 'mieściły się' (state at the time of the Katalog)."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5959,
+  "address": "Plac Wolnica 1",
+  "text": "Ratusz dawnego miasta Kazimierz stoi na jego rynku, zwanym Wolnicą; murowany gmach zaczęto wznosić w 1414 r., a najstarszą znaną Tomkowiczowi wzmiankę o nim, dotyczącą kramów pod ratuszem, zapisano w 1434 r. [1,4] W 1578 r. budowano wieżę ratuszową, a 1 sierpnia 1792 r. na ratuszu kazimierskim zlicytowano sukno i urządzenie sklepu zbankrutowanego kupca Joela Jolowicza. [1,3] Według Tomkowicza w 1805 r. ogłoszono licytacyjną sprzedaż budynku bez zegara wieżowego, do której jednak nie doszło; Wikipedia datuje wystawienie ratusza na licytację na 1806 r. [1,4] Tomkowicz podaje, że w 1876 r. miasto odnowiło ratusz i znacznie rozbudowało go od południa, aby umieścić w nim szkołę, a prace projektował architekt Żołdani; Wikipedia datuje tę rozbudowę na lata 1875–1876 i przypisuje projekt Stefanowi Żołdaniemu. [1,4] W 1880 r. Nowolecki notował budynek jako własność gminy miasta Krakowa i siedzibę szkoły izraelickiej; od 1947 r. budynek zajmuje Muzeum Etnograficzne. [2,4]",
+  "sources": [
+   {
+    "title": "Stanisław Tomkowicz, Ulice i place Krakowa w ciągu dziejów: ich nazwy i zmiany postaci (1926), skan 236",
+    "url": "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page=235"
+   },
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 211",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=237"
+   },
+   {
+    "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 2 (1656–1868) (1936), s. 422",
+    "url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=460"
+   },
+   {
+    "title": "Ratusz kazimierski w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Ratusz_kazimierski_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ratusz_kazimierski_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Disputed dates now attributed to their sources: sale 1805 (Tomkowicz) vs 1806 (Wikipedia); extension 1876 by 'archit. Żołdani' (Tomkowicz) vs 1875–1876 by Stefan Żołdani (Wikipedia).",
+    "Merged sentences 1–2 and 2–3 to stay within 5 sentences; every fact keeps the marker of the source that states it. All claims confirmed (Tomkowicz scan 236, Nowolecki 1880 s. 211, Bałaban t. 2 s. 422, Wikipedia raw)."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page=235",
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=237",
+    "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=460",
+    "https://pl.wikipedia.org/wiki/Ratusz_kazimierski_w_Krakowie"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Fixed ambiguous 'w której' (read as the gmina, not the building)."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5061,
+  "address": "Starowiślna 9",
+  "text": "Urszulanki, sprowadzone do Polski w 1857 r., osiadły najpierw w Poznaniu, a gdy w 1875 r. zaborca nakazał im opuścić miasto, przeniosły się do Krakowa. [1] Parcelę przy ul. Starowiślnej 9 kupił dla sióstr Paweł Popiel w 1875 r., a budynek wzniesiono w 1893 r., za przełożonej Stanisławy Sułkowskiej. [3] W budynek częściowo wbudowano neoromańską kaplicę Świętej Rodziny, poświęconą w 1894 r.; gmach klasztoru, w który ją włączono, wzniesiono w latach 1893–1894 według projektu Rajmunda Meusa i Bronisława Górskiego, a inicjatorkami budowy były przełożona Stanisława Sułkowska i bł. Urszula Ledóchowska. [1] Pierwotną polichromię kaplicy namalowała bł. Urszula Ledóchowska; w 1958 r. zastąpiła ją nowa, wykonana przez Irenę Gérard. [2] W ogrodzie klasztornym stoją trzy drewniane altany z końca XIX w. oraz oranżeria z 1908 r., zaprojektowana przez Adama Czunkę. [4]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 124",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=124"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 125",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=125"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 127",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=127"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 5: Kazimierz i Stradom. Kościoły i klasztory, cz. 2 (1994), skan 129",
+    "url": "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=129"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Sentence 3 corrected: in the Katalog the dates 1893–94, the initiators and the architects grammatically belong to the monastery building the chapel is built into ('Kaplica włączona w budynek klasztoru, wzniesiony w l. 1893—94 …'); only the consecration 1894 is stated for the chapel itself. Also rephrased the 7-word run 'z inicjatywy przełożonej Stanisławy Sułkowskiej i bł. Urszuli Ledóchowskiej'.",
+    "Source titles updated to the citation printed by library_search now (4 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=124",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=125",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=127",
+    "https://repozytorium.ispan.pl/Content/31764/kzs-t04-z05.pdf#page=129"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Dropped 'według Katalogu' – the whole text comes from the Katalog, so the phrase implied the other sentences did not; 'klasztor' → 'gmach klasztoru' for clarity."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 637,
+  "address": "Świętej Bronisławy 5",
+  "text": "Fundację kościoła Salwatora na Zwierzyńcu od czasów Długosza łączy się z Piotrem Włostowicem ze Skrzynna, a pierwsza wzmianka, o poświęceniu świątyni pod wezwaniem Salwatora, pochodzi z 1148 r. [1] Mury we wschodniej części kościoła pochodzą z budowli z kamiennych ciosów, wznoszonej około lub w drugiej połowie XII w., którą badacze rekonstruują jako bazylikę filarową; same początki świątyni pozostają niewyjaśnione, choć prowadzono tu badania archeologiczne. [1] Kościół, zniszczony zapewne w 1587 r., gdy Kraków oblegały wojska arcyksięcia Maksymiliana, odbudowano w latach 1604–1622, skracając go i dostawiając zachodnią wieżę; prace ukończyła ksieni norbertanek Dorota Kątska. [2] Po spaleniu przez Szwedów w 1656 r. odnowiono go w latach 1662–1673, a podczas prac w latach 1973–1983 odsłonięto i zrekonstruowano część murów romańskich. [2,3] Otaczający kościół cmentarz, obwiedziony murem w 1622 r., poszerzono w latach 1841–1844 i używano do 1886 r.; w jego mur włączono grobowiec norbertanek z 1837 r. [4]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 79",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=79"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 80",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=80"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 81",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=81"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 83",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=83"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Sentence 2: the Romanesque basilica is a reconstruction ('rekonstruowany jest jako … bazylika filarowa'), so it is now marked as the researchers' reconstruction; dating 'ok. lub w 2. poł. w. XII' kept exactly.",
+    "Rephrased Katalog runs 'mimo badań archeologicznych nie wyjaśnione', 'oblężenia Krakowa przez wojska arcyksięcia Maksymiliana', 'Spalony przez Szwedów 1656'.",
+    "Source titles updated to the citation printed by library_search now (4 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=79",
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=80",
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=81",
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=83"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 636,
+  "address": "Świętej Bronisławy 2a",
+  "text": "Kaplica świętych Małgorzaty i Judyty była prawdopodobnie od początku kaplicą cmentarza morowego pod opieką klasztoru norbertanek. [1] Pierwsza kaplica, zapewne drewniana, spłonęła w 1587 r., a następna, zbudowana około 1604 r., spłonęła w 1657 r. [1] Obecną drewnianą kaplicę na planie ośmioboku wzniesiono w latach 1680–1690 staraniem ksieni Justyny Oraczowskiej i poświęcono w 1690 r. [1] Restaurowano ją w latach 1895–1898, a gruntowny remont z nową aranżacją wnętrza przeprowadzono w latach 1984–1986; ołtarz główny z pierwszej połowy XVII w. przeniesiono tu w latach 70. XX w. z kościoła Salwatora. [1] Dawny cmentarz, położony najprawdopodobniej wokół kaplicy, poświęcono jako morowy w 1707 r., a wyrywkowe badania archeologiczne potwierdziły pochówki z XVII i XVIII w. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 85",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=85"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 7: Zwierzyniec, Nowy Świat, Półwsie Zwierzynieckie (1995), skan 86",
+    "url": "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=86"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Ma%C5%82gorzaty_i_%C5%9Bw._Judyty",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "Sentence 5: the Katalog says the cemetery lay 'najprawdopodobniej wokół kaplicy' – the guess is now marked; other facts confirmed on scans 85–86.",
+    "Source titles updated to the citation printed by library_search now (2 title(s): '(None)' → publication year)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=85",
+    "https://repozytorium.ispan.pl/Content/31772/kzs-t04-z07.pdf#page=86"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "Sentence 2: completed the elliptical clause (added the repeated verb 'spłonęła' and the subject 'kaplica').",
+    "Removed 'ostatni' – it was 'the latest' only as of the Katalog (1995), not today."
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q9349331",
+  "address": "Kupa 14",
+  "text": "Synagogę Mizrachi wzniesiono w latach 1920–1924 według projektu Zygmunta Prokesza; inicjatorami budowy byli członkowie Mizrachi, organizacji ortodoksyjnej. [1] Był to niewielki budynek dostawiony od północy do synagogi Izaaka. [1] W czasie II wojny światowej Niemcy całkowicie zdewastowali bóżnicę, która potem przez wiele lat stała w ruinie. [1] Fundacja Ronalda S. Laudera odbudowała synagogę i urządziła w niej ośrodek kultury żydowskiej; parter łączy przejście z sąsiednią synagogą Izaaka. [1] Z pierwotnego wyposażenia nic się nie zachowało; o dawnej funkcji przypominają jedynie półokrągłe okna. [1]",
+  "sources": [
+   {
+    "title": "Synagoga Mizrachi w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Mizrachi_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Mizrachi_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: removed 'syjonistycznej' — the cited Wikipedia page says only 'ortodoksyjnej organizacji Mizrachi' (Katalog skan 65 is not cited)",
+    "s1: rephrased 'z inicjatywy członków ortodoksyjnej organizacji Mizrachi' (verbatim Wikipedia run)",
+    "s5: 'z dawnego wystroju' -> 'z pierwotnego wyposażenia' (Wikipedia speaks of furnishings, not decoration)",
+    "address: text names no street number (Wikipedia Kupa 16 / Katalog Jakuba 21 / our point Kupa 14) — OK"
+   ],
+   "checked_urls": [
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Mizrachi_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s4: dangling participle ('Odbudowana…, mieści') rewritten with an explicit subject; 'sąsiednią synagogą' named as the synagogue of Izaak from s2"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 464,
+  "address": "Bocheńska 4",
+  "text": "Dom modlitwy Szejrit B'nei Emuna (z hebrajskiego „Pozostałe Dzieci Wiary”) wzniesiono w 1914 r. według projektu Lamensdorfa, któremu Katalog Zabytków Sztuki daje imię Herman, a Wikipedia — Henryk. [1,2] Poza salą modlitw mieściła się w nim również szkoła talmudyczna. [2] Podczas II wojny światowej Niemcy zdewastowali synagogę, choć sam budynek przetrwał niemal bez szkód; po wojnie Tymczasowy Zarząd Państwowy urządził w nim magazyn mebli, a w piwnicach składowano zboże. [2] Katalog Zabytków Sztuki odnotował, że gmach użytkował zakładowy ośrodek kultury Miejskiego Przedsiębiorstwa Komunikacyjnego. [1] W latach 90. XX w. budynek odnowiono dla służby zdrowia i Collegium Medicum UJ; z dawnego charakteru zostały tylko półkoliście zamknięte okna parteru. [1,2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 60",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=60"
+   },
+   {
+    "title": "Synagoga Szejrit Bne Emuna w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Szejrit_Bne_Emuna_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Szejrit_Bne_Emuna_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: removed 'bractwa' — neither page calls Szejrit B'nei Emuna a brotherhood",
+    "s1: translation corrected to Wikipedia's 'Pozostałe Dzieci Wiary' (text had 'Pozostali Synowie Wiary')",
+    "s1: 'Hermana (Henryka)' -> each first name attributed to its source (Katalog skan 60: Herman; Wikipedia: Henryk)",
+    "s3: 'zdewastowali wnętrze' -> 'zdewastowali synagogę' (Wikipedia says the synagogue was devastated)"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=60",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Szejrit_Bne_Emuna_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1289,
+  "address": "Estery 12",
+  "text": "Dom modlitwy na piętrze kamienicy przy ul. Estery 12 założyli w 1871 r. chasydzi z Bobowej, zwolennicy cadyków z rodu Halberstamów; obok sali modlitw działała szkoła talmudyczna. [1] Katalog Zabytków Sztuki wymienia go wśród modlitewni Kazimierza jako Dom Modlitwy im. Halberstama. [2] Hitlerowcy zdewastowali synagogę w czasie II wojny światowej, a po wojnie mieściła się tu pracownia stolarska, później mieszkania. [1] W 1996 r. miasto przekazało budynek Stowarzyszeniu Wspólnota Brata Alberta, które urządziło w nim noclegownię i stołówkę dla ubogich i bezdomnych. [1] W 2001 r. budynek zwrócono Gminie Wyznaniowej Żydowskiej w Krakowie. [1]",
+  "sources": [
+   {
+    "title": "Synagoga chasydów z Bobowej w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "kept",
+   "removed": [],
+   "checked_urls": [
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie&action=raw",
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 3445,
+  "address": "Beera Meiselsa 17",
+  "text": "Dom modlitwy B'nei Emuna stoi na narożniku ul. Meiselsa i placu Nowego, na gruncie, który od 1489 r. do końca XVIII w. należał do krakowskich złotników. [1] Budynek wzniesiony w 1886 r. zaprojektował architekt Jacek Matusiński; inicjatorami budowy byli Lejb Schudmak i Züssman Schenker, do których według Katalogu Zabytków Sztuki należała posesja. [1] Po 1939 r. modlitewnię opuszczono i zdewastowano; Niemcy urządzili w budynku stolarnię, a po wojnie służył jako warsztat i magazyn. [1,3] W latach 1990–1993 (według Wikipedii 1988–1993) Fundacja Judaica wyremontowała go i przystosowała dla Centrum Kultury Żydowskiej według projektu Dariusza Gruszki, a polichromie sufitu zrekonstruowano; centrum otwarto 24 listopada 1993 r. [1,2,3] W dawnej sali mężczyzn zachowały się wnęka na aron ha-kodesz i marmurowa tablica z hebrajskimi napisami z 1931 r., upamiętniająca zmarłych związanych z modlitewnią, m.in. Lejba Schudmaka. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+   },
+   {
+    "title": "Synagoga Bne Emuna w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Bne_Emuna_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Bne_Emuna_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s2: rephrased the Katalog run 'z inicjatywy właścicieli posesji Lejba Schudmaka i Züssmana Schenkera' and 'wg projektu arch. Jacka Matusińskiego' (copyrighted, 5+ words); founders attributed to the Katalog, since Wikipedia names the Bne Emuna society",
+    "s4: renovation dates attributed — Katalog skan 58: 1990–3, Wikipedia: 1988–1993"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58",
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Bne_Emuna_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s2: removed the repeated 'go … go' and split the clauses",
+    "s3: 'budynek opustoszał' clashed with the German carpentry workshop in the same building; now the prayer house was abandoned and devastated (Katalog: 'opuszczony, uległ dewastacji')"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q9349046",
+  "address": "Beera Meiselsa 18",
+  "text": "Dom modlitwy Chewra Tehilim, czyli Bractwa Psalmowego, od którego wziął nazwę, stanął w 1896 r. na narożniku ulic Meiselsa i Bożego Ciała; według Katalogu Zabytków Sztuki budową kierował J. Kopald. [1,2] Na parterze była sala modlitw dla mężczyzn, na piętrze sala dla kobiet, a w budynku mieściła się też szkoła talmudyczna; w 1931 r. przebudowano go według projektu Salomona Jonklera. [2] Po zdewastowaniu wnętrza w czasie II wojny światowej budynek od 1951 r. zajmował Zespół Pieśni i Tańca „Krakowiacy” (w Katalogu Zabytków Sztuki: „Krakus”); w 2001 r. synagogę zwrócono Gminie Wyznaniowej Żydowskiej, a zespół wyprowadził się w 2006 r. [1,2] W 2008 r. odkryto w głównej sali barwne malowidła ścienne z widokami Jerozolimy, grobu Racheli i Ściany Płaczu oraz wizerunkami zwierząt biblijnych. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+   },
+   {
+    "title": "Synagoga Chewra Thilim w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: builder 'J. Kopald' attributed to the Katalog ('według Katalogu Zabytków Sztuki'), because Wikipedia names Nachman Kopald as designer",
+    "s3: Katalog (skan 59) names the then user Zespół „Krakus”, Wikipedia „Krakowiacy” — both forms now attributed; marker [2] -> [1,2]"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Chewra_Thilim_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 573,
+  "address": "Bożego Ciała 13",
+  "text": "Dom modlitwy Chewra Tehilim, czyli Bractwa Psalmowego, od którego wziął nazwę, stanął w 1896 r. na narożniku ulic Meiselsa i Bożego Ciała; według Katalogu Zabytków Sztuki budową kierował J. Kopald. [1,2] Na parterze była sala modlitw dla mężczyzn, na piętrze sala dla kobiet, a w budynku mieściła się też szkoła talmudyczna; w 1931 r. przebudowano go według projektu Salomona Jonklera. [2] Po zdewastowaniu wnętrza w czasie II wojny światowej budynek od 1951 r. zajmował Zespół Pieśni i Tańca „Krakowiacy” (w Katalogu Zabytków Sztuki: „Krakus”); w 2001 r. synagogę zwrócono Gminie Wyznaniowej Żydowskiej, a zespół wyprowadził się w 2006 r. [1,2] W 2008 r. odkryto w głównej sali barwne malowidła ścienne z widokami Jerozolimy, grobu Racheli i Ściany Płaczu oraz wizerunkami zwierząt biblijnych. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+   },
+   {
+    "title": "Synagoga Chewra Thilim w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: builder 'J. Kopald' attributed to the Katalog ('według Katalogu Zabytków Sztuki'), because Wikipedia names Nachman Kopald as designer",
+    "s3: Katalog (skan 59) names the then user Zespół „Krakus”, Wikipedia „Krakowiacy” — both forms now attributed; marker [2] -> [1,2]"
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Chewra_Thilim_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q9348972",
+  "address": "Józefa 22",
+  "text": "Synagoga Ahawat Tora (z hebrajskiego „Miłość Tory”) powstała na początku XX w. w kamienicy przy ul. Józefa 22. [1] Katalog Zabytków Sztuki wymienia ją pod tym adresem wśród znanych z przekazów modlitewni Kazimierza. [2] Podczas II wojny światowej hitlerowcy zdewastowali synagogę, a po wojnie przerobiono ją na mieszkania. [1] Z pierwotnego wyposażenia nic nie przetrwało; dawną funkcję zdradzają jedynie dwa małe, półkoliście zamknięte okna na drugim piętrze. [1]",
+  "sources": [
+   {
+    "title": "Synagoga Ahawat Tora w Krakowie — Wikipedia, wolna encyklopedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Ahawat_Tora_w_Krakowie"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Ahawat_Tora_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "kept",
+   "removed": [],
+   "checked_urls": [
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Ahawat_Tora_w_Krakowie&action=raw",
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q9349452",
+  "address": "Józefa 15",
+  "text": "W kamienicy przy ul. Józefa 15 mieścił się dom modlitwy Stowarzyszenia Modlitwy i Dobroczynności Chasydów Radomskich, czyli chasydów z Radomska. [1,2] Modlitewnię urządzono z inicjatywy tego stowarzyszenia pod koniec XIX w., a obok sali modlitwy działała także szkoła talmudyczna. [2] Podczas II wojny światowej modlitewnia została zdewastowana przez Niemców, a po wojnie urządzono w niej mieszkania i lokal usługowy. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+   },
+   {
+    "title": "Synagoga Stowarzyszenia Modlitwy i Dobroczynności Chasydów Radomszczańskich w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s3 reworded (was close to the Wikipedia sentence 'Podczas II wojny światowej hitlerowcy zdewastowali synagogę'); all claims supported (Katalog skan 58: 'Stowarzyszenie Modlitwy i Dobroczynności Chasydów Radomskich, ul. Józefa nr 15'; Wikipedia: end of 19th c., talmudic school, devastated in WWII, flats and a service unit after the war)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58",
+    "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s3: 'synagoga' -> 'modlitewnia' to match the term used in s2 (same place, clearer for the reader)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "wd-Q9349584",
+  "address": "Ciemna 6",
+  "text": "W okresie międzywojennym chasydzi z Radomska, zwolennicy cadyków z rodu Rabinowiczów, założyli synagogę w podwórzu przy ul. Ciemnej. [1] W czasie II wojny światowej bóżnica została zdewastowana przez Niemców. [1] Później budynek zajęła dyrekcja Małopolskiej Kasy Chorych. [1]",
+  "sources": [
+   {
+    "title": "Synagoga chasydów z Radomska w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: dropped 'tu' and 'własną' (the article says only that the synagogue was founded by Radomsko Hasidim in the courtyard on Ciemna; 'własną' not stated; no house number named because Wikipedia gives Ciemna 10, our entry Ciemna 6).",
+    "s2 reworded (was near-verbatim Wikipedia) and spelling 'bożnicę' -> 'bóżnica'.",
+    "s3 kept: Wikipedia says the Małopolska Kasa Chorych directorate is 'obecnie' in the building (the article's statement is dated; Kasy Chorych were abolished, infobox names NFZ) - 'Później' is safe."
+   ],
+   "checked_urls": [
+    "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie",
+    "https://pl.wikipedia.org/w/index.php?title=Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie&action=raw"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s1: word order ('założyli synagogę w podwórzu przy ul. Ciemnej'); still no house number"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.217175",
+  "address": "Jakuba 21",
+  "text": "Stojącą tu bóżnicę ufundował Izaak Jakubowicz, zwany reb Ajzykiem, bankier i senior krakowskich Żydów, który 30 kwietnia 1638 r. uzyskał na jej budowę zgodę króla Władysława IV. [1,3] Kiedy budynek był już pod dachem, zaprotestował proboszcz kościoła Bożego Ciała, a także biskup krakowski; prace wstrzymano w 1640 r., a ukończono je w 1644 r. [1,3] W 1773 r. władze austriackie wyceniły ją na 36 000 złotych polskich, najwyżej spośród wszystkich bóżnic Kazimierza. [1] Podczas okupacji niemieckiej całe wyposażenie wnętrza zostało zniszczone, a po wojnie budynek służył m.in. jako pracownia rzeźbiarska i konserwatorska oraz rekwizytornia Teatru STU. [1,2] W 1981 r. wnętrze zniszczył pożar; od 1983 r. trwał remont, a w 1987 r. prowadzono prace konserwatorskie przy malowidłach ściennych. [2]",
+  "sources": [
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 50",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=50"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 51",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=51"
+   },
+   {
+    "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 1 (1304–1655) (1931), s. 261",
+    "url": "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page=303"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Izaaka_Jakubowicza_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s2: 'a za nim biskup' -> 'a także biskup' (Bałaban s. 261 names only the provost; Katalog skan 50 names provost and bishop together, no order); opening reworded (was verbatim Bałaban 'Gdy już budowa była pod dachem').",
+    "s5: the murals work is dated 1987 in Katalog skan 51 ('Od 1983 w remoncie. 1987 prace konserwatorsko-badawcze przy malowidłach ściennych'); text implied it ran from 1983 - corrected.",
+    "Spelling 'bożnic'/'Bożnicę' -> 'bóżnic'/'Bóżnicę'. Other claims confirmed (Katalog skan 50: founder, banker, senior, 1638 permit, stop 1640, finish 1644, 36.000 złp. highest of all Kazimierz synagogues, furnishings totally destroyed 1939-45; skan 51: sculptors' and conservation studios, Teatr Stu props store, fire 1981; Bałaban s. 261: 30 April 1638, protest of the Corpus Christi provost when under the roof)."
+   ],
+   "checked_urls": [
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=50",
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=51",
+    "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page=303"
+   ]
+  },
+  "editor": {
+   "changes": [
+    "s1: added 'Stojącą tu' so the reader knows which synagogue is meant (no new fact)"
+   ]
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 3011,
+  "address": "Kupa 4",
+  "text": "W spisie Nowoleckiego z 1880 r. posesja przy ul. Kupa oznaczona numerem 137/134a figuruje jako własność szpitala ubogich Żydów. [1] W 1884 r. właścicielem domu przy ul. Kupa 4 (lc. 137) był fundusz szpitala ubogich Żydów. [2]",
+  "sources": [
+   {
+    "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 58",
+    "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=76"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 33",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=31"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: '137 (dawniej 134a)' -> 'numerem 137/134a': the 1880 line reads 'Szpital ubogich żydów, 137/134a, 142, ul. Kupa'; the book does not say 134a is a former number (other owners hold 137/134b and 137/134c, so it looks like a sub-parcel). s2: dropped 'Także' (1880 holding was only part of lc. 137). 1884 line confirmed: 'Fundusz szpitala ubogich żydów, ul. Kupa 4 (137)'."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=76",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=31"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5281,
+  "address": "Szeroka 14",
+  "text": "W 1884 r. właścicielem domu przy ul. Szerokiej 14 (lc. 233a) był Samuel Buttner. [1] Księga adresowa z 1913 r. wymienia pod tym adresem Feiglę Buttner jako właścicielkę realności. [2]",
+  "sources": [
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 27",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=26"
+   },
+   {
+    "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 74",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=74"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "kept",
+   "removed": [
+    "Nothing removed. 1884 skan 27: 'Buttner Samuel, ul. Szeroka 14 (233a)'. 1913 skan 74 confirmed on the page IMAGE (pdftoppm 220 dpi, crop): under 'Buttner Bernard' the line '— Feigla, wł. realn., Szeroka 14.' is clearly legible."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=26",
+    "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=74"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 5285,
+  "address": "Szeroka 20",
+  "text": "Według Majera Bałabana w spisie majątków z 1773 r. dom stojący wówczas na tej posesji należał do Febusa Abrahamowicza, którego meble i kosztowności oszacowano na 4000 złotych, jedną z najwyższych sum w tej rubryce spisu. [1,2] W 1884 r. dom (lc. 239) miał kilku współwłaścicieli, wśród nich Markusa i Kailę Tygnerów. [3,4,5]",
+  "sources": [
+   {
+    "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 2 (1656–1868) (1936), s. 479",
+    "url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=517"
+   },
+   {
+    "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 2 (1656–1868) (1936), s. 480",
+    "url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=518"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 59",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 31",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=30"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 40",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=39"
+   }
+  ],
+  "wikipedia": null,
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s1: 'dom ten' -> 'dom stojący wówczas na tej posesji' (register dates the present building to 1895). Bałaban s. 480: 'Febus Abrahamowicz (Szeroka 20), którego meble i kosztowności są oszacowane na 4.000 zł.', third in the column after Kalahora and Aronowicz; s. 479 describes the 1773 survey column.",
+    "s2: 'wielu' -> 'kilku' and two Nowolecki 1884 pages added as markers [4,5] (skan 31 'Frithauf Salomon, ul. Szeroka 20 (239)', skan 40 'Kosches Izaak, Estera, ul. Szeroka 20 (239)'), because the cited Tygner page alone (skan 59 'Tygner Markus, Kaila, ul. Szeroka 20 (239)') does not show other co-owners. No new names added to the text."
+   ],
+   "checked_urls": [
+    "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=517",
+    "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=518",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=30",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=39"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
+ },
+ {
+  "entry_id": 1645,
+  "address": "Grodzka 28-30",
+  "text": "Na miejscu obecnego budynku w pierwszej połowie XIV w. stanęły dwa gotyckie domy: północny (nr 28), zwany Kamienicą Książąt Łabędzkich lub Protkowicowską, i południowy (nr 30), zwany Gubinowską. [1] Oba spłonęły w wielkim pożarze miasta w 1850 r.; jeszcze tego samego roku zastąpił je jeden budynek o podwójnym adresie, zaprojektowany przez Piotra Barańskiego i Teofila Żebrawskiego, który w 1927 r. przebudował Beniamin Torbe. [1] W 1884 r. właścicielem domu nr 28 (lc. 65) był Antoni Bożewski. [2] Księga adresowa z 1913 r. wymienia pod nr 28 kupca Markusa Tignera, właściciela realności, który prowadził tu skład futer, kapeluszy i czapek oraz pracownię kuśnierską. [3,4] W oficynie na podwórzu działała bóżnica stowarzyszenia modlitwy i dobroczynności imienia Mordechaja Tignera, przebudowana w 1931 r. w duchu modernizmu według projektu Izaaka Goldbergera i Izraela Messingera i otwarta w 1932 r.; od lat 70. XX w. oficyna popadła w ruinę. [1,5]",
+  "sources": [
+   {
+    "title": "Kamienica przy ulicy Grodzkiej 28/30 w Krakowie – Wikipedia",
+    "url": "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie"
+   },
+   {
+    "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 27",
+    "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=25"
+   },
+   {
+    "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 287",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=287"
+   },
+   {
+    "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 497",
+    "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=497"
+   },
+   {
+    "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 11",
+    "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=11"
+   }
+  ],
+  "wikipedia": "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie",
+  "status": "verified",
+  "researched_at": "2026-11-28",
+  "batch": 4,
+  "verification": {
+   "verdict": "corrected",
+   "removed": [
+    "s2 reworded (word order was close to the Wikipedia sentence).",
+    "s4: 'podaje jako właściciela' -> 'wymienia pod nr 28 ..., właściciela realności': the entry reads 'Tigner Markus, kupiec, wł. realn., Grodzka 28' - it gives his address and that he owned real estate, not explicitly that he owned no. 28. Both 1913 lines confirmed on the page IMAGES (skan 287 name list; skan 497 furriers: 'Tigner Markus, Grodzka 28, skład futer, kapeluszy i czapek oraz pracownia kuśnierska'), clearly legible.",
+    "Spelling 'bożnica' -> 'bóżnica'. Other claims confirmed: Wikipedia (two 14th-c. houses, names, 1850 fire, Barański/Żebrawski, Torbe 1927, synagogue rebuilt 1931 by Goldberger and Messinger, opened 1932, ruin since the 1970s); Nowolecki 1884 skan 26 'Bożewski Antoni, ul. Grodzka 28 (65)'; Katalog skan 11 'Stowarzyszenie Modłów i Dobroczynności im. Mordechaja Tignera, ul. Grodzka nr 28'."
+   ],
+   "checked_urls": [
+    "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie",
+    "https://pl.wikipedia.org/w/index.php?title=Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie&action=raw",
+    "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=25",
+    "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=287",
+    "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=497",
+    "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=11"
+   ]
+  },
+  "editor": {
+   "changes": []
+  },
+  "approved_by": "owner",
+  "approved_at": "2026-12-02"
  }
 ]

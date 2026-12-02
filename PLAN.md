@@ -31,6 +31,14 @@ about its street, its block, and what stands nearby.
   text), NID rows as entries, Wikidata↔GEZ gap pass, nearby de-duplication,
   split same-named streets. Waiting: owner review of the 98 texts.
 
+- **Iteration 4 — in progress (branch `iteration-4`).** Katalog Zabytków
+  parts 2–7 (churches, Judaica), batch 4 (46 texts), "who lived here" pilot
+  from the 1913 address book (names checked on page images).
+- **Next ideas:** more "who lived here" addresses (the owner list in the
+  1913 book covers every house); Katalog cz. 8/11/12 are not online;
+  Rocznik Krakowski house monographs; Kazimierz secular houses (no Katalog
+  volume online) from Bałaban + Nowolecki.
+
 ### Iteration 3 plan — a historical source library + research batch 2
 
 Goal: move from "a few famous houses" to systematic, sourced histories,

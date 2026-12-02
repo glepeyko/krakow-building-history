@@ -1,0 +1,74 @@
+[
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 5612,
+  "address": "Trynitarska 9-11",
+  "name": "Szpital Zakonu Bonifratrów św. Jana Grandego",
+  "dating": "1898 - 1901",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Szpital_Zakonu_Bonifratr%C3%B3w_%C5%9Bw._Jana_Grandego_w_Krakowie"
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 1011,
+  "address": "Józefa Dietla 30",
+  "name": "Kościół św. Agnieszki",
+  "dating": "1459 - kościół drewniany,1558 - murowany,1658 - odbudowapopożarze",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Agnieszki_w_Krakowie"
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 5793,
+  "address": "Świętego Wawrzyńca 6",
+  "name": "d. dom klasztorny Kanoników Regularnych",
+  "dating": "XVII w.",
+  "wikipedia": null
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 583,
+  "address": "Bożego Ciała 24",
+  "name": "szkoła - pierwotnie Nowa Szkoła (budynek należący do zespołu klasztoru Bożego Ciała)",
+  "dating": "XVI w.",
+  "wikipedia": null
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 581,
+  "address": "Bożego Ciała 22",
+  "name": "kamienica na terenie dawnego zespołu klasztoru Kanoników Regularnych Lateranieńskich.",
+  "dating": "k. XIX w.",
+  "wikipedia": null
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 5959,
+  "address": "Plac Wolnica 1",
+  "name": "Ratusz na Kazimierzu",
+  "dating": "1335",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Ratusz_kazimierski_w_Krakowie"
+ },
+ {
+  "group": "kazimierz-kosciol",
+  "entry_id": 5061,
+  "address": "Starowiślna 9",
+  "name": "zespół klasztorny Urszulanek: klasztor, 3 altany ogrodowe, ogród",
+  "dating": "1893 - 1894",
+  "wikipedia": null
+ },
+ {
+  "group": "zwierzyniec",
+  "entry_id": 637,
+  "address": "Świętej Bronisławy 5",
+  "name": "zespół kościoła św. Salwatora: kościół, cmentarz z grobowcem Norbertanek, dom grabarza, mur ogrodzeniowy z tablicami epitafijnymi",
+  "dating": "kościół fundowany przez Piotra Włostowica ze Skrzynna, grobowiec XVIII w. ?, dom grabarza XIX",
+  "wikipedia": null
+ },
+ {
+  "group": "zwierzyniec",
+  "entry_id": 636,
+  "address": "Świętej Bronisławy 2a",
+  "name": "Kaplica św. Małgorzaty i św. Judyty",
+  "dating": "1587",
+  "wikipedia": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Ma%C5%82gorzaty_i_%C5%9Bw._Judyty"
+ }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "entry_id": "wd-Q9349331",
+    "address": "Kupa 14",
+    "text": "Synagogę Mizrachi wzniesiono w latach 1920–1924 według projektu Zygmunta Prokesza; inicjatorami budowy byli członkowie Mizrachi, organizacji ortodoksyjnej. [1] Był to niewielki budynek dostawiony od północy do synagogi Izaaka. [1] W czasie II wojny światowej Niemcy całkowicie zdewastowali bóżnicę, która potem przez wiele lat stała w ruinie. [1] Fundacja Ronalda S. Laudera odbudowała synagogę i urządziła w niej ośrodek kultury żydowskiej; parter łączy przejście z sąsiednią synagogą Izaaka. [1] Z pierwotnego wyposażenia nic się nie zachowało; o dawnej funkcji przypominają jedynie półokrągłe okna. [1]",
+    "sources": [
+      {
+        "title": "Synagoga Mizrachi w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Mizrachi_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Mizrachi_w_Krakowie",
+    "notes": "Wikipedia only (the Katalog Judaica has no entry for this building; its list of prayer houses on skan 58 gives 'Mizrachi, ul. Jakuba nr 21'). Address check: Wikipedia infobox says Kupa 16, Commons file name says Kupa 14, the Katalog list says Jakuba 21; the Wikidata coordinates are 12 m from our Kupa 14 point, so it is the same building on the Kupa–Jakuba plot, but the number is not certain; the text names no number. Entry dating '1930' (Wikidata) disagrees with Wikipedia's 1920–1924; the text follows Wikipedia. 'Syjonistycznej' is supported by the Katalog skan 65 (Mizrachi = ortodoksyjni syjoniści) but Wikipedia only says 'ortodoksyjnej organizacji' — the verifier may drop the word.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: removed 'syjonistycznej' — the cited Wikipedia page says only 'ortodoksyjnej organizacji Mizrachi' (Katalog skan 65 is not cited)",
+        "s1: rephrased 'z inicjatywy członków ortodoksyjnej organizacji Mizrachi' (verbatim Wikipedia run)",
+        "s5: 'z dawnego wystroju' -> 'z pierwotnego wyposażenia' (Wikipedia speaks of furnishings, not decoration)",
+        "address: text names no street number (Wikipedia Kupa 16 / Katalog Jakuba 21 / our point Kupa 14) — OK"
+      ],
+      "checked_urls": [
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Mizrachi_w_Krakowie&action=raw"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "s4: dangling participle ('Odbudowana…, mieści') rewritten with an explicit subject; 'sąsiednią synagogą' named as the synagogue of Izaak from s2"
+      ]
+    }
+  },
+  {
+    "entry_id": "wd-Q9349081",
+    "address": "Józefa Dietla 64",
+    "skipped": "No usable source: no entry in Katalog Zabytków t. IV cz. 6 (Judaica), no mention in Bałaban (covers to 1868; ul. Dietla was laid out later), only 1913 address-book resident lines; the pl.wikipedia article 'Synagoga Damasza w Krakowie' does not exist (HTTP 404) and the target lists none."
+  },
+  {
+    "entry_id": "wd-Q9349483",
+    "address": "Warszauera 6",
+    "skipped": "Address conflict. The only source (pl.wikipedia 'Synagoga Talmud Tora w Krakowie') places the prayer room in the Talmud Tora school building at Estery 6, corner of Warszauera 2 (house of 1909 by Leopold Tlachna); the Wikidata coordinates (50.05233, 19.94528) are the same as Wikipedia's and were matched to our OSM point Warszauera 6, 13 m from Estery 6 (which already has entries 1286 and wd-Q112001029). A text shown at Warszauera 6 would describe another house. Suggest moving the item to Estery 6 (wd_link_overrides / correction) and researching it there. Nothing in the Katalog Judaica or Bałaban."
+  },
+  {
+    "entry_id": 464,
+    "address": "Bocheńska 4",
+    "text": "Dom modlitwy Szejrit B'nei Emuna (z hebrajskiego „Pozostałe Dzieci Wiary”) wzniesiono w 1914 r. według projektu Lamensdorfa, któremu Katalog Zabytków Sztuki daje imię Herman, a Wikipedia — Henryk. [1,2] Poza salą modlitw mieściła się w nim również szkoła talmudyczna. [2] Podczas II wojny światowej Niemcy zdewastowali synagogę, choć sam budynek przetrwał niemal bez szkód; po wojnie Tymczasowy Zarząd Państwowy urządził w nim magazyn mebli, a w piwnicach składowano zboże. [2] Katalog Zabytków Sztuki odnotował, że gmach użytkował zakładowy ośrodek kultury Miejskiego Przedsiębiorstwa Komunikacyjnego. [1] W latach 90. XX w. budynek odnowiono dla służby zdrowia i Collegium Medicum UJ; z dawnego charakteru zostały tylko półkoliście zamknięte okna parteru. [1,2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 60",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=60"
+      },
+      {
+        "title": "Synagoga Szejrit Bne Emuna w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Szejrit_Bne_Emuna_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Szejrit_Bne_Emuna_w_Krakowie",
+    "notes": "Katalog (skan 60) names the architect 'Herman Lamensdorf', Wikipedia and GEZ 'Henryk Lamensdorf' — both given. Katalog: built 1914, used by the MPK works culture centre (Katalog cz. 6 printed in the 1990s; no year stated, so the text says only 'odnotował'). Half-round ground-floor windows: Katalog describes them, Wikipedia says they are the only surviving trace. Name translation from Wikipedia ('Pozostałe Dzieci Wiary'), paraphrased.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: removed 'bractwa' — neither page calls Szejrit B'nei Emuna a brotherhood",
+        "s1: translation corrected to Wikipedia's 'Pozostałe Dzieci Wiary' (text had 'Pozostali Synowie Wiary')",
+        "s1: 'Hermana (Henryka)' -> each first name attributed to its source (Katalog skan 60: Herman; Wikipedia: Henryk)",
+        "s3: 'zdewastowali wnętrze' -> 'zdewastowali synagogę' (Wikipedia says the synagogue was devastated)"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=60",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Szejrit_Bne_Emuna_w_Krakowie&action=raw"
+      ]
+    },
+    "editor": {
+      "changes": []
+    }
+  },
+  {
+    "entry_id": 3954,
+    "address": "Paulińska 28",
+    "skipped": "No usable source: the Katalog Judaica (kzs-iv-6) describes only the Wielka Mykwa at Szeroka 6, not a mikveh at Paulińska 28; no hits in Bałaban, Nowolecki or the 1913 address book for this number; no Wikipedia article listed or found. GEZ data only (1913, Henryk Lamensdorf)."
+  },
+  {
+    "entry_id": 1289,
+    "address": "Estery 12",
+    "text": "Dom modlitwy na piętrze kamienicy przy ul. Estery 12 założyli w 1871 r. chasydzi z Bobowej, zwolennicy cadyków z rodu Halberstamów; obok sali modlitw działała szkoła talmudyczna. [1] Katalog Zabytków Sztuki wymienia go wśród modlitewni Kazimierza jako Dom Modlitwy im. Halberstama. [2] Hitlerowcy zdewastowali synagogę w czasie II wojny światowej, a po wojnie mieściła się tu pracownia stolarska, później mieszkania. [1] W 1996 r. miasto przekazało budynek Stowarzyszeniu Wspólnota Brata Alberta, które urządziło w nim noclegownię i stołówkę dla ubogich i bezdomnych. [1] W 2001 r. budynek zwrócono Gminie Wyznaniowej Żydowskiej w Krakowie. [1]",
+    "sources": [
+      {
+        "title": "Synagoga chasydów z Bobowej w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie",
+    "notes": "Katalog only lists the prayer house (skan 58: 'Dom Modlitwy im. Halberstama, ul. Estery nr 12'), no full entry. GEZ gives Jacek Matusiński as author (Wikipedia infobox too) but neither text source states it in prose, so it is left out. Nowolecki 1884 gives two owner rows for lc. 121 (Grouer Beri; Schönberg Benisch) — not used (1884 Estery numbering unconfirmed).",
+    "verification": {
+      "verdict": "kept",
+      "removed": [],
+      "checked_urls": [
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_chasyd%C3%B3w_z_Bobowej_w_Krakowie&action=raw",
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      ]
+    },
+    "editor": {
+      "changes": []
+    }
+  },
+  {
+    "entry_id": 3445,
+    "address": "Beera Meiselsa 17",
+    "text": "Dom modlitwy B'nei Emuna stoi na narożniku ul. Meiselsa i placu Nowego, na gruncie, który od 1489 r. do końca XVIII w. należał do krakowskich złotników. [1] Budynek wzniesiony w 1886 r. zaprojektował architekt Jacek Matusiński; inicjatorami budowy byli Lejb Schudmak i Züssman Schenker, do których według Katalogu Zabytków Sztuki należała posesja. [1] Po 1939 r. modlitewnię opuszczono i zdewastowano; Niemcy urządzili w budynku stolarnię, a po wojnie służył jako warsztat i magazyn. [1,3] W latach 1990–1993 (według Wikipedii 1988–1993) Fundacja Judaica wyremontowała go i przystosowała dla Centrum Kultury Żydowskiej według projektu Dariusza Gruszki, a polichromie sufitu zrekonstruowano; centrum otwarto 24 listopada 1993 r. [1,2,3] W dawnej sali mężczyzn zachowały się wnęka na aron ha-kodesz i marmurowa tablica z hebrajskimi napisami z 1931 r., upamiętniająca zmarłych związanych z modlitewnią, m.in. Lejba Schudmaka. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+      },
+      {
+        "title": "Synagoga Bne Emuna w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Bne_Emuna_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Bne_Emuna_w_Krakowie",
+    "notes": "Katalog entry runs skan 58–59. Founders: Katalog says the property owners Schudmak and Schenker; Wikipedia says the Bne Emuna prayer and charity society — text follows the Katalog. Wikipedia gives the renovation as 1988–1993, the Katalog 1990–3; text uses the Katalog's dates. The ceiling reconstruction (1993) is on skan 58/59; the opening date 24 XI 1993 and the carpentry workshop/warehouse are from Wikipedia.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s2: rephrased the Katalog run 'z inicjatywy właścicieli posesji Lejba Schudmaka i Züssmana Schenkera' and 'wg projektu arch. Jacka Matusińskiego' (copyrighted, 5+ words); founders attributed to the Katalog, since Wikipedia names the Bne Emuna society",
+        "s4: renovation dates attributed — Katalog skan 58: 1990–3, Wikipedia: 1988–1993"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58",
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Bne_Emuna_w_Krakowie&action=raw"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "s2: removed the repeated 'go … go' and split the clauses",
+        "s3: 'budynek opustoszał' clashed with the German carpentry workshop in the same building; now the prayer house was abandoned and devastated (Katalog: 'opuszczony, uległ dewastacji')"
+      ]
+    }
+  },
+  {
+    "entry_id": "wd-Q9349046",
+    "address": "Beera Meiselsa 18",
+    "text": "Dom modlitwy Chewra Tehilim, czyli Bractwa Psalmowego, od którego wziął nazwę, stanął w 1896 r. na narożniku ulic Meiselsa i Bożego Ciała; według Katalogu Zabytków Sztuki budową kierował J. Kopald. [1,2] Na parterze była sala modlitw dla mężczyzn, na piętrze sala dla kobiet, a w budynku mieściła się też szkoła talmudyczna; w 1931 r. przebudowano go według projektu Salomona Jonklera. [2] Po zdewastowaniu wnętrza w czasie II wojny światowej budynek od 1951 r. zajmował Zespół Pieśni i Tańca „Krakowiacy” (w Katalogu Zabytków Sztuki: „Krakus”); w 2001 r. synagogę zwrócono Gminie Wyznaniowej Żydowskiej, a zespół wyprowadził się w 2006 r. [1,2] W 2008 r. odkryto w głównej sali barwne malowidła ścienne z widokami Jerozolimy, grobu Racheli i Ściany Płaczu oraz wizerunkami zwierząt biblijnych. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+      },
+      {
+        "title": "Synagoga Chewra Thilim w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
+    "notes": "Same building as entry 573 (Bożego Ciała 13) (corner of Meiselsa 18 and Bożego Ciała 13; Katalog skan 59 and Wikipedia give both addresses) — two near-identical texts on purpose. Builder: Katalog 'pod kierunkiem J. Kopalda' (design unknown), Wikipedia 'projekt Nachmana Kopalda', GEZ 'Leopold Kopold' — text says only 'Kopald' as builder per the Katalog. The Katalog calls the then user 'Zespół Pieśni i Tańca „Krakus”', Wikipedia and GEZ 'Krakowiacy' — text follows Wikipedia, which gives the dates 1951–2006. Wikipedia's 'siedziba Żydowskiej Partii Socjalistycznej' after the war not used.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: builder 'J. Kopald' attributed to the Katalog ('według Katalogu Zabytków Sztuki'), because Wikipedia names Nachman Kopald as designer",
+        "s3: Katalog (skan 59) names the then user Zespół „Krakus”, Wikipedia „Krakowiacy” — both forms now attributed; marker [2] -> [1,2]"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Chewra_Thilim_w_Krakowie&action=raw"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
+      ]
+    }
+  },
+  {
+    "entry_id": 573,
+    "address": "Bożego Ciała 13",
+    "text": "Dom modlitwy Chewra Tehilim, czyli Bractwa Psalmowego, od którego wziął nazwę, stanął w 1896 r. na narożniku ulic Meiselsa i Bożego Ciała; według Katalogu Zabytków Sztuki budową kierował J. Kopald. [1,2] Na parterze była sala modlitw dla mężczyzn, na piętrze sala dla kobiet, a w budynku mieściła się też szkoła talmudyczna; w 1931 r. przebudowano go według projektu Salomona Jonklera. [2] Po zdewastowaniu wnętrza w czasie II wojny światowej budynek od 1951 r. zajmował Zespół Pieśni i Tańca „Krakowiacy” (w Katalogu Zabytków Sztuki: „Krakus”); w 2001 r. synagogę zwrócono Gminie Wyznaniowej Żydowskiej, a zespół wyprowadził się w 2006 r. [1,2] W 2008 r. odkryto w głównej sali barwne malowidła ścienne z widokami Jerozolimy, grobu Racheli i Ściany Płaczu oraz wizerunkami zwierząt biblijnych. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 59",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59"
+      },
+      {
+        "title": "Synagoga Chewra Thilim w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Chewra_Thilim_w_Krakowie",
+    "notes": "Same building as entry wd-Q9349046 (Beera Meiselsa 18) (corner of Meiselsa 18 and Bożego Ciała 13; Katalog skan 59 and Wikipedia give both addresses) — two near-identical texts on purpose. Builder: Katalog 'pod kierunkiem J. Kopalda' (design unknown), Wikipedia 'projekt Nachmana Kopalda', GEZ 'Leopold Kopold' — text says only 'Kopald' as builder per the Katalog. The Katalog calls the then user 'Zespół Pieśni i Tańca „Krakus”', Wikipedia and GEZ 'Krakowiacy' — text follows Wikipedia, which gives the dates 1951–2006. Wikipedia's 'siedziba Żydowskiej Partii Socjalistycznej' after the war not used.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: builder 'J. Kopald' attributed to the Katalog ('według Katalogu Zabytków Sztuki'), because Wikipedia names Nachman Kopald as designer",
+        "s3: Katalog (skan 59) names the then user Zespół „Krakus”, Wikipedia „Krakowiacy” — both forms now attributed; marker [2] -> [1,2]"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=59",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Chewra_Thilim_w_Krakowie&action=raw"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "s3: events put in date order (2001 return before the 2006 move-out); ambiguous 'nazywa go' shortened"
+      ]
+    }
+  },
+  {
+    "entry_id": "wd-Q9348972",
+    "address": "Józefa 22",
+    "text": "Synagoga Ahawat Tora (z hebrajskiego „Miłość Tory”) powstała na początku XX w. w kamienicy przy ul. Józefa 22. [1] Katalog Zabytków Sztuki wymienia ją pod tym adresem wśród znanych z przekazów modlitewni Kazimierza. [2] Podczas II wojny światowej hitlerowcy zdewastowali synagogę, a po wojnie przerobiono ją na mieszkania. [1] Z pierwotnego wyposażenia nic nie przetrwało; dawną funkcję zdradzają jedynie dwa małe, półkoliście zamknięte okna na drugim piętrze. [1]",
+    "sources": [
+      {
+        "title": "Synagoga Ahawat Tora w Krakowie — Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Ahawat_Tora_w_Krakowie"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Ahawat_Tora_w_Krakowie",
+    "notes": "Thin sources: Wikipedia stub + one line in the Katalog list (skan 58, confirms the address Józefa 22). Wikipedia text says 'początek XX wieku', infobox 'około 1900'. Nowolecki 1884 owners of lc. 257 (Bauminger; Breit) not used: 1884 Józefa numbering unconfirmed and the rows predate the synagogue.",
+    "verification": {
+      "verdict": "kept",
+      "removed": [],
+      "checked_urls": [
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Ahawat_Tora_w_Krakowie&action=raw",
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      ]
+    },
+    "editor": {
+      "changes": []
+    }
+  },
+  {
+    "entry_id": "wd-Q9349418",
+    "address": "Józefa 25",
+    "skipped": "Wrong address. Both sources place the Reb Aron Klaus at Józefa 33, not 25: Bałaban t. 2 (1936), s. 641 (scan 679, https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=678) — hasidic minyan in the house at Józefa nr 33 opposite the Old Synagogue, founded by Aron Epstein, son of Kalman, after the 1815 agreement (s. 640); and pl.wikipedia, which adds that the house was burnt during the filming of 'Noce i dnie' (1975), demolished and replaced by a new building at no. 33. OSM has no Józefa 33, so the Wikidata point was matched to the nearest address, 25. A text at Józefa 25 would describe another (and no longer existing) building. Suggest blocking/moving the link (wd_link_overrides) — material is ready if the item is attached to no. 33. Note also that Bałaban names Aron Epstein as founder, Wikipedia names Kalman Epstein."
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "entry_id": "wd-Q9349452",
+    "address": "Józefa 15",
+    "text": "W kamienicy przy ul. Józefa 15 mieścił się dom modlitwy Stowarzyszenia Modlitwy i Dobroczynności Chasydów Radomskich, czyli chasydów z Radomska. [1,2] Modlitewnię urządzono z inicjatywy tego stowarzyszenia pod koniec XIX w., a obok sali modlitwy działała także szkoła talmudyczna. [2] Podczas II wojny światowej synagoga została zdewastowana przez Niemców, a po wojnie urządzono w niej mieszkania i lokal usługowy. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 58",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58"
+      },
+      {
+        "title": "Synagoga Stowarzyszenia Modlitwy i Dobroczynności Chasydów Radomszczańskich w Krakowie – Wikipedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie",
+    "notes": "Katalog (skan 58) only lists the prayer house at Józefa nr 15 among Kazimierz prayer houses (name 'Chasydów Radomskich'); dating and later history from Wikipedia only (rewritten).",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s3 reworded (was close to the Wikipedia sentence 'Podczas II wojny światowej hitlerowcy zdewastowali synagogę'); all claims supported (Katalog skan 58: 'Stowarzyszenie Modlitwy i Dobroczynności Chasydów Radomskich, ul. Józefa nr 15'; Wikipedia: end of 19th c., talmudic school, devastated in WWII, flats and a service unit after the war)."
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=58",
+        "https://pl.wikipedia.org/wiki/Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_Stowarzyszenia_Modlitwy_i_Dobroczynno%C5%9Bci_Chasyd%C3%B3w_Radomszcza%C5%84skich_w_Krakowie&action=raw"
+      ]
+    }
+  },
+  {
+    "entry_id": "wd-Q9349584",
+    "address": "Ciemna 6",
+    "text": "W okresie międzywojennym chasydzi z Radomska, zwolennicy cadyków z rodu Rabinowiczów, założyli w podwórzu przy ul. Ciemnej synagogę. [1] W czasie II wojny światowej bóżnica została zdewastowana przez Niemców. [1] Później budynek zajęła dyrekcja Małopolskiej Kasy Chorych. [1]",
+    "sources": [
+      {
+        "title": "Synagoga chasydów z Radomska w Krakowie – Wikipedia",
+        "url": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie",
+    "notes": "ADDRESS CONFLICT: Wikipedia gives ul. Ciemna 10, Wikidata (our entry) Ciemna 6; the entry's coordinates equal Wikipedia's (50.0516, 19.9473), so the text deliberately names no house number. Wikipedia-only (no library hit; Katalog cz. 6 does not list it). Article is tagged as needing sources; its infobox says the building is now used by NFZ.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: dropped 'tu' and 'własną' (the article says only that the synagogue was founded by Radomsko Hasidim in the courtyard on Ciemna; 'własną' not stated; no house number named because Wikipedia gives Ciemna 10, our entry Ciemna 6).",
+        "s2 reworded (was near-verbatim Wikipedia) and spelling 'bożnicę' -> 'bóżnica'.",
+        "s3 kept: Wikipedia says the Małopolska Kasa Chorych directorate is 'obecnie' in the building (the article's statement is dated; Kasy Chorych were abolished, infobox names NFZ) - 'Później' is safe."
+      ],
+      "checked_urls": [
+        "https://pl.wikipedia.org/wiki/Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie",
+        "https://pl.wikipedia.org/w/index.php?title=Synagoga_chasyd%C3%B3w_z_Radomska_w_Krakowie&action=raw"
+      ]
+    }
+  },
+  {
+    "entry_id": "nid-PL.1.9.ZIPOZ.NID_N_12_BK.217175",
+    "address": "Jakuba 21",
+    "text": "Bóżnicę ufundował Izaak Jakubowicz, zwany reb Ajzykiem, bankier i senior krakowskich Żydów, który 30 kwietnia 1638 r. uzyskał na jej budowę zgodę króla Władysława IV. [1,3] Kiedy budynek był już pod dachem, zaprotestował proboszcz kościoła Bożego Ciała, a także biskup krakowski; prace wstrzymano w 1640 r., a ukończono je w 1644 r. [1,3] W 1773 r. władze austriackie wyceniły ją na 36 000 złotych polskich, najwyżej spośród wszystkich bóżnic Kazimierza. [1] Podczas okupacji niemieckiej całe wyposażenie wnętrza zostało zniszczone, a po wojnie budynek służył m.in. jako pracownia rzeźbiarska i konserwatorska oraz rekwizytornia Teatru STU. [1,2] W 1981 r. wnętrze zniszczył pożar; od 1983 r. trwał remont, a w 1987 r. prowadzono prace konserwatorskie przy malowidłach ściennych. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 50",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=50"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 51",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=51"
+      },
+      {
+        "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 1 (1304–1655) (1931), s. 261",
+        "url": "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page=303"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Synagoga_Izaaka_Jakubowicza_w_Krakowie",
+    "notes": "NID record 'synagoga Eyzyka' (A-32, 1638-1644) at Jakuba 21 = Bóżnica Izaaka (Ajzyka Jakubowicza); Katalog places it on the parcel between Jakuba, Izaaka and Kupa streets (usual address Kupa 18). Katalog skan 58 also lists a 'Mizrachi' prayer house at Jakuba nr 21 (perhaps the 1924 'mała bóżniczka' adjoining from the north, not stated). Protesting provost named differently (Katalog: Kłoczyński, Bałaban: Kło[d]ziński), so no name given. Katalog dates the post-war artists' use '1952-6', which looks odd next to Teatr STU, so no date given. Wikipedia article (redirect target) not used as a source.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s2: 'a za nim biskup' -> 'a także biskup' (Bałaban s. 261 names only the provost; Katalog skan 50 names provost and bishop together, no order); opening reworded (was verbatim Bałaban 'Gdy już budowa była pod dachem').",
+        "s5: the murals work is dated 1987 in Katalog skan 51 ('Od 1983 w remoncie. 1987 prace konserwatorsko-badawcze przy malowidłach ściennych'); text implied it ran from 1983 - corrected.",
+        "Spelling 'bożnic'/'Bożnicę' -> 'bóżnic'/'Bóżnicę'. Other claims confirmed (Katalog skan 50: founder, banker, senior, 1638 permit, stop 1640, finish 1644, 36.000 złp. highest of all Kazimierz synagogues, furnishings totally destroyed 1939-45; skan 51: sculptors' and conservation studios, Teatr Stu props store, fire 1981; Bałaban s. 261: 30 April 1638, protest of the Corpus Christi provost when under the roof)."
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=50",
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=51",
+        "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page=303"
+      ]
+    }
+  },
+  {
+    "entry_id": 3010,
+    "address": "Kupa 2",
+    "skipped": "No usable source: no Nowolecki 1880/1884 owner line found for Kupa 2, not described in Katalog cz. 6 or Bałaban; only noisy 1913 address-book resident mentions; no Wikipedia article."
+  },
+  {
+    "entry_id": 3011,
+    "address": "Kupa 4",
+    "text": "W spisie Nowoleckiego z 1880 r. posesja przy ul. Kupa oznaczona numerem 137/134a figuruje jako własność szpitala ubogich Żydów. [1] W 1884 r. właścicielem domu przy ul. Kupa 4 (lc. 137) był fundusz szpitala ubogich Żydów. [2]",
+    "sources": [
+      {
+        "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 58",
+        "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=76"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 33",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=31"
+      }
+    ],
+    "wikipedia": null,
+    "notes": "Thin (owner facts only). 1880 line: 'Szpital ubogich żydów, 137/134a, 142, ul. Kupa'; the 1880 house list (s. 188) gives other owners for 137/134b and 134c, so lc. 137 was split into sub-parcels; the hospital held 134a. Not connected in the text to the Kupa synagogue (Katalog calls it the 'hospital' synagogue) because no page links the two.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: '137 (dawniej 134a)' -> 'numerem 137/134a': the 1880 line reads 'Szpital ubogich żydów, 137/134a, 142, ul. Kupa'; the book does not say 134a is a former number (other owners hold 137/134b and 137/134c, so it looks like a sub-parcel). s2: dropped 'Także' (1880 holding was only part of lc. 137). 1884 line confirmed: 'Fundusz szpitala ubogich żydów, ul. Kupa 4 (137)'."
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=76",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=31"
+      ]
+    }
+  },
+  {
+    "entry_id": 1927,
+    "address": "Józefa 9",
+    "text": "W 1884 r. dom przy ul. Józefa 9 (lc. 263b) należał, podobnie jak sąsiedni nr 11 (lc. 263a), do probostwa kościoła Bożego Ciała. [1]",
+    "sources": [
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 52",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+      }
+    ],
+    "wikipedia": null,
+    "notes": "Only one fact found (1-sentence text; drop if 2 sentences are required). Nothing on the Szczyrzyc abbots' manor in Katalog cz. 4 (its Corpus Christi plan labels 'VI. dom ul. Józefa 9' but the text describes VI as the former parish school at Józefa nr 11 - inconsistent, not used), Bałaban, Nowolecki 1880; zabytek.pl record has no description.",
+    "verification": {
+      "verdict": "dropped",
+      "removed": [
+        "Single sentence (rule: fewer than 2 supported sentences -> dropped). The one fact is correct: Nowolecki 1884 skan 51 'Probostwo kościoła Bożego Ciała, ul. Józefa 9 (263b) 11 (263a)'."
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+      ]
+    }
+  },
+  {
+    "entry_id": 5274,
+    "address": "Szeroka 6",
+    "skipped": "Numbering ambiguous: the register (GEZ) puts the mikveh at Szeroka 5 and this 1911 kamienica at 6, while the owner-approved correction, Katalog cz. 6 (skan 63: mikveh closes the east frontage, 'nr 6') and Bałaban (mikveh in the community house at Szeroka 6) put the mikveh at no. 6. Every library fact for 'Szeroka 6' is about the mikveh, so it cannot be safely attributed to this kamienica."
+  },
+  {
+    "entry_id": 5281,
+    "address": "Szeroka 14",
+    "text": "W 1884 r. właścicielem domu przy ul. Szerokiej 14 (lc. 233a) był Samuel Buttner. [1] Księga adresowa z 1913 r. wymienia pod tym adresem Feiglę Buttner jako właścicielkę realności. [2]",
+    "sources": [
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 27",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=26"
+      },
+      {
+        "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 74",
+        "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=74"
+      }
+    ],
+    "wikipedia": null,
+    "notes": "Thin, owner facts only. 1913 line reads '— Feigla, wł. realn., Szeroka 14' under the surname heading 'Buttner' (Bernard, Dawid Eliasz, Feigla...), OCR clear. Same street number 14 in 1884 and 1913; no Bałaban mention.",
+    "verification": {
+      "verdict": "kept",
+      "removed": [
+        "Nothing removed. 1884 skan 27: 'Buttner Samuel, ul. Szeroka 14 (233a)'. 1913 skan 74 confirmed on the page IMAGE (pdftoppm 220 dpi, crop): under 'Buttner Bernard' the line '— Feigla, wł. realn., Szeroka 14.' is clearly legible."
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=26",
+        "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=74"
+      ]
+    }
+  },
+  {
+    "entry_id": 5285,
+    "address": "Szeroka 20",
+    "text": "Według Majera Bałabana w spisie majątków z 1773 r. dom stojący wówczas na tej posesji należał do Febusa Abrahamowicza, którego meble i kosztowności oszacowano na 4000 złotych, jedną z najwyższych sum w tej rubryce spisu. [1,2] W 1884 r. dom (lc. 239) miał kilku współwłaścicieli, wśród nich Markusa i Kailę Tygnerów. [3,4,5]",
+    "sources": [
+      {
+        "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 2 (1656–1868) (1936), s. 479",
+        "url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=517"
+      },
+      {
+        "title": "Majer Bałaban, Historja Żydów w Krakowie i na Kazimierzu 1304–1868, t. 2 (1656–1868) (1936), s. 480",
+        "url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=518"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 59",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 31",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=30"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), skan 40",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=39"
+      }
+    ],
+    "wikipedia": null,
+    "notes": "Bałaban (1936) identifies the house as 'Szeroka 20' in his own-time numbering (p. 480, in the 1773 survey's furniture/valuables column described on p. 479). Bałaban's Szeroka numbers agree with today's elsewhere (mikveh no. 6, Landau house no. 2), and the 1884 list has lc. 239 = Szeroka 20 with nine co-owner lines (Frithauf, Kosches, Kragen, Ladner, Leinzeig, Liebeskind, Müller, Tygner, Wechsler? - OCR), so 'many co-owners' is safe; only the clearly read Tygner line is named. The current building is dated 1895 in the register, so the 1773 house is a predecessor on the same plot - the text says 'dom ten' for the property; verifier may prefer 'dom stojący wówczas na tej posesji'.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s1: 'dom ten' -> 'dom stojący wówczas na tej posesji' (register dates the present building to 1895). Bałaban s. 480: 'Febus Abrahamowicz (Szeroka 20), którego meble i kosztowności są oszacowane na 4.000 zł.', third in the column after Kalahora and Aronowicz; s. 479 describes the 1773 survey column.",
+        "s2: 'wielu' -> 'kilku' and two Nowolecki 1884 pages added as markers [4,5] (skan 31 'Frithauf Salomon, ul. Szeroka 20 (239)', skan 40 'Kosches Izaak, Estera, ul. Szeroka 20 (239)'), because the cited Tygner page alone (skan 59 'Tygner Markus, Kaila, ul. Szeroka 20 (239)') does not show other co-owners. No new names added to the text."
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=517",
+        "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page=518",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=30",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=39"
+      ]
+    }
+  },
+  {
+    "entry_id": 1645,
+    "address": "Grodzka 28-30",
+    "text": "Na miejscu obecnego budynku w pierwszej połowie XIV w. stanęły dwa gotyckie domy: północny (nr 28), zwany Kamienicą Książąt Łabędzkich lub Protkowicowską, i południowy (nr 30), zwany Gubinowską. [1] Oba spłonęły w wielkim pożarze miasta w 1850 r.; jeszcze tego samego roku zastąpił je jeden budynek o podwójnym adresie, zaprojektowany przez Piotra Barańskiego i Teofila Żebrawskiego, który w 1927 r. przebudował Beniamin Torbe. [1] W 1884 r. właścicielem domu nr 28 (lc. 65) był Antoni Bożewski. [2] Księga adresowa z 1913 r. wymienia pod nr 28 kupca Markusa Tignera, właściciela realności, który prowadził tu skład futer, kapeluszy i czapek oraz pracownię kuśnierską. [3,4] W oficynie na podwórzu działała bóżnica stowarzyszenia modlitwy i dobroczynności imienia Mordechaja Tignera, przebudowana w 1931 r. w duchu modernizmu według projektu Izaaka Goldbergera i Izraela Messingera i otwarta w 1932 r.; od lat 70. XX w. oficyna popadła w ruinę. [1,5]",
+    "sources": [
+      {
+        "title": "Kamienica przy ulicy Grodzkiej 28/30 w Krakowie – Wikipedia",
+        "url": "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 27",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=25"
+      },
+      {
+        "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 287",
+        "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=287"
+      },
+      {
+        "title": "(wydawca miejski), Księga adresowa Królewskiego Stołecznego Miasta Krakowa i Podgórza 1913 (1913), skan 497",
+        "url": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=497"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 6: Kazimierz i Stradom. Judaica: bóżnice, budynki instytucji i domy mieszkalne (1995), skan 11",
+        "url": "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=11"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie",
+    "notes": "Katalog cz. 6 (skan 11) only lists the 'Stowarzyszenie Modłów i Dobroczynności im. Mordechaja Tignera, ul. Grodzka nr 28' as a prayer house outside Kazimierz to be covered in a later volume. Wikipedia: synagogue built in the courtyard 1913, rebuilt 1931, opened 1932, used until 1939, ruin since the 1970s, house renovated 2024 (the 'popada w ruinę' may be outdated for the oficyna; verifier may want 'popadła'). 1913 lines: skan 287 'Tigner Markus, kupiec, wł. realn., Grodzka 28'; skan 497 (trade directory, furriers) 'Tigner Markus, Grodzka 28, skład futer, kapeluszy i czapek oraz pracownia kuśnierska'. Markus is the usual civil form of Mordechaj, but the text does not equate them. Chmiel covers only odd Grodzka numbers.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "s2 reworded (word order was close to the Wikipedia sentence).",
+        "s4: 'podaje jako właściciela' -> 'wymienia pod nr 28 ..., właściciela realności': the entry reads 'Tigner Markus, kupiec, wł. realn., Grodzka 28' - it gives his address and that he owned real estate, not explicitly that he owned no. 28. Both 1913 lines confirmed on the page IMAGES (skan 287 name list; skan 497 furriers: 'Tigner Markus, Grodzka 28, skład futer, kapeluszy i czapek oraz pracownia kuśnierska'), clearly legible.",
+        "Spelling 'bożnica' -> 'bóżnica'. Other claims confirmed: Wikipedia (two 14th-c. houses, names, 1850 fire, Barański/Żebrawski, Torbe 1927, synagogue rebuilt 1931 by Goldberger and Messinger, opened 1932, ruin since the 1970s); Nowolecki 1884 skan 26 'Bożewski Antoni, ul. Grodzka 28 (65)'; Katalog skan 11 'Stowarzyszenie Modłów i Dobroczynności im. Mordechaja Tignera, ul. Grodzka nr 28'."
+      ],
+      "checked_urls": [
+        "https://pl.wikipedia.org/wiki/Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie",
+        "https://pl.wikipedia.org/w/index.php?title=Kamienica_przy_ulicy_Grodzkiej_28/30_w_Krakowie&action=raw",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=25",
+        "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=287",
+        "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1913djvu/ksiegaadresowa1913.pdf#page=497",
+        "https://repozytorium.ispan.pl/Content/31771/S_04_06.pdf#page=11"
+      ]
+    }
+  }
+]

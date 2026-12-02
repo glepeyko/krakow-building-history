@@ -1,0 +1,320 @@
+[
+  {
+    "entry_id": 1670,
+    "address": "Grodzka 52",
+    "text": "Kościół wznieśli jezuici; jako pierwszy fundator wystąpił kardynał Jerzy Radziwiłł, a od 1595 r. król Zygmunt III Waza, na którego decyzję wpłynął ks. Piotr Skarga. [1] W 1596 r. Skarga w imieniu króla wykupił przy ulicy Grodzkiej m.in. dworek kasztelana Joachima Ocieskiego i dom Marcina Stadnickiego, a w następnym roku położono kamień węgielny pod świątynię wzorowaną na rzymskim kościele Il Gesù. [1] Budowę prowadzili kolejno Józef Brizio (1597–1599), Jan Maria Bernardoni (1599–1605) i od 1609 r. architekt królewski Jan Trevano, który w 1619 r. wzniósł obecną kopułę; kościół konsekrowano w 1635 r. [2] Po kasacie zakonu jezuitów (1773) świątynia była m.in. kościołem garnizonowym załogi austriackiej (1796–1809), a około 1830 r. przejęła parafię zburzonej kolegiaty Wszystkich Świętych. [2] Po pożarze w 1719 r. kościół wielokrotnie odnawiano; w latach 1899–1903 restauracją kopuły i fasady kierował architekt Zygmunt Hendel. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 84",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=84"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 85",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=85"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Krakowie",
+    "notes": "Katalog cz. 3 entry 'Kościół par. p.w. śś. Piotra i Pawła i dawne kolegium jezuitów', skan 84–85 (history section). Year of cz. 3 = 1978 from its title page (manifest has no year, citation printed '(None)').",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "'zapewne za sprawą ks. Piotra Skargi' -> 'na którego decyzję wpłynął ks. Piotr Skarga': the Katalog says 'niewątpliwie pod wpływem', not 'zapewne'",
+        "rephrased two 5+-word runs copied from the Katalog (parish from the demolished collegiate church; Hendel restoration)"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=84",
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=85"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "'zakonu' -> 'zakonu jezuitów' (clear reference)"
+      ]
+    }
+  },
+  {
+    "entry_id": 1672,
+    "address": "Grodzka 54",
+    "text": "Romański kościół wzniesiono w latach 1079–1098 z fundacji Sieciecha, palatyna księcia Władysława Hermana. [1] W 1320 r. przeszedł na własność klarysek, które przybyły ze Skały i osiadły przy nim w 1316 r.; dotychczasową kolegiatę przeniesiono wtedy do kościoła św. Idziego. [1] Świątynię niszczyły pożary w latach 1455, 1473 i 1658, a około 1700 r. gruntownie przebudowano jej wnętrze – w 1701 r. dekorację stiukową wykonał Baltazar Fontana, a w 1702 r. powstała polichromia. [1] W latach 1947–1950 kościół częściowo zrekonstruowano pod kierunkiem architekta Stefana Świszczowskiego, a w latach 1953–1964 badali go archeolodzy i historycy architektury. [1,2] Kościół ma bazylikowy korpus z dwiema wieżami od zachodu, a empory nad nawami bocznymi, dostępne od strony klasztoru, według Katalogu (1971) służyły zakonnicom za chór. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 79",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=79"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 80",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=80"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_w_Krakowie",
+    "notes": "Katalog cz. 2 entry 'Kościół p.w. św. Andrzeja i klasztor klarysek', skan 79–80. The Katalog gives the complex's address as Grodzka nr 56 (GEZ: 54) — the address is not stated in the text. Year of cz. 2 not found in the cached pages, so the citation has no year.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "'Od 1320 r. należy do klarysek' (present tense, not stated by the 1971 Katalog) -> 'W 1320 r. przeszedł na własność klarysek'",
+        "'Bazylika ma…' -> 'Kościół ma bazylikowy korpus…' (the Katalog describes a basilican nave, not the title 'bazylika'); the nuns' use of the galleries put in the book's time",
+        "note: the Katalog gives the address as Grodzka 56 (GEZ: 54); the text does not state a number",
+        "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=79",
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=80"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "'w czasach Katalogu' -> 'według Katalogu (1971)' (the year is in the source title; clearer for visitors)"
+      ]
+    }
+  },
+  {
+    "entry_id": 1673,
+    "address": "Grodzka 56",
+    "text": "Według Katalogu Zabytków wcześniejszy kościół św. Marcina stał tu być może już w XII w., bliżej ulicy. [1] W 1612 r. Konstancja z Myszkowskich Bużeńska sprowadziła z Niderlandów karmelitanki bose, które w 1618 r. osiadły przy starym kościele, rozebranym w 1634 r. [1] Obecną świątynię zbudowano w latach 1637–1640, prawdopodobnie według projektu architekta królewskiego Jana Trevano, który wcześniej (1619–1621) wymurował dla zakonnic klasztor; konsekrowano ją w 1644 r. [1] W 1657 r. Szwedzi zamienili kościół na zbór, w 1787 r. zakonnice go opuściły, a od 1816 r. służy ewangelikom. [1] W ołtarzu głównym z 1870 r. umieszczono obraz Henryka Siemiradzkiego „Uciszenie burzy na morzu” z 1882 r. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 47",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=47"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 48",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=48"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Marcina_w_Krakowie",
+    "notes": "Katalog cz. 3 entry 'Kościół ewangelicki, dawniej karmelitanek bosych, p.w. św. Marcina', skan 47–48. The 12th-century date is marked '(?)' in the Katalog, hence 'być może'. Trevano design is 'przypisywany' (attributed) -> 'prawdopodobnie'.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "'nieco bliżej ulicy' -> 'bliżej ulicy' ('nieco' is not in the Katalog for the earlier church)",
+        "painting subject given as its title in quotes instead of a copied phrase"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=47",
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=48"
+      ]
+    },
+    "editor": {
+      "changes": []
+    }
+  },
+  {
+    "entry_id": 1686,
+    "address": "Grodzka 67",
+    "text": "Kościół zbudowano w pierwszej połowie XIV w.; do 1567 r. patronat nad nim sprawowali benedyktyni z Sieciechowa i ród Tęczyńskich. [1] W 1595 r. cały patronat przejęli dominikanie, którzy – prawdopodobnie kosztem Tęczyńskich – podwyższyli mury prezbiterium, przedłużyli nawę o jedno przęsło i nakryli ją nowym sklepieniem. [1] Do połowy XIX w. kościół otaczała zabudowa, m.in. drewniany zajazd od północy, rozebrany po 1853 r. [1] Stalle prezbiterium złożono w 1629 r. głównie z części późnorenesansowego nagrobka św. Jacka, wykonanego w latach 1581–1583 przez nieznanego rzeźbiarza ze Lwowa dla jego kaplicy w kościele dominikanów. [3] Neogotycka wieżyczka na sygnaturkę pochodzi z 1862 r., a według Katalogu (1971) kościół obsługiwali wówczas księża ormiańskokatoliccy. [1,2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 164",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=164"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 165",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=165"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 166",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=166"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Idziego_w_Krakowie",
+    "notes": "Katalog cz. 2 entry 'Kościół p.w. św. Idziego', skan 164–166. The Armenian-Catholic clergy is the Katalog's 'obecnie' (book's time), phrased as past.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=164",
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=165",
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=166"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "'w czasach opracowania Katalogu' -> 'według Katalogu (1971) … wówczas' (clearer time reference)",
+        "'dla kaplicy' -> 'dla jego kaplicy' (whose chapel: St Hyacinth's, as the page says)"
+      ]
+    }
+  },
+  {
+    "entry_id": 1822,
+    "address": "Świętego Idziego 1",
+    "text": "Barokowy dom kapitulny przy kościele św. Idziego ma dwa adresy, ul. Podzamcze 1 i ul. św. Idziego 1; jego budowę rozpoczęto pod koniec XVIII w., a przebudowano go w 1940 r. [1] To jednopiętrowy budynek nakryty łamanym dachem polskim. [1] W maju 2008 r. wpisano go do rejestru zabytków, a według hasła w Wikipedii w budynku działa samorządowy żłobek nr 1. [1]",
+    "sources": [
+      {
+        "title": "Dom kapitulny przy kościele św. Idziego w Krakowie – Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie",
+    "notes": "No library source: the Katalog's St Giles entry (kzs-iv-2 skan 164) only says one house survives at the west corner of the church, without naming it; the 1884 index match for Podzamcze 1 (lc. 1) was not used because the numbering could not be confirmed. Text from the short pl.wikipedia stub only (end of 18th c., rebuilt 1940 per infobox; register 20 May 2008; nursery 'obecnie' flagged {{kiedy}} in the article, so attributed to the article).",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "'stoi na rogu ulic' removed: the article gives two addresses but does not say it stands on a corner",
+        "'powstał pod koniec XVIII w.' -> 'jego budowę rozpoczęto…' (infobox field 'rozpoczęcie budowy')"
+      ],
+      "checked_urls": [
+        "https://pl.wikipedia.org/wiki/Dom_kapitulny_przy_ko%C5%9Bciele_%C5%9Bw._Idziego_w_Krakowie"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "'według artykułu' -> 'według hasła w Wikipedii' (which article)"
+      ]
+    }
+  },
+  {
+    "entry_id": 4008,
+    "address": "Pijarska 4",
+    "text": "Pijarów sprowadził z Włoch do Polski Władysław IV, a w 1654 r. Jan Kazimierz pozwolił im założyć kolegium w Krakowie. [1] W 1663 r. pijarzy otrzymali zgodę na hospicjum na Kazimierzu, a w latach 1673–1674 kupili kamienicę przy ulicy św. Jana, gdzie w 1685 r. konsekrowano kaplicę Przemienienia Pańskiego. [1] W 1695 r. podskarbi Hieronim Lubomirski podarował im sąsiedni plac z browarem i zniszczoną kamienicą „Pod Bażanty”, a w 1718 r. ówczesny rektor kazał rozebrać kamienicę i założyć fundamenty kościoła. [1] Świątynię zbudowano według planów architekta Kacpra Bażanki: dolny kościół był gotowy w 1721 r., a górny konsekrowano w 1728 r. [2] Około 1733 r. dekorację rzeźbiarską i malarską wykonali artyści sprowadzeni z Brna, m.in. Franciszek Eckstein, a fasadę według projektu Franciszka Placidiego wzniesiono w latach 1759–1761. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 113",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=113"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 114",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=114"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Przemienienia_Pa%C5%84skiego_w_Krakowie_(ul._Pijarska)",
+    "notes": "Katalog cz. 3 entry 'Kościół p.w. Przemienienia Pańskiego i klasztor pijarów', skan 113–114. OCR shows 'Slegielski' (Ś lost in OCR); the house name is written „Pod Bażanty” in the Katalog.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "'zakonnicy osiedlili się najpierw na Kazimierzu' corrected: the Katalog names a hospice on ul. św. Jana already in 1654 (Baryczka) and the Kazimierz hospice in 1663 -> 'w 1663 r. otrzymali zgodę na hospicjum na Kazimierzu'",
+        "rephrased 5+-word runs copied from the Katalog (Władysław IV sentence, 'kamienicą Pod Bażanty i browarem', 'kościół dolny ukończono w 1721')",
+        "removed the name 'Wincenty Ślegielski' -> 'ówczesny rektor': the page image (scan 113, rendered from the PDF) prints 'Slegielski' with no accent on the S (accents on 'oczyścił' in the same line are clear), so 'Ślegielski' is not supported"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=113",
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=114"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "split the long first sentence in two (both keep marker [1])"
+      ]
+    }
+  },
+  {
+    "entry_id": 3377,
+    "address": "Plac Mariacki 4",
+    "text": "Według Nowoleckiego (1880) dom powstał z dwóch budynków: jeden w 1377 r. sprzedał Janowi Panczerowi biskup poznański Mikołaj, a później stał się on własnością archiprezbitera kościoła Mariackiego; drugi kupił w 1591 r. od Jana Bielickiego archiprezbiter Hieronim Powodowski. [1] W domu tym zmarł Wincenty Łańcucki, archiprezbiter kościoła Mariackiego, rektor Uniwersytetu Jagiellońskiego i senator Rzeczypospolitej Krakowskiej. [1,2] W 1884 r. budynek (wówczas nr 375) należał do probostwa kościoła Mariackiego. [3] Katalog Zabytków nazywa ten dom prałatówką i opisuje zbiór dzieł sztuki w nim, przeważnie z kościoła Mariackiego, m.in. obrazy z legendą św. Katarzyny z tryptyku Hansa Suessa z Kulmbachu (1514–1515), ufundowanego przez Jana Bonera. [4] Dwa obrazy z tego cyklu zaginęły w czasie II wojny światowej w Niemczech. [4]",
+    "sources": [
+      {
+        "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 131",
+        "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=157"
+      },
+      {
+        "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 132",
+        "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 52",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 2: Kościoły i klasztory Śródmieścia, cz. 1 (1971), skan 77",
+        "url": "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=77"
+      }
+    ],
+    "wikipedia": null,
+    "notes": "Nowolecki 1880 p.131: 'Nr nowy' column 372–375 aligns with Kieres (św. Tomasza), Spowiednicy, Ciszewscy, 'Fundusz kościoła Panny Maryi' (two houses, 1377/1591) -> 375. Nowolecki 1884 s. 52: 'Probostwo kościoła N. M. P., Plac Maryacki 4 (375) 5 (376)' confirms lc. 375 = Plac Mariacki 4. Łańcucki's offices continue on p.132 ('czasowy senator Rzeczypospolitej krakowskiej'); his death date is not on the pages, left out. The Katalog gives no building history (architecture deferred to the secular-buildings volume); only its collection is mentioned.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "old number 375 moved from the 1880 sentence to the 1884 sentence: Nowolecki 1884 s. 52 states 'Plac Maryacki 4 (375)'; on the 1880 page it is only aligned by OCR order",
+        "small rewording of a run copied from Nowolecki ('z czasem przeszedł na własność')",
+        "confirmed: Katalog skan 77 heads the collection 'PRAŁATÓWKA, Plac Mariacki nr 4'",
+        "source titles replaced with the current library_search citation (Katalog cz. 2 now with year 1971)"
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=157",
+        "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50",
+        "https://repozytorium.ispan.pl/Content/31757/kzs-t04-z02.pdf#page=77"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "made clear that 'prałatówka' is this house (Katalog heading 'PRAŁATÓWKA, Plac Mariacki nr 4'); split the long last sentence in two (both [4])"
+      ]
+    }
+  },
+  {
+    "entry_id": 3378,
+    "address": "Plac Mariacki 5",
+    "text": "Według Nowoleckiego (1880) dom należący do funduszu kościoła Mariackiego zbudowano w 1757 r. na miejscu starego, opuszczonego budynku jako mieszkanie dla wikariuszy i zakrystiana. [1] W 1884 r. właścicielem domów nr 4 i 5 przy placu Mariackim było probostwo kościoła Mariackiego. [2] Wikipedia podaje, że pierwszą wikarówkę wzniesiono tu w 1631 r., a w połowie XVIII w. przebudowano ją według projektu Franciszka Placidiego; z powodu złego stanu rozebrano ją w 1934 r. [3] Po sporze, czy nie zostawić placu Mariackiego otwartego na Mały Rynek, zbudowano nową wikarówkę według projektu Franciszka Mączyńskiego, ukończoną w 1936 r. [3]",
+    "sources": [
+      {
+        "title": "Aleksander Nowolecki, Wykaz ulic, placów, kościołów i domów miasta Krakowa i Podgórza ułożony na podstawie ksiąg hipotecznych (1880), s. 132",
+        "url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158"
+      },
+      {
+        "title": "Aleksander Nowolecki, Nowy wykaz ulic, placów, kościołów i właścicieli domów miasta Krakowa i jego przedmieść (1884), s. 52",
+        "url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50"
+      },
+      {
+        "title": "Wikarówka Kościoła Mariackiego w Krakowie – Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie",
+    "notes": "Nowolecki 1880 p.132: the 'Nr nowy' column is missing from the OCR of this page; lc. 376 is inferred from the order (375 = archpriest's house on p.131, then the 1757 vicars' house, then 'Prebenda kościoła św. Wojciecha', which Nowolecki 1884 lists as Plac Maryacki 6 (377)). 1884 s. 52 lists Plac Maryacki 4 (375) and 5 (376) as Probostwo N.M.P. Nowolecki's 1757 'built in place of an old one' and Wikipedia's 1631 + mid-18th-c. Placidi rebuild are given side by side, each attributed. The present building is the 1936 one. Editor: Nowolecki (built 1757 in place of an old house) and Wikipedia (first vicarage 1631, rebuilt mid-18th c.) differ; both stay attributed. The link between Nowolecki's 1757 vicars' house and no. 5 rests on entry order plus the 1884 owner list and Wikipedia, not on a printed number.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "removed '(wówczas nr 376)': the 'Nr nowy' column is missing from the OCR of Nowolecki 1880 p. 132, the number was inferred from entry order (as instructed, removed unless the page states it)"
+      ],
+      "checked_urls": [
+        "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page=158",
+        "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=50",
+        "https://pl.wikipedia.org/wiki/Wikar%C3%B3wka_Ko%C5%9Bcio%C5%82a_Mariackiego_w_Krakowie"
+      ]
+    },
+    "editor": {
+      "changes": []
+    }
+  },
+  {
+    "entry_id": "wd-Q11747250",
+    "address": "Senacka 3",
+    "text": "Klasztor karmelitów bosych powstał w pierwszej połowie XVII w. z dawniejszych budynków, przede wszystkim renesansowego pałacu zwanego Malowanym Dworem, który w 1610 r. podarował zakonnikom kasztelan bełski Andrzej Tęczyński; kościół św. Michała Archanioła i św. Józefa wzniesiono głównie z datków wiernych w latach 1611–1637. [1] W 1797 r. Austriacy usunęli karmelitów do Czernej, a ich skonfiskowane budynki przeznaczyli na więzienie. [1] W latach 1872–1874 dawny kościół przebudowano na biura sądowe: nawę główną zburzono, tworząc dziedziniec, na piętrze urządzono salę sądową, a wschodnią część prezbiterium zamieniono na dziedziniec straceń. [2] Przy wejściu od ulicy Senackiej 1 umieszczono marmurową tablicę upamiętniającą proces Ludwika Waryńskiego i towarzyszy z lat 1879–1880. [3] W 1954 r. miasto przekazało dawne budynki więzienne Muzeum Archeologicznemu, a podczas remontu w latach 1958–1966 zburzono budynek na południe od bramy przy ulicy Senackiej 3 i postawiono w jego miejscu nowy gmach, z którego korzystała Polska Akademia Nauk. [2]",
+    "sources": [
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 74",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 75",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75"
+      },
+      {
+        "title": "Instytut Sztuki PAN (red.), Katalog Zabytków Sztuki w Polsce, t. IV: Miasto Kraków, cz. 3: Kościoły i klasztory Śródmieścia, cz. 2 (1978), skan 76",
+        "url": "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+      }
+    ],
+    "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Micha%C5%82a_w_Krakowie_(Stare_Miasto)",
+    "notes": "Katalog cz. 3 entry 'Dawny kościół p.w. Michała Archanioła i św. Józefa oraz dawny klasztor karmelitów bosych, obecnie budynek Muzeum Archeologicznego', skan 74–78. The former church itself is the court building at Senacka 1 (corner of Poselska); Senacka 3 is the entrance gate area of the complex, where a new PAN building was put up 1958–66 (skan 75; its old cellars, skan 78). Text covers the complex and says what stands at no. 3.",
+    "verification": {
+      "verdict": "corrected",
+      "removed": [
+        "rephrased 5+-word runs copied from the Katalog (1797 sentence; Waryński plaque)",
+        "'na miejscu zburzonego domu przy bramie, pod nr 3, postawiono nowy budynek dla PAN' -> the Katalog's wording: the building south of the entrance gate at Senacka 3 was pulled down and a new one, used by PAN, built",
+        "plaque sentence no longer in present tense (the Katalog is from 1978)"
+      ],
+      "checked_urls": [
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=74",
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=75",
+        "https://repozytorium.ispan.pl/Content/31759/kzs-t04-z03.pdf#page=76"
+      ]
+    },
+    "editor": {
+      "changes": [
+        "full name 'Ludwika Waryńskiego' for visitors"
+      ]
+    }
+  }
+]
