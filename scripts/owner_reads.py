@@ -42,8 +42,18 @@ def house_key(h):
     return (squash(h.get("street")), num(h.get("number")), num(h.get("old_number")))
 
 
+def tokens(s):
+    return [t for t in re.split(r"[+]", num(s)) if t]
+
+
 def row_key(r):
-    return (squash(r.get("owner")), tuple(house_key(h) for h in r.get("houses", [])))
+    """Owner + the SETS of streets, street numbers and old numbers, so
+    "Szewska 20 i 22 (215) i (216)" read as one house or two pairs compares equal."""
+    hs = r.get("houses", [])
+    return (squash(r.get("owner")),
+            tuple(sorted({squash(h.get("street")) for h in hs})),
+            tuple(sorted({t for h in hs for t in tokens(h.get("number"))})),
+            tuple(sorted({t for h in hs for t in tokens(h.get("old_number"))})))
 
 
 def has_doubt(r):

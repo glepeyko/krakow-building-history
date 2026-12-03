@@ -1,0 +1,473 @@
+{
+ "scan": 48,
+ "page_printed": "49",
+ "reader": "B",
+ "note": "Running head \"— 49 —\" skipped.",
+ "rows": [
+  {
+   "text": "Mussil Leopold, ul. Karmelicka 13 (58).",
+   "owner": "Mussil Leopold",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "13",
+     "old_number": "58"
+    }
+   ]
+  },
+  {
+   "text": "Muczkowski Stefan i Paulina, ul. Bracka 13 (163).",
+   "owner": "Muczkowski Stefan i Paulina",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "13",
+     "old_number": "163"
+    }
+   ]
+  },
+  {
+   "text": "Mühlnowa Emilja, ul. Starowiślna 18 i 20 (78).",
+   "owner": "Mühlnowa Emilja",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "18 i 20",
+     "old_number": "78"
+    }
+   ]
+  },
+  {
+   "text": "Müller Jan i Rozalia, ul. Krakowska 5 (80).",
+   "owner": "Müller Jan i Rozalia",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "5",
+     "old_number": "80"
+    }
+   ]
+  },
+  {
+   "text": "Müller Salomon i t. d., ul. Szeroka 20 (239).",
+   "owner": "Müller Salomon i t. d.",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "20",
+     "old_number": "239"
+    }
+   ]
+  },
+  {
+   "text": "Müller Władysław, ul. Długa 42 (20).",
+   "owner": "Müller Władysław",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "42",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Müller Wolf i Helena, ul. Poselska 17 (496).",
+   "owner": "Müller Wolf i Helena",
+   "houses": [
+    {
+     "street": "Poselska",
+     "number": "17",
+     "old_number": "496"
+    }
+   ]
+  },
+  {
+   "text": "Mündig Chana Gołda i t. d., Plac Bawół 6 (293) 7 (294).",
+   "owner": "Mündig Chana Gołda i t. d.",
+   "houses": [
+    {
+     "street": "Plac Bawół",
+     "number": "6",
+     "old_number": "293"
+    },
+    {
+     "street": "Plac Bawół",
+     "number": "7",
+     "old_number": "294"
+    }
+   ]
+  },
+  {
+   "text": "Müntrer Józef, ul. Wązka 1 (278).",
+   "owner": "Müntrer Józef",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "1",
+     "old_number": "278"
+    }
+   ]
+  },
+  {
+   "text": "Mycielski hr. Adam, Helena i t. d., ul. św. Anny 2 (191).",
+   "owner": "Mycielski hr. Adam, Helena i t. d.",
+   "houses": [
+    {
+     "street": "św. Anny",
+     "number": "2",
+     "old_number": "191"
+    }
+   ]
+  },
+  {
+   "text": "Myśliwiec Aleks. i Bogumiła, ul. św. Krzyża 7 (459) i Na Gródku (za klasztorem) (516).",
+   "owner": "Myśliwiec Aleks. i Bogumiła",
+   "houses": [
+    {
+     "street": "św. Krzyża",
+     "number": "7",
+     "old_number": "459"
+    },
+    {
+     "street": "Na Gródku",
+     "number": "",
+     "old_number": "516"
+    }
+   ]
+  },
+  {
+   "text": "Myszkowski Ludwik, ul. Floryańska 27 (356).",
+   "owner": "Myszkowski Ludwik",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "27",
+     "old_number": "356"
+    }
+   ]
+  },
+  {
+   "text": "Nagel Jan i Julia, Rynek główny 33 (27).",
+   "owner": "Nagel Jan i Julia",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "33",
+     "old_number": "27"
+    }
+   ]
+  },
+  {
+   "text": "Neudorfer Dawid, ul. Krakowska 39 (5).",
+   "owner": "Neudorfer Dawid",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "39",
+     "old_number": "5"
+    }
+   ]
+  },
+  {
+   "text": "Neufeld Jakób, ul. Józefa 5 (261/2).",
+   "owner": "Neufeld Jakób",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "5",
+     "old_number": "261/2"
+    }
+   ]
+  },
+  {
+   "text": "Neuhauser Samuel i Chaja, ul. Jakuba 20 (311).",
+   "owner": "Neuhauser Samuel i Chaja",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "20",
+     "old_number": "311"
+    }
+   ]
+  },
+  {
+   "text": "Neulinger Aron i t. d., ul. Jakuba 6 (172).",
+   "owner": "Neulinger Aron i t. d.",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "6",
+     "old_number": "172"
+    }
+   ]
+  },
+  {
+   "text": "Neumann Herschel, Liebe i t. d., ul. Józefa 17 (274).",
+   "owner": "Neumann Herschel, Liebe i t. d.",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "17",
+     "old_number": "274"
+    }
+   ]
+  },
+  {
+   "text": "Nichhauser Abraham, Gitla i t. d., ul. Kupa 13 (162).",
+   "owner": "Nichhauser Abraham, Gitla i t. d.",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "13",
+     "old_number": "162"
+    }
+   ]
+  },
+  {
+   "text": "Niedziałkowska Katarzyna, ul. Zwierzyniecka 31 (99) 35 (78).",
+   "owner": "Niedziałkowska Katarzyna",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "31",
+     "old_number": "99"
+    },
+    {
+     "street": "Zwierzyniecka",
+     "number": "35",
+     "old_number": "78"
+    }
+   ]
+  },
+  {
+   "text": "Niedźwiedzki Józef, ul. Krupnicza 3 (16).",
+   "owner": "Niedźwiedzki Józef",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "3",
+     "old_number": "16"
+    }
+   ]
+  },
+  {
+   "text": "Niedzielski Józef, Joanna, ul. św. Filipa 8 (163).",
+   "owner": "Niedzielski Józef, Joanna",
+   "houses": [
+    {
+     "street": "św. Filipa",
+     "number": "8",
+     "old_number": "163"
+    }
+   ]
+  },
+  {
+   "text": "Nitsch Józef, Helena, ul. Floryańska 9 (347).",
+   "owner": "Nitsch Józef, Helena",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "9",
+     "old_number": "347"
+    }
+   ]
+  },
+  {
+   "text": "Nowak Karolina, ul. Floryańska 38 (339).",
+   "owner": "Nowak Karolina",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "38",
+     "old_number": "339"
+    }
+   ]
+  },
+  {
+   "text": "Nowakowski Jan, Maryanna, ul. Długa 50 (24).",
+   "owner": "Nowakowski Jan, Maryanna",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "50",
+     "old_number": "24"
+    }
+   ]
+  },
+  {
+   "text": "Nowakowski Józef, Kunegunda, ul. Szlak 26 (60a).",
+   "owner": "Nowakowski Józef, Kunegunda",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "26",
+     "old_number": "60a"
+    }
+   ]
+  },
+  {
+   "text": "Nowakowski Józef, Kuneg., ul. Pędzichów 18 (60b) 20 (60).",
+   "owner": "Nowakowski Józef, Kuneg.",
+   "houses": [
+    {
+     "street": "Pędzichów",
+     "number": "18",
+     "old_number": "60b"
+    },
+    {
+     "street": "Pędzichów",
+     "number": "20",
+     "old_number": "60"
+    }
+   ]
+  },
+  {
+   "text": "Nowicki Józef Benedykt, ul. św. Tomasza 5 (247).",
+   "owner": "Nowicki Józef Benedykt",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "5",
+     "old_number": "247"
+    }
+   ]
+  },
+  {
+   "text": "Nussbaum Mojżesz Wolf i Sara, ul. Przesmyk 5 (333).",
+   "owner": "Nussbaum Mojżesz Wolf i Sara",
+   "houses": [
+    {
+     "street": "Przesmyk",
+     "number": "5",
+     "old_number": "333"
+    }
+   ]
+  },
+  {
+   "text": "Nussbaum Süssla, ul. Szeroka 21 (240).",
+   "owner": "Nussbaum Süssla",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "21",
+     "old_number": "240"
+    }
+   ]
+  },
+  {
+   "text": "Obstfeld Pinkus i Sara, ul Ciemna 9 (198) 10 (197).",
+   "owner": "Obstfeld Pinkus i Sara",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "9",
+     "old_number": "198"
+    },
+    {
+     "street": "Ciemna",
+     "number": "10",
+     "old_number": "197"
+    }
+   ]
+  },
+  {
+   "text": "Obstfeld Rachla, ul. Ciemna 17 (199/200).",
+   "owner": "Obstfeld Rachla",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "17",
+     "old_number": "199/200"
+    }
+   ]
+  },
+  {
+   "text": "Obstfeld Pinkus i Sara, ul. Szeroka 17 (236).",
+   "owner": "Obstfeld Pinkus i Sara",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "17",
+     "old_number": "236"
+    }
+   ]
+  },
+  {
+   "text": "Ochrona dla małych dzieci, ul. Kopernika 16 (31).",
+   "owner": "Ochrona dla małych dzieci",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "16",
+     "old_number": "31"
+    }
+   ]
+  },
+  {
+   "text": "Ochrona dla małych dzieci, ul. Krowoderska 38 (131).",
+   "owner": "Ochrona dla małych dzieci",
+   "houses": [
+    {
+     "street": "Krowoderska",
+     "number": "38",
+     "old_number": "131"
+    }
+   ]
+  },
+  {
+   "text": "Ochrona dla małych dzieci, ul. Piekarska 12 (47b).",
+   "owner": "Ochrona dla małych dzieci",
+   "houses": [
+    {
+     "street": "Piekarska",
+     "number": "12",
+     "old_number": "47b"
+    }
+   ]
+  },
+  {
+   "text": "Odolska Honorata, ul. Szpitalna 20 (386).",
+   "owner": "Odolska Honorata",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "20",
+     "old_number": "386"
+    }
+   ]
+  },
+  {
+   "text": "Ogonowska Emilja Olimpia, ul. św. Tomasza 31 (416).",
+   "owner": "Ogonowska Emilja Olimpia",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "31",
+     "old_number": "416"
+    }
+   ]
+  },
+  {
+   "text": "Offen Leib i Izaak, ul. Stolarska 11 (479).",
+   "owner": "Offen Leib i Izaak",
+   "houses": [
+    {
+     "street": "Stolarska",
+     "number": "11",
+     "old_number": "479"
+    }
+   ]
+  },
+  {
+   "text": "Ogińska Marya księżna, ul. Straszewskiego 22 (12).",
+   "owner": "Ogińska Marya księżna",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "22",
+     "old_number": "12"
+    }
+   ]
+  }
+ ]
+}

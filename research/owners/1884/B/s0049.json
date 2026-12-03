@@ -1,0 +1,463 @@
+{
+ "scan": 49,
+ "page_printed": "50",
+ "reader": "B",
+ "note": "Running head \"— 50 —\" skipped. Line-end hyphenation joined without the hyphen (Krakowska).",
+ "rows": [
+  {
+   "text": "Ogińska Zofia księżna, ul. Wolska 4 (12).",
+   "owner": "Ogińska Zofia księżna",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "4",
+     "old_number": "12"
+    }
+   ]
+  },
+  {
+   "text": "Okońska Franciszka, Michalina i Aleksandra, ul. Krakowska 51 (28).",
+   "owner": "Okońska Franciszka, Michalina i Aleksandra",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "51",
+     "old_number": "28"
+    }
+   ]
+  },
+  {
+   "text": "Olejak Jakób, Katarzyna, ul. Szlak 19 (178).",
+   "owner": "Olejak Jakób, Katarzyna",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "19",
+     "old_number": "178"
+    }
+   ]
+  },
+  {
+   "text": "Olkuszewska Marya, ul. Karmelicka 50 (52).",
+   "owner": "Olkuszewska Marya",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "50",
+     "old_number": "52"
+    }
+   ]
+  },
+  {
+   "text": "Opid Kazimiera, ul. Lubicz 36 (105).",
+   "owner": "Opid Kazimiera",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "36",
+     "old_number": "105"
+    }
+   ]
+  },
+  {
+   "text": "Orbach Owadia, ul. Podgórska 1 (341).",
+   "owner": "Orbach Owadia",
+   "houses": [
+    {
+     "street": "Podgórska",
+     "number": "1",
+     "old_number": "341"
+    }
+   ]
+  },
+  {
+   "text": "Oremus Ludwika, ul. Zwierzyniecka 17 (41).",
+   "owner": "Oremus Ludwika",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "17",
+     "old_number": "41"
+    }
+   ]
+  },
+  {
+   "text": "Orłowski Walenty, Antonina, ul. nad Rudawą 5 (52).",
+   "owner": "Orłowski Walenty, Antonina",
+   "houses": [
+    {
+     "street": "nad Rudawą",
+     "number": "5",
+     "old_number": "52"
+    }
+   ]
+  },
+  {
+   "text": "Order Schyja, Liebe, ul. Józefa 40 (268).",
+   "owner": "Order Schyja, Liebe",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "40",
+     "old_number": "268"
+    }
+   ]
+  },
+  {
+   "text": "Order Schyja, ul. Jakóba 8 (173) 10 (174).",
+   "owner": "Order Schyja",
+   "houses": [
+    {
+     "street": "Jakóba",
+     "number": "8",
+     "old_number": "173"
+    },
+    {
+     "street": "Jakóba",
+     "number": "10",
+     "old_number": "174"
+    }
+   ],
+   "doubt": "first name printed with a defective letter ('Scbyja'/'Sebyja'); read as Schyja like the line above; numbers clear"
+  },
+  {
+   "text": "Orenstein Berl, Estera, ul. Szeroka 10 (229).",
+   "owner": "Orenstein Berl, Estera",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "10",
+     "old_number": "229"
+    }
+   ]
+  },
+  {
+   "text": "Ostaszewski Michał, Plac Szczepański 3 (240).",
+   "owner": "Ostaszewski Michał",
+   "houses": [
+    {
+     "street": "Plac Szczepański",
+     "number": "3",
+     "old_number": "240"
+    }
+   ]
+  },
+  {
+   "text": "Ostrogórski Karol i Anna, ul. Smoleńsk 25 (66).",
+   "owner": "Ostrogórski Karol i Anna",
+   "houses": [
+    {
+     "street": "Smoleńsk",
+     "number": "25",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Ostrowski Aleksander, ul. św. Filipa 24 (116).",
+   "owner": "Ostrowski Aleksander",
+   "houses": [
+    {
+     "street": "św. Filipa",
+     "number": "24",
+     "old_number": "116"
+    }
+   ]
+  },
+  {
+   "text": "Ostrzeszewicz Ignacy i Franciszka, ul. Floryańska 34 (337).",
+   "owner": "Ostrzeszewicz Ignacy i Franciszka",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "34",
+     "old_number": "337"
+    }
+   ]
+  },
+  {
+   "text": "Otto Juljan i Marya, ul. św. Tomasza 31 (416).",
+   "owner": "Otto Juljan i Marya",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "31",
+     "old_number": "416"
+    }
+   ]
+  },
+  {
+   "text": "Otwinowski Adam i Franciszek, ul. Grodzka 23 (92).",
+   "owner": "Otwinowski Adam i Franciszek",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "23",
+     "old_number": "92"
+    }
+   ]
+  },
+  {
+   "text": "Pagaczewski Juljan i Michalina, ul. Floryańska 40 (340).",
+   "owner": "Pagaczewski Juljan i Michalina",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "40",
+     "old_number": "340"
+    }
+   ]
+  },
+  {
+   "text": "Paleczny Józef, ul. Szewska 7 (221).",
+   "owner": "Paleczny Józef",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "7",
+     "old_number": "221"
+    }
+   ]
+  },
+  {
+   "text": "Pałczyńska Anna, Plac na Groblach 18 (22)",
+   "owner": "Pałczyńska Anna",
+   "houses": [
+    {
+     "street": "Plac na Groblach",
+     "number": "18",
+     "old_number": "22"
+    }
+   ]
+  },
+  {
+   "text": "Pamm Gabryel i Rozalia, ul. Krakowska 40 (15).",
+   "owner": "Pamm Gabryel i Rozalia",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "40",
+     "old_number": "15"
+    }
+   ]
+  },
+  {
+   "text": "Pamm Gabryel, ul. św. Katarzyny 1 (67).",
+   "owner": "Pamm Gabryel",
+   "houses": [
+    {
+     "street": "św. Katarzyny",
+     "number": "1",
+     "old_number": "67"
+    }
+   ]
+  },
+  {
+   "text": "Pamm Gabryel i Rozalia, Plac Wolnica 9 i 10 (14) 11 (15).",
+   "owner": "Pamm Gabryel i Rozalia",
+   "houses": [
+    {
+     "street": "Plac Wolnica",
+     "number": "9 i 10",
+     "old_number": "14"
+    },
+    {
+     "street": "Plac Wolnica",
+     "number": "11",
+     "old_number": "15"
+    }
+   ]
+  },
+  {
+   "text": "Papieski Aleksander i Antonina, ul. św. Tomasza 15 (320).",
+   "owner": "Papieski Aleksander i Antonina",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "15",
+     "old_number": "320"
+    }
+   ]
+  },
+  {
+   "text": "Pareńska Franciszka, Rynek główny 42 (37).",
+   "owner": "Pareńska Franciszka",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "42",
+     "old_number": "37"
+    }
+   ]
+  },
+  {
+   "text": "Parysek Jerzy i Agnieszka, ul. Szpitalna 4 (378).",
+   "owner": "Parysek Jerzy i Agnieszka",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "4",
+     "old_number": "378"
+    }
+   ]
+  },
+  {
+   "text": "Paszkowski Leon, ul. św. Marka 9 (512).",
+   "owner": "Paszkowski Leon",
+   "houses": [
+    {
+     "street": "św. Marka",
+     "number": "9",
+     "old_number": "512"
+    }
+   ]
+  },
+  {
+   "text": "Pawik Ludwik, Julianna, ul. Polna 25 (55).",
+   "owner": "Pawik Ludwik, Julianna",
+   "houses": [
+    {
+     "street": "Polna",
+     "number": "25",
+     "old_number": "55"
+    }
+   ]
+  },
+  {
+   "text": "Pawlikowska Helena, Rynek kleparski 14 (89).",
+   "owner": "Pawlikowska Helena",
+   "houses": [
+    {
+     "street": "Rynek kleparski",
+     "number": "14",
+     "old_number": "89"
+    }
+   ]
+  },
+  {
+   "text": "Pawlikowski Ignacy, ul. Długa 36 (18).",
+   "owner": "Pawlikowski Ignacy",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "36",
+     "old_number": "18"
+    }
+   ]
+  },
+  {
+   "text": "Penitencyarze księża przy kościele N. M. P., Mały rynek 7 (430).",
+   "owner": "Penitencyarze księża przy kościele N. M. P.",
+   "houses": [
+    {
+     "street": "Mały rynek",
+     "number": "7",
+     "old_number": "430"
+    }
+   ]
+  },
+  {
+   "text": "Peterseim Marcin, ul. Długa 30 (15) 32 (16) 34 (17).",
+   "owner": "Peterseim Marcin",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "30",
+     "old_number": "15"
+    },
+    {
+     "street": "Długa",
+     "number": "32",
+     "old_number": "16"
+    },
+    {
+     "street": "Długa",
+     "number": "34",
+     "old_number": "17"
+    }
+   ]
+  },
+  {
+   "text": "Pękalski Jan, ul. nad Rudawą 11 (50).",
+   "owner": "Pękalski Jan",
+   "houses": [
+    {
+     "street": "nad Rudawą",
+     "number": "11",
+     "old_number": "50"
+    }
+   ]
+  },
+  {
+   "text": "Pfeiffer Róża, ul. Karmelicka 13 (58).",
+   "owner": "Pfeiffer Róża",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "13",
+     "old_number": "58"
+    }
+   ]
+  },
+  {
+   "text": "Piasecki Mojżesz Hirsch, Plac Nowy 1 (123).",
+   "owner": "Piasecki Mojżesz Hirsch",
+   "houses": [
+    {
+     "street": "Plac Nowy",
+     "number": "1",
+     "old_number": "123"
+    }
+   ]
+  },
+  {
+   "text": "Piaskiewicz Jakób, Maryanna, ul. Kopernika 14 (30) 32 (38).",
+   "owner": "Piaskiewicz Jakób, Maryanna",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "14",
+     "old_number": "30"
+    },
+    {
+     "street": "Kopernika",
+     "number": "32",
+     "old_number": "38"
+    }
+   ]
+  },
+  {
+   "text": "Piątkiewiczowa Marya, ul. Krupnicza 3 (16).",
+   "owner": "Piątkiewiczowa Marya",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "3",
+     "old_number": "16"
+    }
+   ]
+  },
+  {
+   "text": "Piątkowski Józef, Jan, ul. Podbrzezie 16 (102).",
+   "owner": "Piątkowski Józef, Jan",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "16",
+     "old_number": "102"
+    }
+   ]
+  },
+  {
+   "text": "Piechocki Roman, ul. Starowiślna 27 (80a).",
+   "owner": "Piechocki Roman",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "27",
+     "old_number": "80a"
+    }
+   ]
+  }
+ ]
+}

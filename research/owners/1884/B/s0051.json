@@ -1,0 +1,506 @@
+{
+ "scan": 51,
+ "page_printed": "52",
+ "reader": "B",
+ "note": "Running head \"— 52 —\" skipped.",
+ "rows": [
+  {
+   "text": "Prebenda, patrz Probostwo.",
+   "owner": "Prebenda",
+   "houses": [],
+   "see": "Probostwo"
+  },
+  {
+   "text": "Preinl Józef, Agnieszka, ul. Rakowicka 5 (108).",
+   "owner": "Preinl Józef, Agnieszka",
+   "houses": [
+    {
+     "street": "Rakowicka",
+     "number": "5",
+     "old_number": "108"
+    }
+   ]
+  },
+  {
+   "text": "Preiss Ignacy, Plac Matejki 6 (122).",
+   "owner": "Preiss Ignacy",
+   "houses": [
+    {
+     "street": "Plac Matejki",
+     "number": "6",
+     "old_number": "122"
+    }
+   ]
+  },
+  {
+   "text": "Prendowski Henryk, ul. św. Jana 8 (292).",
+   "owner": "Prendowski Henryk",
+   "houses": [
+    {
+     "street": "św. Jana",
+     "number": "8",
+     "old_number": "292"
+    }
+   ]
+  },
+  {
+   "text": "Priver Izrael, Plac Wolnica 4 (9).",
+   "owner": "Priver Izrael",
+   "houses": [
+    {
+     "street": "Plac Wolnica",
+     "number": "4",
+     "old_number": "9"
+    }
+   ]
+  },
+  {
+   "text": "Priver Schyja, ul. Jakuba 25 (190).",
+   "owner": "Priver Schyja",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "25",
+     "old_number": "190"
+    }
+   ]
+  },
+  {
+   "text": "Priver Schyja, ul. Kupa 16 (143).",
+   "owner": "Priver Schyja",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "16",
+     "old_number": "143"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Anny, ul. św. Anny 11 (201) 13 (202/3).",
+   "owner": "Probostwo kościoła św. Anny",
+   "houses": [
+    {
+     "street": "św. Anny",
+     "number": "11",
+     "old_number": "201"
+    },
+    {
+     "street": "św. Anny",
+     "number": "13",
+     "old_number": "202/3"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Anny, ul. Szewska 26 (218) 24 (217).",
+   "owner": "Probostwo kościoła św. Anny",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "26",
+     "old_number": "218"
+    },
+    {
+     "street": "Szewska",
+     "number": "24",
+     "old_number": "217"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła Bożego Ciała, ul. Józefa 9 (263b) 11 (263a).",
+   "owner": "Probostwo kościoła Bożego Ciała",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "9",
+     "old_number": "263b"
+    },
+    {
+     "street": "Józefa",
+     "number": "11",
+     "old_number": "263a"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła Bożego Ciała, ul. Bożego Ciała 8 (317).",
+   "owner": "Probostwo kościoła Bożego Ciała",
+   "houses": [
+    {
+     "street": "Bożego Ciała",
+     "number": "8",
+     "old_number": "317"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kość. Bożego Ciała, ul. św. Wawrzyńca 2 (318).",
+   "owner": "Probostwo kość. Bożego Ciała",
+   "houses": [
+    {
+     "street": "św. Wawrzyńca",
+     "number": "2",
+     "old_number": "318"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Floryana, ul. Warszawska 1 (133).",
+   "owner": "Probostwo kościoła św. Floryana",
+   "houses": [
+    {
+     "street": "Warszawska",
+     "number": "1",
+     "old_number": "133"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Floryana, Plac Matejki 8 (129).",
+   "owner": "Probostwo kościoła św. Floryana",
+   "houses": [
+    {
+     "street": "Plac Matejki",
+     "number": "8",
+     "old_number": "129"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Floryana, ul. Kurniki 2 (129) 4 (133).",
+   "owner": "Probostwo kościoła św. Floryana",
+   "houses": [
+    {
+     "street": "Kurniki",
+     "number": "2",
+     "old_number": "129"
+    },
+    {
+     "street": "Kurniki",
+     "number": "4",
+     "old_number": "133"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Floryana, ul. Pawia 32 (132).",
+   "owner": "Probostwo kościoła św. Floryana",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "32",
+     "old_number": "132"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Mikołaja, ul. Kopernika 7 (46) 9 (47).",
+   "owner": "Probostwo kościoła św. Mikołaja",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "7",
+     "old_number": "46"
+    },
+    {
+     "street": "Kopernika",
+     "number": "9",
+     "old_number": "47"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Krzyża, ul. nad Rudawą 2 (54).",
+   "owner": "Probostwo kościoła św. Krzyża",
+   "houses": [
+    {
+     "street": "nad Rudawą",
+     "number": "2",
+     "old_number": "54"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła N. M. P., Plac Maryacki 4 (375) 5 (376).",
+   "owner": "Probostwo kościoła N. M. P.",
+   "houses": [
+    {
+     "street": "Plac Maryacki",
+     "number": "4",
+     "old_number": "375"
+    },
+    {
+     "street": "Plac Maryacki",
+     "number": "5",
+     "old_number": "376"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła gr. kat. św. Norberta, ul. Wiślna 11 (180).",
+   "owner": "Probostwo kościoła gr. kat. św. Norberta",
+   "houses": [
+    {
+     "street": "Wiślna",
+     "number": "11",
+     "old_number": "180"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Szczepana, ul. Garbarska 15 (68).",
+   "owner": "Probostwo kościoła św. Szczepana",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "15",
+     "old_number": "68"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła katedralnego św. Wacława, Wawel 9 (2).",
+   "owner": "Probostwo kościoła katedralnego św. Wacława",
+   "houses": [
+    {
+     "street": "Wawel",
+     "number": "9",
+     "old_number": "2"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła św. Wojciecha, Plac Maryacki, 6 (377).",
+   "owner": "Probostwo kościoła św. Wojciecha",
+   "houses": [
+    {
+     "street": "Plac Maryacki",
+     "number": "6",
+     "old_number": "377"
+    }
+   ]
+  },
+  {
+   "text": "Probostwo kościoła WW. Świętych, ul. Poselska 14 (139).",
+   "owner": "Probostwo kościoła WW. Świętych",
+   "houses": [
+    {
+     "street": "Poselska",
+     "number": "14",
+     "old_number": "139"
+    }
+   ]
+  },
+  {
+   "text": "Prochowski Stanisław, ul. Długa 41 (47).",
+   "owner": "Prochowski Stanisław",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "41",
+     "old_number": "47"
+    }
+   ]
+  },
+  {
+   "text": "Prokocimer Samson i Hinda, ul. Stradomska 13 (19).",
+   "owner": "Prokocimer Samson i Hinda",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "13",
+     "old_number": "19"
+    }
+   ]
+  },
+  {
+   "text": "Pruszkowski Witold, ul. Karmelicka 43 (66) 45 (67).",
+   "owner": "Pruszkowski Witold",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "43",
+     "old_number": "66"
+    },
+    {
+     "street": "Karmelicka",
+     "number": "45",
+     "old_number": "67"
+    }
+   ]
+  },
+  {
+   "text": "Pruszyński Zygmunt, ul. Floryańska 32 (336).",
+   "owner": "Pruszyński Zygmunt",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "32",
+     "old_number": "336"
+    }
+   ]
+  },
+  {
+   "text": "Przeworski Juljusz, ul. Pawia 12, 14, 16 (159).",
+   "owner": "Przeworski Juljusz",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "12, 14, 16",
+     "old_number": "159"
+    }
+   ]
+  },
+  {
+   "text": "Przeworski Juljusz, ul. Warszawska 17 (187).",
+   "owner": "Przeworski Juljusz",
+   "houses": [
+    {
+     "street": "Warszawska",
+     "number": "17",
+     "old_number": "187"
+    }
+   ]
+  },
+  {
+   "text": "Przybielecki Adam, Józefa, ul. Szlak 23 (173).",
+   "owner": "Przybielecki Adam, Józefa",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "23",
+     "old_number": "173"
+    }
+   ]
+  },
+  {
+   "text": "Pszorn Juljan i Julja, ul. Długa 52 (26).",
+   "owner": "Pszorn Juljan i Julja",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "52",
+     "old_number": "26"
+    }
+   ]
+  },
+  {
+   "text": "Puciński Jan, Maryanna, ul. Basztowa 15 (101).",
+   "owner": "Puciński Jan, Maryanna",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "15",
+     "old_number": "101"
+    }
+   ]
+  },
+  {
+   "text": "Puffeles Peretz, ul. Izaaka 4 (164).",
+   "owner": "Puffeles Peretz",
+   "houses": [
+    {
+     "street": "Izaaka",
+     "number": "4",
+     "old_number": "164"
+    }
+   ]
+  },
+  {
+   "text": "Puszet Konstanty baron, ul. Starowiślna 11, 13 i 15 (119).",
+   "owner": "Puszet Konstanty baron",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "11, 13 i 15",
+     "old_number": "119"
+    }
+   ]
+  },
+  {
+   "text": "Rabinowicz Wolf i Chana, ul. Starowiślna 29 i 31 (107).",
+   "owner": "Rabinowicz Wolf i Chana",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "29 i 31",
+     "old_number": "107"
+    }
+   ]
+  },
+  {
+   "text": "Raczyński August, ul. Kanonna 16 (116).",
+   "owner": "Raczyński August",
+   "houses": [
+    {
+     "street": "Kanonna",
+     "number": "16",
+     "old_number": "116"
+    }
+   ],
+   "doubt": "street printed 'Kanonna' as far as legible (kept as printed)"
+  },
+  {
+   "text": "Rada powiatowa krakowska, ul. Gołębia 3 (171).",
+   "owner": "Rada powiatowa krakowska",
+   "houses": [
+    {
+     "street": "Gołębia",
+     "number": "3",
+     "old_number": "171"
+    }
+   ]
+  },
+  {
+   "text": "Rakower Jozua i t. d., ul. Szeroka 11 (230).",
+   "owner": "Rakower Jozua i t. d.",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "11",
+     "old_number": "230"
+    }
+   ]
+  },
+  {
+   "text": "Rakower Jozua i t. d., ul. Wązka 6 (297).",
+   "owner": "Rakower Jozua i t. d.",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "6",
+     "old_number": "297"
+    }
+   ]
+  },
+  {
+   "text": "Rappaport, ul. św. Gertrudy 12 (96).",
+   "owner": "Rappaport",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "12",
+     "old_number": "96"
+    }
+   ]
+  },
+  {
+   "text": "Rappaport Arnold, ul. Starowiślna 42 (360) 44 (363).",
+   "owner": "Rappaport Arnold",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "42",
+     "old_number": "360"
+    },
+    {
+     "street": "Starowiślna",
+     "number": "44",
+     "old_number": "363"
+    }
+   ]
+  }
+ ]
+}

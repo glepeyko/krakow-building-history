@@ -1,0 +1,479 @@
+{
+ "scan": 45,
+ "page_printed": "46",
+ "reader": "B",
+ "note": "Running head \"— 46 —\" skipped. Entries with \"place puste\" (empty plots) have no lc. number.",
+ "rows": [
+  {
+   "text": "Loebenstein Otton i Emilja, ul. Floryańska 53 (369).",
+   "owner": "Loebenstein Otton i Emilja",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "53",
+     "old_number": "369"
+    }
+   ]
+  },
+  {
+   "text": "Löwy Markus, ul. św. Agnieszki 7 (63).",
+   "owner": "Löwy Markus",
+   "houses": [
+    {
+     "street": "św. Agnieszki",
+     "number": "7",
+     "old_number": "63"
+    }
+   ]
+  },
+  {
+   "text": "Lubliner Jakób, Róża, ul. św. Gertrudy 15 (99).",
+   "owner": "Lubliner Jakób, Róża",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "15",
+     "old_number": "99"
+    }
+   ]
+  },
+  {
+   "text": "Lubliner Jakób, Róża, ul. Krakowska 49 (27).",
+   "owner": "Lubliner Jakób, Róża",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "49",
+     "old_number": "27"
+    }
+   ]
+  },
+  {
+   "text": "Lubomirska Cecylia księżna, ul. św. Jana 15 (310) 18 (297).",
+   "owner": "Lubomirska Cecylia księżna",
+   "houses": [
+    {
+     "street": "św. Jana",
+     "number": "15",
+     "old_number": "310"
+    },
+    {
+     "street": "św. Jana",
+     "number": "18",
+     "old_number": "297"
+    }
+   ]
+  },
+  {
+   "text": "Lubomirska Cecylia księżna, Rynek główny 34 (28).",
+   "owner": "Lubomirska Cecylia księżna",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "34",
+     "old_number": "28"
+    }
+   ]
+  },
+  {
+   "text": "Lubomirska Marya księżna, ul. Floryańska 28 (334).",
+   "owner": "Lubomirska Marya księżna",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "28",
+     "old_number": "334"
+    }
+   ]
+  },
+  {
+   "text": "Lust Chana i t. d., ul. Szeroka 26 (246).",
+   "owner": "Lust Chana i t. d.",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Łabusiewiczowa Joanna, ul. Krzywa 7 (88).",
+   "owner": "Łabusiewiczowa Joanna",
+   "houses": [
+    {
+     "street": "Krzywa",
+     "number": "7",
+     "old_number": "88"
+    }
+   ]
+  },
+  {
+   "text": "Łabusiewicz Michał, ul. Długa 28 (14).",
+   "owner": "Łabusiewicz Michał",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "28",
+     "old_number": "14"
+    }
+   ]
+  },
+  {
+   "text": "Łapiński Jan, ul. Lubicz 3 (6).",
+   "owner": "Łapiński Jan",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "3",
+     "old_number": "6"
+    }
+   ]
+  },
+  {
+   "text": "Łapiński Jan, ul. Wiślna 4 (172).",
+   "owner": "Łapiński Jan",
+   "houses": [
+    {
+     "street": "Wiślna",
+     "number": "4",
+     "old_number": "172"
+    }
+   ]
+  },
+  {
+   "text": "Łatkiewicz Emilja, ul. Karmelicka 5 (55) 7 (56).",
+   "owner": "Łatkiewicz Emilja",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "5",
+     "old_number": "55"
+    },
+    {
+     "street": "Karmelicka",
+     "number": "7",
+     "old_number": "56"
+    }
+   ]
+  },
+  {
+   "text": "Łączkowski Antoni, ul. Szewska 17 (226).",
+   "owner": "Łączkowski Antoni",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "17",
+     "old_number": "226"
+    }
+   ]
+  },
+  {
+   "text": "Łepkowska Stanisława, ul. Straszewskiego 26 (14) 27 (15).",
+   "owner": "Łepkowska Stanisława",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "26",
+     "old_number": "14"
+    },
+    {
+     "street": "Straszewskiego",
+     "number": "27",
+     "old_number": "15"
+    }
+   ]
+  },
+  {
+   "text": "Łopatkiewicz Wincenty, ul. Garbarska 20 (74).",
+   "owner": "Łopatkiewicz Wincenty",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "20",
+     "old_number": "74"
+    }
+   ]
+  },
+  {
+   "text": "Łoś Adam hr., ul. Lubicz 25 (15).",
+   "owner": "Łoś Adam hr.",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "25",
+     "old_number": "15"
+    }
+   ]
+  },
+  {
+   "text": "Łuniewska Jadwiga, ul. Wolska 15 (100).",
+   "owner": "Łuniewska Jadwiga",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "15",
+     "old_number": "100"
+    }
+   ]
+  },
+  {
+   "text": "Łuszczkiewicz Antoni, Zofia, ul. Kopernika 30 (37).",
+   "owner": "Łuszczkiewicz Antoni, Zofia",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "30",
+     "old_number": "37"
+    }
+   ]
+  },
+  {
+   "text": "Łuszczkiewicz Antoni, ul. Szewska 16 (213).",
+   "owner": "Łuszczkiewicz Antoni",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "16",
+     "old_number": "213"
+    }
+   ]
+  },
+  {
+   "text": "Łysakowski Wojciech, ul. Basztowa 12 (81).",
+   "owner": "Łysakowski Wojciech",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "12",
+     "old_number": "81"
+    }
+   ]
+  },
+  {
+   "text": "Machalski Józef i Zofia, ul. Sławkowska 16 (266).",
+   "owner": "Machalski Józef i Zofia",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "16",
+     "old_number": "266"
+    }
+   ]
+  },
+  {
+   "text": "Machauf Leon, Laura, ul. Lubicz 13 (8).",
+   "owner": "Machauf Leon, Laura",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "13",
+     "old_number": "8"
+    }
+   ]
+  },
+  {
+   "text": "Maciołowska Marya, ul. Karmelicka 5 (55) 7 (56).",
+   "owner": "Maciołowska Marya",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "5",
+     "old_number": "55"
+    },
+    {
+     "street": "Karmelicka",
+     "number": "7",
+     "old_number": "56"
+    }
+   ]
+  },
+  {
+   "text": "Maizel Karolina, ul. Stradomska 27 (26).",
+   "owner": "Maizel Karolina",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "27",
+     "old_number": "26"
+    }
+   ]
+  },
+  {
+   "text": "Majer Amalja, ul. Dajwór 2 (347).",
+   "owner": "Majer Amalja",
+   "houses": [
+    {
+     "street": "Dajwór",
+     "number": "2",
+     "old_number": "347"
+    }
+   ]
+  },
+  {
+   "text": "Majer Karolina, ul. Dajwór 4, 6, 8, place puste.",
+   "owner": "Majer Karolina",
+   "houses": [
+    {
+     "street": "Dajwór",
+     "number": "4, 6, 8",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Majer Karolina, ul. św. Gertrudy 9, 16, 17 (94) place puste.",
+   "owner": "Majer Karolina",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "9, 16, 17",
+     "old_number": "94"
+    }
+   ]
+  },
+  {
+   "text": "Majer Karolina, ul. Sebastyana 4, 6—10, 12 i 14 place puste.",
+   "owner": "Majer Karolina",
+   "houses": [
+    {
+     "street": "Sebastyana",
+     "number": "4, 6—10, 12 i 14",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Majer Karolina, ul. Starowiślna 24.",
+   "owner": "Majer Karolina",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "24",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Majewska Ludwika, ul. Szewska 14 (212).",
+   "owner": "Majewska Ludwika",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "14",
+     "old_number": "212"
+    }
+   ]
+  },
+  {
+   "text": "Majewski Józef i Stanisław, ul. Szpitalna 3 (396).",
+   "owner": "Majewski Józef i Stanisław",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "3",
+     "old_number": "396"
+    }
+   ]
+  },
+  {
+   "text": "Major Wilhelm i Helena, ul. Rakowicka 15 i 17 place puste.",
+   "owner": "Major Wilhelm i Helena",
+   "houses": [
+    {
+     "street": "Rakowicka",
+     "number": "15 i 17",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Małachowski Edward, ul. Kolejowa 7 (23).",
+   "owner": "Małachowski Edward",
+   "houses": [
+    {
+     "street": "Kolejowa",
+     "number": "7",
+     "old_number": "23"
+    }
+   ]
+  },
+  {
+   "text": "Małachowski Meliton, ul. Kopernika 8 (27).",
+   "owner": "Małachowski Meliton",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "8",
+     "old_number": "27"
+    }
+   ]
+  },
+  {
+   "text": "Małodobra Agnieszka, ul. Krupnicza 34 (136).",
+   "owner": "Małodobra Agnieszka",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "34",
+     "old_number": "136"
+    }
+   ]
+  },
+  {
+   "text": "Mandelbaum Hendel, ul. Stradomska 15 (20).",
+   "owner": "Mandelbaum Hendel",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "15",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Mann Chaja, ul. Krakowska 39 (5).",
+   "owner": "Mann Chaja",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "39",
+     "old_number": "5"
+    }
+   ]
+  },
+  {
+   "text": "Mansyonarze kościoła katedralnego, Wawel 3.",
+   "owner": "Mansyonarze kościoła katedralnego",
+   "houses": [
+    {
+     "street": "Wawel",
+     "number": "3",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Mappe Nacha, ul. Szeroka 26 (246).",
+   "owner": "Mappe Nacha",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Marfiewicz Antoni, ul. Podwale 16 i 17 (87).",
+   "owner": "Marfiewicz Antoni",
+   "houses": [
+    {
+     "street": "Podwale",
+     "number": "16 i 17",
+     "old_number": "87"
+    }
+   ]
+  }
+ ]
+}

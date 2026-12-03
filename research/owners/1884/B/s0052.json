@@ -1,0 +1,497 @@
+{
+ "scan": 52,
+ "page_printed": "53",
+ "reader": "B",
+ "note": "Running head \"— 53 —\" and the signature mark \"IV\" at the foot skipped.",
+ "rows": [
+  {
+   "text": "Rappaport Rachla, ul. Stradomska 15 (20).",
+   "owner": "Rappaport Rachla",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "15",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Rauch Jakób, ul. Wązka 6 (297).",
+   "owner": "Rauch Jakób",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "6",
+     "old_number": "297"
+    }
+   ]
+  },
+  {
+   "text": "Rehmann Franciszek, ul. Krakowska 55 (30).",
+   "owner": "Rehmann Franciszek",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "55",
+     "old_number": "30"
+    }
+   ]
+  },
+  {
+   "text": "Rehmann Stanisław, Albertyna, ul. Strzelecka 1 (40).",
+   "owner": "Rehmann Stanisław, Albertyna",
+   "houses": [
+    {
+     "street": "Strzelecka",
+     "number": "1",
+     "old_number": "40"
+    }
+   ]
+  },
+  {
+   "text": "Rehmann Józef, Aniela, ul. Strzelecka 7 (21).",
+   "owner": "Rehmann Józef, Aniela",
+   "houses": [
+    {
+     "street": "Strzelecka",
+     "number": "7",
+     "old_number": "21"
+    }
+   ]
+  },
+  {
+   "text": "Reich Ewa, ul. Skawińska 10 (38) 12 (39) 14 (44).",
+   "owner": "Reich Ewa",
+   "houses": [
+    {
+     "street": "Skawińska",
+     "number": "10",
+     "old_number": "38"
+    },
+    {
+     "street": "Skawińska",
+     "number": "12",
+     "old_number": "39"
+    },
+    {
+     "street": "Skawińska",
+     "number": "14",
+     "old_number": "44"
+    }
+   ]
+  },
+  {
+   "text": "Reich Leopold, ul. Starowiślna 42 (360) 44 (363).",
+   "owner": "Reich Leopold",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "42",
+     "old_number": "360"
+    },
+    {
+     "street": "Starowiślna",
+     "number": "44",
+     "old_number": "363"
+    }
+   ]
+  },
+  {
+   "text": "Reiner Kasper, Adela i Bronisław, Rynek główny 32 (26).",
+   "owner": "Reiner Kasper, Adela i Bronisław",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "32",
+     "old_number": "26"
+    }
+   ]
+  },
+  {
+   "text": "Remer Blum, ul. Ciemna 18 (201).",
+   "owner": "Remer Blum",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "18",
+     "old_number": "201"
+    }
+   ]
+  },
+  {
+   "text": "Rendel Bernard, Estera, ul. Skawińska 5 (40).",
+   "owner": "Rendel Bernard, Estera",
+   "houses": [
+    {
+     "street": "Skawińska",
+     "number": "5",
+     "old_number": "40"
+    }
+   ]
+  },
+  {
+   "text": "Rendel Laja, ul. Ubogich 7 (136a).",
+   "owner": "Rendel Laja",
+   "houses": [
+    {
+     "street": "Ubogich",
+     "number": "7",
+     "old_number": "136a"
+    }
+   ]
+  },
+  {
+   "text": "Retinger Józef, ul Wiślna 3 (176).",
+   "owner": "Retinger Józef",
+   "houses": [
+    {
+     "street": "Wiślna",
+     "number": "3",
+     "old_number": "176"
+    }
+   ]
+  },
+  {
+   "text": "Retinger Julja, Plac WW. Świętych 8 (149).",
+   "owner": "Retinger Julja",
+   "houses": [
+    {
+     "street": "Plac WW. Świętych",
+     "number": "8",
+     "old_number": "149"
+    }
+   ]
+  },
+  {
+   "text": "Rey Konstanty, ul. Krupnicza 23 (25).",
+   "owner": "Rey Konstanty",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "23",
+     "old_number": "25"
+    }
+   ]
+  },
+  {
+   "text": "Riedel Joanna, ul. Sławkowska 8 (262).",
+   "owner": "Riedel Joanna",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "8",
+     "old_number": "262"
+    }
+   ]
+  },
+  {
+   "text": "Rimler Karol i Ida, ul. Grodzka 12 (59).",
+   "owner": "Rimler Karol i Ida",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "12",
+     "old_number": "59"
+    }
+   ]
+  },
+  {
+   "text": "Rip Dawid, ul. Szeroka 9 (228).",
+   "owner": "Rip Dawid",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "9",
+     "old_number": "228"
+    }
+   ]
+  },
+  {
+   "text": "Ripper Joanna, ul. Długa 44 (21).",
+   "owner": "Ripper Joanna",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "44",
+     "old_number": "21"
+    }
+   ]
+  },
+  {
+   "text": "Ritter Markus i Paulina, ul. Mikołajska 14 (439).",
+   "owner": "Ritter Markus i Paulina",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "14",
+     "old_number": "439"
+    }
+   ]
+  },
+  {
+   "text": "Rittermann Anna, Leibel, Plac Wolnica 5 (10).",
+   "owner": "Rittermann Anna, Leibel",
+   "houses": [
+    {
+     "street": "Plac Wolnica",
+     "number": "5",
+     "old_number": "10"
+    }
+   ]
+  },
+  {
+   "text": "Rittermann Eljasz i Amalja, ul. Miodowa 27 (351).",
+   "owner": "Rittermann Eljasz i Amalja",
+   "houses": [
+    {
+     "street": "Miodowa",
+     "number": "27",
+     "old_number": "351"
+    }
+   ]
+  },
+  {
+   "text": "Rittermann Pesla, ul. Szeroka 29 (205).",
+   "owner": "Rittermann Pesla",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "29",
+     "old_number": "205"
+    }
+   ]
+  },
+  {
+   "text": "Rogowska Ludwika, ul. Krupnicza 21 (29).",
+   "owner": "Rogowska Ludwika",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "21",
+     "old_number": "29"
+    }
+   ]
+  },
+  {
+   "text": "Rogowski Stanisław, ul. Garbarska 10 (78).",
+   "owner": "Rogowski Stanisław",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "10",
+     "old_number": "78"
+    }
+   ]
+  },
+  {
+   "text": "Rogozińska Jadwiga, ul. Mikołajska 15 (455).",
+   "owner": "Rogozińska Jadwiga",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "15",
+     "old_number": "455"
+    }
+   ]
+  },
+  {
+   "text": "Romańczyk Antoni, Apolonja, ul. Wielopole 13 (70).",
+   "owner": "Romańczyk Antoni, Apolonja",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "13",
+     "old_number": "70"
+    }
+   ]
+  },
+  {
+   "text": "Romer hr. Bronisław, ul. św. Anny 7 (199).",
+   "owner": "Romer hr. Bronisław",
+   "houses": [
+    {
+     "street": "św. Anny",
+     "number": "7",
+     "old_number": "199"
+    }
+   ]
+  },
+  {
+   "text": "Romer Bronisława, ul. Zwierzyniecka 15 (40).",
+   "owner": "Romer Bronisława",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "15",
+     "old_number": "40"
+    }
+   ]
+  },
+  {
+   "text": "Romer Katarzyna, ul. Poselska 22 i 24 (494).",
+   "owner": "Romer Katarzyna",
+   "houses": [
+    {
+     "street": "Poselska",
+     "number": "22 i 24",
+     "old_number": "494"
+    }
+   ]
+  },
+  {
+   "text": "Rothfeld Abraham, ul. Kupa 10 (140).",
+   "owner": "Rothfeld Abraham",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "10",
+     "old_number": "140"
+    }
+   ]
+  },
+  {
+   "text": "Rosenberg Berl, ul. Józefa 33 (281).",
+   "owner": "Rosenberg Berl",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "33",
+     "old_number": "281"
+    }
+   ]
+  },
+  {
+   "text": "Rosenberg Leje, ul. Szeroka 28 (204).",
+   "owner": "Rosenberg Leje",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "28",
+     "old_number": "204"
+    }
+   ]
+  },
+  {
+   "text": "Rosenberg Schyfra Laja, ul. Podbrzezie 12 (104b).",
+   "owner": "Rosenberg Schyfra Laja",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "12",
+     "old_number": "104b"
+    }
+   ]
+  },
+  {
+   "text": "Rosenblum Chaja, ul. Krakowska 57 (31).",
+   "owner": "Rosenblum Chaja",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "57",
+     "old_number": "31"
+    }
+   ]
+  },
+  {
+   "text": "Rosenblum Mojżesz, Majer, ul. Wązka 8 (298).",
+   "owner": "Rosenblum Mojżesz, Majer",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "8",
+     "old_number": "298"
+    }
+   ]
+  },
+  {
+   "text": "Rosenfeld Henryk, ul. Długa 22 (11).",
+   "owner": "Rosenfeld Henryk",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "22",
+     "old_number": "11"
+    }
+   ]
+  },
+  {
+   "text": "Rosenfeld Majer, ul. Ciemna 4 (203).",
+   "owner": "Rosenfeld Majer",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "4",
+     "old_number": "203"
+    }
+   ]
+  },
+  {
+   "text": "Rosenzweig Hirsch Jakób, ul. Kupa 9 (150/163).",
+   "owner": "Rosenzweig Hirsch Jakób",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "9",
+     "old_number": "150/163"
+    }
+   ]
+  },
+  {
+   "text": "Rosenzweig Becatel, ul. Kupa 12 (141).",
+   "owner": "Rosenzweig Becatel",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "12",
+     "old_number": "141"
+    }
+   ]
+  },
+  {
+   "text": "Rosenzweig Becatel, ul. Jakuba 11 (184).",
+   "owner": "Rosenzweig Becatel",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "11",
+     "old_number": "184"
+    }
+   ]
+  },
+  {
+   "text": "Rosenzweig Chaja i t. d., ul. Szeroka 9 (228).",
+   "owner": "Rosenzweig Chaja i t. d.",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "9",
+     "old_number": "228"
+    }
+   ]
+  },
+  {
+   "text": "Rosenzweig Izrael Dawid, ul. Podbrzezie 3 i 5 (112).",
+   "owner": "Rosenzweig Izrael Dawid",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "3 i 5",
+     "old_number": "112"
+    }
+   ]
+  },
+  {
+   "text": "Roses Hirsch i Breindla, ul. Podgórska 5 336).",
+   "owner": "Roses Hirsch i Breindla",
+   "houses": [
+    {
+     "street": "Podgórska",
+     "number": "5",
+     "old_number": "336"
+    }
+   ],
+   "doubt": "opening bracket missing in print ('5 336)'); 336 taken as the lc. number"
+  }
+ ]
+}

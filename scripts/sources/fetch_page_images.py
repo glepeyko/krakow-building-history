@@ -16,7 +16,7 @@ Routes
           scan number of the Polona full-text ZIP (page0000 = tile 0) and the
           viewer's ?page= value (checked 2026-12-02).
   pdf     the cached PDF in source-data/raw/library/<id>/ rendered with
-          pdftoppm (-r 200).
+          pdftoppm (-r 300, grey).
 
 Usage
   python scripts/sources/fetch_page_images.py nowolecki-1884 22-64 166-170
@@ -108,7 +108,10 @@ def pdf(src, scans, outdir, columns):
     for s in scans:
         p = outdir / f"s{s:04d}.jpg"
         if not p.exists():
-            subprocess.run(["pdftoppm", "-r", "200", "-jpeg", "-f", str(s), "-l", str(s),
+            # 300 dpi grey: the MTG PDFs keep the text as a 300 ppi mask over a
+            # 75–150 ppi colour background; 200 dpi colour blurs the digits.
+            subprocess.run(["pdftoppm", "-r", "300", "-gray", "-jpeg", "-jpegopt", "quality=92",
+                            "-f", str(s), "-l", str(s),
                             "-singlefile", str(pdfs[0]), str(p.with_suffix(""))], check=True)
         crops(p, columns)
         print("ok", p.name)

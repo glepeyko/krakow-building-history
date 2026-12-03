@@ -1,0 +1,501 @@
+{
+ "scan": 44,
+ "page_printed": "45",
+ "reader": "B",
+ "note": "Running head \"— 45 —\" skipped.",
+ "rows": [
+  {
+   "text": "Langier Abraham, Perla, ul. Łobzowska 37 (108).",
+   "owner": "Langier Abraham, Perla",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "37",
+     "old_number": "108"
+    }
+   ]
+  },
+  {
+   "text": "Langrock Joel i Jetta, ul. Krakowska 46 (18).",
+   "owner": "Langrock Joel i Jetta",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "46",
+     "old_number": "18"
+    }
+   ]
+  },
+  {
+   "text": "Langrock Józef, ul. Warszawska 11 (142).",
+   "owner": "Langrock Józef",
+   "houses": [
+    {
+     "street": "Warszawska",
+     "number": "11",
+     "old_number": "142"
+    }
+   ]
+  },
+  {
+   "text": "Langrock Taube i Loebel, ul. Miodowa 6 (100).",
+   "owner": "Langrock Taube i Loebel",
+   "houses": [
+    {
+     "street": "Miodowa",
+     "number": "6",
+     "old_number": "100"
+    }
+   ]
+  },
+  {
+   "text": "Lasocki Bronisław hr., ul. Krupnicza 8 (157) 10 (158).",
+   "owner": "Lasocki Bronisław hr.",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "8",
+     "old_number": "157"
+    },
+    {
+     "street": "Krupnicza",
+     "number": "10",
+     "old_number": "158"
+    }
+   ]
+  },
+  {
+   "text": "Lauer Salomon Fischel, ul. św. Gertrudy 29 (501).",
+   "owner": "Lauer Salomon Fischel",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "29",
+     "old_number": "501"
+    }
+   ]
+  },
+  {
+   "text": "Laufer Beile, ul. Augustyańska 17 (45).",
+   "owner": "Laufer Beile",
+   "houses": [
+    {
+     "street": "Augustyańska",
+     "number": "17",
+     "old_number": "45"
+    }
+   ]
+  },
+  {
+   "text": "Launer Jan, ul. Floryańska 5 (345) 7 (346).",
+   "owner": "Launer Jan",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "5",
+     "old_number": "345"
+    },
+    {
+     "street": "Floryańska",
+     "number": "7",
+     "old_number": "346"
+    }
+   ]
+  },
+  {
+   "text": "Lebenheim Fanny, ul. Krakowska 4 (98) 8 (96).",
+   "owner": "Lebenheim Fanny",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "4",
+     "old_number": "98"
+    },
+    {
+     "street": "Krakowska",
+     "number": "8",
+     "old_number": "96"
+    }
+   ]
+  },
+  {
+   "text": "Lebenheim Leibel i Ryfka, ul. Szeroka 21 (240).",
+   "owner": "Lebenheim Leibel i Ryfka",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "21",
+     "old_number": "240"
+    }
+   ]
+  },
+  {
+   "text": "Lebowska Matylda, Rynek główny 16 (10).",
+   "owner": "Lebowska Matylda",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "16",
+     "old_number": "10"
+    }
+   ]
+  },
+  {
+   "text": "Lednitzer Abraham i Chana, ul. Szeroka 12 (231).",
+   "owner": "Lednitzer Abraham i Chana",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "12",
+     "old_number": "231"
+    }
+   ]
+  },
+  {
+   "text": "Legutko Ignacy, ul. Pawia 26 (164).",
+   "owner": "Legutko Ignacy",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "26",
+     "old_number": "164"
+    }
+   ]
+  },
+  {
+   "text": "Leichter Róża, ul. Ciemna 16 (196).",
+   "owner": "Leichter Róża",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "16",
+     "old_number": "196"
+    }
+   ]
+  },
+  {
+   "text": "Leinzeig Estera Masches, ul. Szeroka 20 (239).",
+   "owner": "Leinzeig Estera Masches",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "20",
+     "old_number": "239"
+    }
+   ]
+  },
+  {
+   "text": "Leinzeig Mandel i Samuel, ul. Szeroka 38 (213).",
+   "owner": "Leinzeig Mandel i Samuel",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "38",
+     "old_number": "213"
+    }
+   ]
+  },
+  {
+   "text": "Leiter Floryan, Plac na Groblach 2 (27).",
+   "owner": "Leiter Floryan",
+   "houses": [
+    {
+     "street": "Plac na Groblach",
+     "number": "2",
+     "old_number": "27"
+    }
+   ]
+  },
+  {
+   "text": "Leiter Floryan, ul. nad Wisłą 1 i 2 (29).",
+   "owner": "Leiter Floryan",
+   "houses": [
+    {
+     "street": "nad Wisłą",
+     "number": "1 i 2",
+     "old_number": "29"
+    }
+   ]
+  },
+  {
+   "text": "Leiter Floryan, ul. Zwierzyniecka 32 (37).",
+   "owner": "Leiter Floryan",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "32",
+     "old_number": "37"
+    }
+   ]
+  },
+  {
+   "text": "Lemberger Simon i Bluma, ul. św. Gertrudy 16 (76).",
+   "owner": "Lemberger Simon i Bluma",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "16",
+     "old_number": "76"
+    }
+   ]
+  },
+  {
+   "text": "Lemberger Izaak, ul. św. Wawrzyńca 14 (315).",
+   "owner": "Lemberger Izaak",
+   "houses": [
+    {
+     "street": "św. Wawrzyńca",
+     "number": "14",
+     "old_number": "315"
+    }
+   ]
+  },
+  {
+   "text": "Lemler Hirsch, Chana, ul. Józefa 29 (279).",
+   "owner": "Lemler Hirsch, Chana",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "29",
+     "old_number": "279"
+    }
+   ]
+  },
+  {
+   "text": "Lenert Franciszek, Feliksa, Rynek kleparski 25 (110) 26 (111).",
+   "owner": "Lenert Franciszek, Feliksa",
+   "houses": [
+    {
+     "street": "Rynek kleparski",
+     "number": "25",
+     "old_number": "110"
+    },
+    {
+     "street": "Rynek kleparski",
+     "number": "26",
+     "old_number": "111"
+    }
+   ]
+  },
+  {
+   "text": "Lenert Franciszek, Feliksa, ul. Mikołajska 6 (435).",
+   "owner": "Lenert Franciszek, Feliksa",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "6",
+     "old_number": "435"
+    }
+   ]
+  },
+  {
+   "text": "Lenert Franciszek, Feliksa, ul. Sławkowska 6 (261).",
+   "owner": "Lenert Franciszek, Feliksa",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "6",
+     "old_number": "261"
+    }
+   ]
+  },
+  {
+   "text": "Leśniowska Izabella, ul. Szpitalna 8 (380).",
+   "owner": "Leśniowska Izabella",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "8",
+     "old_number": "380"
+    }
+   ]
+  },
+  {
+   "text": "Lewicka Teresa, ul. Bracka 8 (155).",
+   "owner": "Lewicka Teresa",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "8",
+     "old_number": "155"
+    }
+   ]
+  },
+  {
+   "text": "Lewicka Joanna, ul. Kopernika 4 (26)",
+   "owner": "Lewicka Joanna",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "4",
+     "old_number": "26"
+    }
+   ]
+  },
+  {
+   "text": "Lewiecki Władysław, ul. Garbarska 12 (77).",
+   "owner": "Lewiecki Władysław",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "12",
+     "old_number": "77"
+    }
+   ]
+  },
+  {
+   "text": "Lgocka Ludwika Aniela, ul. Szewska 23 (229).",
+   "owner": "Lgocka Ludwika Aniela",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "23",
+     "old_number": "229"
+    }
+   ]
+  },
+  {
+   "text": "Liebeskind Cyperla, ul. Szeroka 20 (239).",
+   "owner": "Liebeskind Cyperla",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "20",
+     "old_number": "239"
+    }
+   ]
+  },
+  {
+   "text": "Lindquist Klara, Henryk i t. d., ul. Grodzka 29 (95).",
+   "owner": "Lindquist Klara, Henryk i t. d.",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "29",
+     "old_number": "95"
+    }
+   ]
+  },
+  {
+   "text": "Lipnicki Feliks, ul. Szpitalna 28 (390).",
+   "owner": "Lipnicki Feliks",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "28",
+     "old_number": "390"
+    }
+   ]
+  },
+  {
+   "text": "Lippel Józef i Joanna, Plac Dominikański 2 (484).",
+   "owner": "Lippel Józef i Joanna",
+   "houses": [
+    {
+     "street": "Plac Dominikański",
+     "number": "2",
+     "old_number": "484"
+    }
+   ]
+  },
+  {
+   "text": "Librowski Stanisław, ul. Wielopole 16, 18, 20 (66).",
+   "owner": "Librowski Stanisław",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "16, 18, 20",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Lieban Józef, Hinda, ul. Długa 10 (5).",
+   "owner": "Lieban Józef, Hinda",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "10",
+     "old_number": "5"
+    }
+   ]
+  },
+  {
+   "text": "Liebgold Leon i Tone, ul. Józefa 18 (255).",
+   "owner": "Liebgold Leon i Tone",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "18",
+     "old_number": "255"
+    }
+   ]
+  },
+  {
+   "text": "Liebling Salomon, ul. Miodowa 9, 11 i 13 (110).",
+   "owner": "Liebling Salomon",
+   "houses": [
+    {
+     "street": "Miodowa",
+     "number": "9, 11 i 13",
+     "old_number": "110"
+    }
+   ]
+  },
+  {
+   "text": "Liebling Feigla, ul. Miodowa 17 i 19 (358).",
+   "owner": "Liebling Feigla",
+   "houses": [
+    {
+     "street": "Miodowa",
+     "number": "17 i 19",
+     "old_number": "358"
+    }
+   ]
+  },
+  {
+   "text": "Lipczyński Józef, Kunegunda, ul. Długa 53 (49).",
+   "owner": "Lipczyński Józef, Kunegunda",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "53",
+     "old_number": "49"
+    }
+   ]
+  },
+  {
+   "text": "Lipiński Ludwik, ul. Łobzowska 6 i 8 (89).",
+   "owner": "Lipiński Ludwik",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "6 i 8",
+     "old_number": "89"
+    }
+   ]
+  },
+  {
+   "text": "Lityńska Nydpruck Karolina hr., ul. Straszewskiego 9 (5).",
+   "owner": "Lityńska Nydpruck Karolina hr.",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "9",
+     "old_number": "5"
+    }
+   ]
+  },
+  {
+   "text": "Loebenstein Otton, ul. Grodzka 59 i 61 (109).",
+   "owner": "Loebenstein Otton",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "59 i 61",
+     "old_number": "109"
+    }
+   ]
+  }
+ ]
+}
