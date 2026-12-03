@@ -1,0 +1,9 @@
+[
+  {"scan": 24, "pos": 8, "choice": "A", "note": "Old number printed '(70/1)' with a small subscript 1 after the slash, clearly a 1 at 4x zoom; no final period in print, as in A."},
+  {"scan": 29, "pos": 31, "choice": "unreadable", "note": "Fifth letter of the first name is covered by an ink blot ('Ama?ja'); an ascender shows through, which would fit 'l' (Amalja), but the letter itself cannot be read. Rest of the line 'Eibenschütz Ama?ja, Rynek główny 5 (44).' is clear."},
+  {"scan": 35, "pos": 20, "choice": "B", "note": "Last digit of the old number has the flag and straight stem of a 1 (the 4s on the page have a pointed apex and diagonal); a small stray mark touches its stem. Reads (121)."},
+  {"scan": 38, "pos": 8, "choice": "A", "note": "Fourth letter has a closed eye with a crossbar, same as the e in 'Błażej'; the c in 'Januszkiewicz' above is open with a ball terminal. Reads 'Jarek'."},
+  {"scan": 49, "pos": 9, "choice": "A", "note": "The print really has 'Scbyja' here (closed bowl = b), a misprint; the line above prints 'Schyja' with an open h. A transcribes the print exactly; the intended name is evidently Schyja."},
+  {"scan": 50, "pos": 19, "choice": "unreadable", "note": "Third digit of the first old number '(39?)' is damaged type: a thin stem with a left flag and a hook at top right, no foot serif. It does not match the 1s (foot serif) or 7s (heavy curved stem) on the page. The run 392, 393 suggests 391, but that is not readable from the glyph."},
+  {"scan": 58, "pos": 6, "choice": "B", "note": "The mark that looks like an accent over the 'n' is the ogonek of 'ą' in 'Świątek' on the line above. The print reads 'Szancer', as in the next line, Szancer Zygmunt."}
+]

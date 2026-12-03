@@ -17,18 +17,18 @@
     "missing_A": [],
     "missing_B": [],
     "agree_AB": 1806,
-    "settled_by_C": 0,
-    "unsettled": 7
+    "settled_by_C": 5,
+    "unsettled": 2
    },
    "stats": {
-    "agreed_rows": 1806,
-    "houses": 1958,
-    "street_unresolved": 46,
-    "number_not_today": 283,
+    "agreed_rows": 1811,
+    "houses": 1964,
+    "street_unresolved": 48,
+    "number_not_today": 287,
     "skipped_renumbered": 124,
-    "written": 1446,
+    "written": 1449,
     "superseded_by_addendum": 51,
-    "addresses": 1259
+    "addresses": 1261
    }
   }
  },
@@ -634,6 +634,20 @@
    "page": "25",
    "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=24",
    "reads": "A=B"
+  },
+  {
+   "batch": "1884",
+   "year": 1884,
+   "street": "Wolska",
+   "number": "16",
+   "owner": "Baranowski Józef, Teodor",
+   "old_number": "70/1",
+   "street_printed": "Wolska",
+   "number_printed": "16, 18, 20 i 22",
+   "scan": 24,
+   "page": "25",
+   "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=24",
+   "reads": "C=A"
   },
   {
    "batch": "1884",
@@ -5688,6 +5702,20 @@
    "page": "36",
    "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=35",
    "reads": "A=B"
+  },
+  {
+   "batch": "1884",
+   "year": 1884,
+   "street": "Starowiślna",
+   "number": "21",
+   "owner": "Gulkowski Jan, Ernestyna",
+   "old_number": "121",
+   "street_printed": "Starowiślna",
+   "number_printed": "21",
+   "scan": 35,
+   "page": "36",
+   "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=35",
+   "reads": "C=B"
   },
   {
    "batch": "1884",
@@ -16090,6 +16118,20 @@
    "page": "59",
    "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58",
    "reads": "A=B"
+  },
+  {
+   "batch": "1884",
+   "year": 1884,
+   "street": "Plac Szczepański",
+   "number": "6",
+   "owner": "Szancer Ludwika",
+   "old_number": "242",
+   "street_printed": "Plac Szczepański",
+   "number_printed": "6",
+   "scan": 58,
+   "page": "59",
+   "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page=58",
+   "reads": "C=B"
   },
   {
    "batch": "1884",

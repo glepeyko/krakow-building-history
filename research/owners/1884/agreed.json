@@ -10,8 +10,8 @@
   "missing_A": [],
   "missing_B": [],
   "agree_AB": 1806,
-  "settled_by_C": 0,
-  "unsettled": 7
+  "settled_by_C": 5,
+  "unsettled": 2
  },
  "rows": [
   {
@@ -759,6 +759,19 @@
    ],
    "scan": 24,
    "reads": "A=B"
+  },
+  {
+   "text": "Baranowski Józef, Teodor, ul. Wolska 16, 18, 20 i 22 (70/1)",
+   "owner": "Baranowski Józef, Teodor",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "16, 18, 20 i 22",
+     "old_number": "70/1"
+    }
+   ],
+   "scan": 24,
+   "reads": "C=A"
   },
   {
    "text": "Baranowski Kazimierz, ul. Grodzka 31 (96).",
@@ -6800,6 +6813,19 @@
    "reads": "A=B"
   },
   {
+   "text": "Gulkowski Jan, Ernestyna, ul. Starowiślna 21 (121).",
+   "owner": "Gulkowski Jan, Ernestyna",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "21",
+     "old_number": "121"
+    }
+   ],
+   "scan": 35,
+   "reads": "C=B"
+  },
+  {
    "text": "Gulkowski Ludwik i Tadeusz, Rynek główny 17 (11) 18 (12).",
    "owner": "Gulkowski Ludwik i Tadeusz",
    "houses": [
@@ -8297,6 +8323,19 @@
    ],
    "scan": 38,
    "reads": "A=B"
+  },
+  {
+   "text": "Jarek Błażej i Julja, ul. Dietlowska 26 (105).",
+   "owner": "Jarek Błażej i Julja",
+   "houses": [
+    {
+     "street": "Dietlowska",
+     "number": "26",
+     "old_number": "105"
+    }
+   ],
+   "scan": 38,
+   "reads": "C=A"
   },
   {
    "text": "Jarosz Stanisława, ul. Starowiślna 18 i 20 (78).",
@@ -14279,6 +14318,24 @@
    "reads": "A=B"
   },
   {
+   "text": "Order Scbyja, ul. Jakóba 8 (173) 10 (174).",
+   "owner": "Order Scbyja",
+   "houses": [
+    {
+     "street": "Jakóba",
+     "number": "8",
+     "old_number": "173"
+    },
+    {
+     "street": "Jakóba",
+     "number": "10",
+     "old_number": "174"
+    }
+   ],
+   "scan": 49,
+   "reads": "C=A"
+  },
+  {
    "text": "Orenstein Berl, Estera, ul. Szeroka 10 (229).",
    "owner": "Orenstein Berl, Estera",
    "houses": [
@@ -19191,6 +19248,19 @@
    ],
    "scan": 58,
    "reads": "A=B"
+  },
+  {
+   "text": "Szancer Ludwika, Plac Szczepański 6 (242).",
+   "owner": "Szancer Ludwika",
+   "houses": [
+    {
+     "street": "Plac Szczepański",
+     "number": "6",
+     "old_number": "242"
+    }
+   ],
+   "scan": 58,
+   "reads": "C=B"
   },
   {
    "text": "Szancer Zygmunt, Wiktorya, ul. Karmelicka 42 (151).",

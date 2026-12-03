@@ -1,0 +1,864 @@
+{
+ "about": "Districts (dzielnice) and former villages/quarters of Kraków for the \"Dzielnica i okolica\" block (iteration 5, plan B4). Villages are OSM place=quarter nodes; an address gets the nearest one in its own district within max_m metres (approximate, the page says \"w rejonie\").",
+ "max_m": {
+  "default": 1500,
+  "1": 500
+ },
+ "places": [
+  {
+   "id": "dzielnica-15",
+   "kind": "dzielnica",
+   "name": "Mistrzejowice",
+   "district": 15,
+   "osm": "r2650961",
+   "wikidata": "Q3488273",
+   "wikipedia": "Dzielnica XV Mistrzejowice"
+  },
+  {
+   "id": "dzielnica-01",
+   "kind": "dzielnica",
+   "name": "Stare Miasto",
+   "district": 1,
+   "osm": "r2642241",
+   "wikidata": "Q11695631",
+   "wikipedia": "Dzielnica I Stare Miasto"
+  },
+  {
+   "id": "dzielnica-16",
+   "kind": "dzielnica",
+   "name": "Bieńczyce",
+   "district": 16,
+   "osm": "r2651178",
+   "wikidata": "Q3489086",
+   "wikipedia": "Dzielnica XVI Bieńczyce"
+  },
+  {
+   "id": "dzielnica-17",
+   "kind": "dzielnica",
+   "name": "Wzgórza Krzesławickie",
+   "district": 17,
+   "osm": "r2648584",
+   "wikidata": "Q3488290",
+   "wikipedia": "Dzielnica XVII Wzgórza Krzesławickie"
+  },
+  {
+   "id": "dzielnica-18",
+   "kind": "dzielnica",
+   "name": "Nowa Huta",
+   "district": 18,
+   "osm": "r2648045",
+   "wikidata": "Q9248441",
+   "wikipedia": "Dzielnica XVIII Nowa Huta"
+  },
+  {
+   "id": "dzielnica-14",
+   "kind": "dzielnica",
+   "name": "Czyżyny",
+   "district": 14,
+   "osm": "r2648668",
+   "wikidata": "Q3489052",
+   "wikipedia": "Dzielnica XIV Czyżyny"
+  },
+  {
+   "id": "dzielnica-02",
+   "kind": "dzielnica",
+   "name": "Grzegórzki",
+   "district": 2,
+   "osm": "r2648849",
+   "wikidata": "Q3488794",
+   "wikipedia": "Dzielnica II Grzegórzki"
+  },
+  {
+   "id": "dzielnica-09",
+   "kind": "dzielnica",
+   "name": "Łagiewniki-Borek Fałęcki",
+   "district": 9,
+   "osm": "r2398480",
+   "wikidata": "Q3488708",
+   "wikipedia": "Dzielnica IX Łagiewniki-Borek Fałęcki"
+  },
+  {
+   "id": "dzielnica-08",
+   "kind": "dzielnica",
+   "name": "Dębniki",
+   "district": 8,
+   "osm": "r2398482",
+   "wikidata": "Q3503052",
+   "wikipedia": "Dzielnica VIII Dębniki"
+  },
+  {
+   "id": "dzielnica-10",
+   "kind": "dzielnica",
+   "name": "Swoszowice",
+   "district": 10,
+   "osm": "r2398484",
+   "wikidata": "Q3488679",
+   "wikipedia": "Dzielnica X Swoszowice"
+  },
+  {
+   "id": "dzielnica-04",
+   "kind": "dzielnica",
+   "name": "Prądnik Biały",
+   "district": 4,
+   "osm": "r2650662",
+   "wikidata": "Q3488696",
+   "wikipedia": "Dzielnica IV Prądnik Biały"
+  },
+  {
+   "id": "dzielnica-03",
+   "kind": "dzielnica",
+   "name": "Prądnik Czerwony",
+   "district": 3,
+   "osm": "r2650730",
+   "wikidata": "Q3488686",
+   "wikipedia": "Dzielnica III Prądnik Czerwony"
+  },
+  {
+   "id": "dzielnica-11",
+   "kind": "dzielnica",
+   "name": "Podgórze Duchackie",
+   "district": 11,
+   "osm": "r2645869",
+   "wikidata": "Q3488262",
+   "wikipedia": "Dzielnica XI Podgórze Duchackie"
+  },
+  {
+   "id": "dzielnica-06",
+   "kind": "dzielnica",
+   "name": "Bronowice",
+   "district": 6,
+   "osm": "r2650430",
+   "wikidata": "Q3503004",
+   "wikipedia": "Dzielnica VI Bronowice"
+  },
+  {
+   "id": "dzielnica-13",
+   "kind": "dzielnica",
+   "name": "Podgórze",
+   "district": 13,
+   "osm": "r2398485",
+   "wikidata": "Q9248440",
+   "wikipedia": "Dzielnica XIII Podgórze"
+  },
+  {
+   "id": "dzielnica-12",
+   "kind": "dzielnica",
+   "name": "Bieżanów-Prokocim",
+   "district": 12,
+   "osm": "r2647604",
+   "wikidata": "Q3489508",
+   "wikipedia": "Dzielnica XII Bieżanów-Prokocim"
+  },
+  {
+   "id": "dzielnica-05",
+   "kind": "dzielnica",
+   "name": "Krowodrza",
+   "district": 5,
+   "osm": "r2649407",
+   "wikidata": "Q3488789",
+   "wikipedia": "Dzielnica V Krowodrza"
+  },
+  {
+   "id": "dzielnica-07",
+   "kind": "dzielnica",
+   "name": "Zwierzyniec",
+   "district": 7,
+   "osm": "r2642242",
+   "wikidata": "Q3488693",
+   "wikipedia": "Dzielnica VII Zwierzyniec"
+  },
+  {
+   "id": "miejsce-bielany",
+   "kind": "dawna_wies",
+   "name": "Bielany",
+   "district": 7,
+   "lat": 50.040144,
+   "lon": 19.82141,
+   "wikipedia": "Bielany (Kraków)"
+  },
+  {
+   "id": "miejsce-bienczyce",
+   "kind": "dawna_wies",
+   "name": "Bieńczyce",
+   "district": 16,
+   "lat": 50.086639,
+   "lon": 20.030737,
+   "wikipedia": "Bieńczyce (Kraków)"
+  },
+  {
+   "id": "miejsce-biezanow",
+   "kind": "dawna_wies",
+   "name": "Bieżanów",
+   "district": 12,
+   "lat": 50.014627,
+   "lon": 20.028403,
+   "wikipedia": "Bieżanów"
+  },
+  {
+   "id": "miejsce-bodzow",
+   "kind": "dawna_wies",
+   "name": "Bodzów",
+   "district": 8,
+   "lat": 50.040807,
+   "lon": 19.87111,
+   "wikipedia": "Bodzów (Kraków)"
+  },
+  {
+   "id": "miejsce-borek-falecki",
+   "kind": "dawna_wies",
+   "name": "Borek Fałęcki",
+   "district": 9,
+   "lat": 50.0143,
+   "lon": 19.926568,
+   "wikipedia": "Borek Fałęcki"
+  },
+  {
+   "id": "miejsce-branice",
+   "kind": "dawna_wies",
+   "name": "Branice",
+   "district": 18,
+   "lat": 50.068705,
+   "lon": 20.1397,
+   "wikipedia": "Branice (Kraków)"
+  },
+  {
+   "id": "miejsce-bronowice",
+   "kind": "dawna_wies",
+   "name": "Bronowice",
+   "district": 6,
+   "lat": 50.078439,
+   "lon": 19.889147,
+   "wikipedia": "Bronowice (Kraków)"
+  },
+  {
+   "id": "miejsce-bronowice-male",
+   "kind": "dawna_wies",
+   "name": "Bronowice Małe",
+   "district": 6,
+   "lat": 50.08806,
+   "lon": 19.877543,
+   "wikipedia": "Bronowice Małe"
+  },
+  {
+   "id": "miejsce-bronowice-wielkie",
+   "kind": "dawna_wies",
+   "name": "Bronowice Wielkie",
+   "district": 4,
+   "lat": 50.094444,
+   "lon": 19.882222,
+   "wikipedia": "Bronowice Wielkie"
+  },
+  {
+   "id": "miejsce-chelm",
+   "kind": "dawna_wies",
+   "name": "Chełm",
+   "district": 7,
+   "lat": 50.067532,
+   "lon": 19.849019,
+   "wikipedia": "Chełm (Kraków)"
+  },
+  {
+   "id": "miejsce-czarna-wies",
+   "kind": "dawna_wies",
+   "name": "Czarna Wieś",
+   "district": 5,
+   "lat": 50.065842,
+   "lon": 19.914694,
+   "wikipedia": "Czarna Wieś (Kraków)"
+  },
+  {
+   "id": "miejsce-czyzyny",
+   "kind": "dawna_wies",
+   "name": "Czyżyny",
+   "district": 14,
+   "lat": 50.072456,
+   "lon": 20.010481,
+   "wikipedia": "Czyżyny"
+  },
+  {
+   "id": "miejsce-dabie",
+   "kind": "dawna_wies",
+   "name": "Dąbie",
+   "district": 2,
+   "lat": 50.06331,
+   "lon": 19.981255,
+   "wikipedia": "Dąbie (Kraków)"
+  },
+  {
+   "id": "miejsce-debniki",
+   "kind": "dawna_wies",
+   "name": "Dębniki",
+   "district": 8,
+   "lat": 50.051861,
+   "lon": 19.927037,
+   "wikipedia": "Dębniki (Kraków)"
+  },
+  {
+   "id": "miejsce-grzegorzki",
+   "kind": "dawna_wies",
+   "name": "Grzegórzki",
+   "district": 2,
+   "lat": 50.059288,
+   "lon": 19.964218,
+   "wikipedia": "Grzegórzki"
+  },
+  {
+   "id": "miejsce-grebalow",
+   "kind": "dawna_wies",
+   "name": "Grębałów",
+   "district": 17,
+   "lat": 50.097651,
+   "lon": 20.073753,
+   "wikipedia": "Grębałów"
+  },
+  {
+   "id": "miejsce-jugowice",
+   "kind": "dawna_wies",
+   "name": "Jugowice",
+   "district": 10,
+   "lat": 50.003724,
+   "lon": 19.926444,
+   "wikipedia": "Jugowice (Kraków)"
+  },
+  {
+   "id": "miejsce-kantorowice",
+   "kind": "dawna_wies",
+   "name": "Kantorowice",
+   "district": 17,
+   "lat": 50.110638,
+   "lon": 20.056019,
+   "wikipedia": "Kantorowice (Kraków)"
+  },
+  {
+   "id": "miejsce-kazimierz",
+   "kind": "dawna_wies",
+   "name": "Kazimierz",
+   "district": 1,
+   "lat": 50.051855,
+   "lon": 19.944947,
+   "wikipedia": "Kazimierz (Kraków)"
+  },
+  {
+   "id": "miejsce-kleparz",
+   "kind": "dawna_wies",
+   "name": "Kleparz",
+   "district": 1,
+   "lat": 50.07004,
+   "lon": 19.94199,
+   "wikipedia": "Kleparz"
+  },
+  {
+   "id": "miejsce-kobierzyn",
+   "kind": "dawna_wies",
+   "name": "Kobierzyn",
+   "district": 8,
+   "lat": 50.008501,
+   "lon": 19.891927,
+   "wikipedia": "Kobierzyn (Kraków)"
+  },
+  {
+   "id": "miejsce-kosocice",
+   "kind": "dawna_wies",
+   "name": "Kosocice",
+   "district": 10,
+   "lat": 49.995376,
+   "lon": 19.993603,
+   "wikipedia": "Kosocice"
+  },
+  {
+   "id": "miejsce-kostrze",
+   "kind": "dawna_wies",
+   "name": "Kostrze",
+   "district": 8,
+   "lat": 50.032859,
+   "lon": 19.855478,
+   "wikipedia": "Kostrze"
+  },
+  {
+   "id": "miejsce-koscielniki",
+   "kind": "dawna_wies",
+   "name": "Kościelniki",
+   "district": 18,
+   "lat": 50.095469,
+   "lon": 20.179712,
+   "wikipedia": "Kościelniki (Kraków)"
+  },
+  {
+   "id": "miejsce-krzeslawice",
+   "kind": "dawna_wies",
+   "name": "Krzesławice",
+   "district": 17,
+   "lat": 50.08399,
+   "lon": 20.054732,
+   "wikipedia": "Krzesławice (Kraków)"
+  },
+  {
+   "id": "miejsce-kurdwanow",
+   "kind": "dawna_wies",
+   "name": "Kurdwanów",
+   "district": 11,
+   "lat": 50.008245,
+   "lon": 19.955091,
+   "wikipedia": "Kurdwanów"
+  },
+  {
+   "id": "miejsce-lubocza",
+   "kind": "dawna_wies",
+   "name": "Lubocza",
+   "district": 17,
+   "lat": 50.095634,
+   "lon": 20.087139,
+   "wikipedia": "Lubocza"
+  },
+  {
+   "id": "miejsce-ludwinow",
+   "kind": "dawna_wies",
+   "name": "Ludwinów",
+   "district": 8,
+   "lat": 50.044521,
+   "lon": 19.93041,
+   "wikipedia": "Ludwinów (Kraków)"
+  },
+  {
+   "id": "miejsce-mistrzejowice",
+   "kind": "dawna_wies",
+   "name": "Mistrzejowice",
+   "district": 15,
+   "lat": 50.096592,
+   "lon": 20.013313,
+   "wikipedia": "Mistrzejowice"
+  },
+  {
+   "id": "miejsce-mogila",
+   "kind": "dawna_wies",
+   "name": "Mogiła",
+   "district": 18,
+   "lat": 50.062723,
+   "lon": 20.06149,
+   "wikipedia": "Mogiła (Kraków)"
+  },
+  {
+   "id": "miejsce-mydlniki",
+   "kind": "dawna_wies",
+   "name": "Mydlniki",
+   "district": 6,
+   "lat": 50.083655,
+   "lon": 19.846184,
+   "wikipedia": "Mydlniki"
+  },
+  {
+   "id": "miejsce-nowa-wies",
+   "kind": "dawna_wies",
+   "name": "Nowa Wieś",
+   "district": 5,
+   "lat": 50.071132,
+   "lon": 19.921722,
+   "wikipedia": null
+  },
+  {
+   "id": "miejsce-nowy-swiat",
+   "kind": "dawna_wies",
+   "name": "Nowy Świat",
+   "district": 1,
+   "lat": 50.057659,
+   "lon": 19.932423,
+   "wikipedia": "Nowy Świat (Kraków)"
+  },
+  {
+   "id": "miejsce-olszanica",
+   "kind": "dawna_wies",
+   "name": "Olszanica",
+   "district": 7,
+   "lat": 50.072606,
+   "lon": 19.834246,
+   "wikipedia": "Olszanica (Kraków)"
+  },
+  {
+   "id": "miejsce-olszyny",
+   "kind": "dawna_wies",
+   "name": "Olszyny",
+   "district": 8,
+   "lat": 49.980674,
+   "lon": 19.873667,
+   "wikipedia": null
+  },
+  {
+   "id": "miejsce-opatkowice",
+   "kind": "dawna_wies",
+   "name": "Opatkowice",
+   "district": 10,
+   "lat": 49.987219,
+   "lon": 19.913575,
+   "wikipedia": "Opatkowice (Kraków)"
+  },
+  {
+   "id": "miejsce-piasek",
+   "kind": "dawna_wies",
+   "name": "Piasek",
+   "district": 1,
+   "lat": 50.0675,
+   "lon": 19.930448,
+   "wikipedia": "Piasek (Kraków)"
+  },
+  {
+   "id": "miejsce-pleszow",
+   "kind": "dawna_wies",
+   "name": "Pleszów",
+   "district": 18,
+   "lat": 50.06958,
+   "lon": 20.108313,
+   "wikipedia": "Pleszów"
+  },
+  {
+   "id": "miejsce-prokocim",
+   "kind": "dawna_wies",
+   "name": "Prokocim",
+   "district": 12,
+   "lat": 50.022675,
+   "lon": 19.992174,
+   "wikipedia": "Prokocim"
+  },
+  {
+   "id": "miejsce-przegorzaly",
+   "kind": "dawna_wies",
+   "name": "Przegorzały",
+   "district": 7,
+   "lat": 50.05095,
+   "lon": 19.874077,
+   "wikipedia": "Przegorzały"
+  },
+  {
+   "id": "miejsce-przewoz",
+   "kind": "dawna_wies",
+   "name": "Przewóz",
+   "district": 13,
+   "lat": 50.041742,
+   "lon": 20.06218,
+   "wikipedia": "Przewóz (Kraków)"
+  },
+  {
+   "id": "miejsce-przylasek-rusiecki",
+   "kind": "dawna_wies",
+   "name": "Przylasek Rusiecki",
+   "district": 18,
+   "lat": 50.054058,
+   "lon": 20.160986,
+   "wikipedia": "Przylasek Rusiecki"
+  },
+  {
+   "id": "miejsce-pradnik-bialy",
+   "kind": "dawna_wies",
+   "name": "Prądnik Biały",
+   "district": 4,
+   "lat": 50.094623,
+   "lon": 19.928791,
+   "wikipedia": "Prądnik Biały"
+  },
+  {
+   "id": "miejsce-pradnik-czerwony",
+   "kind": "dawna_wies",
+   "name": "Prądnik Czerwony",
+   "district": 3,
+   "lat": 50.08986,
+   "lon": 19.961965,
+   "wikipedia": "Prądnik Czerwony"
+  },
+  {
+   "id": "miejsce-pychowice",
+   "kind": "dawna_wies",
+   "name": "Pychowice",
+   "district": 8,
+   "lat": 50.034917,
+   "lon": 19.893153,
+   "wikipedia": "Pychowice"
+  },
+  {
+   "id": "miejsce-plaszow",
+   "kind": "dawna_wies",
+   "name": "Płaszów",
+   "district": 13,
+   "lat": 50.03998,
+   "lon": 19.992624,
+   "wikipedia": "Płaszów"
+  },
+  {
+   "id": "miejsce-rajsko",
+   "kind": "dawna_wies",
+   "name": "Rajsko",
+   "district": 10,
+   "lat": 49.987191,
+   "lon": 19.968968,
+   "wikipedia": "Rajsko (Kraków)"
+  },
+  {
+   "id": "miejsce-rakowice",
+   "kind": "dawna_wies",
+   "name": "Rakowice",
+   "district": 3,
+   "lat": 50.076003,
+   "lon": 19.975198,
+   "wikipedia": "Rakowice (Kraków)"
+  },
+  {
+   "id": "miejsce-ruszcza",
+   "kind": "dawna_wies",
+   "name": "Ruszcza",
+   "district": 18,
+   "lat": 50.08771,
+   "lon": 20.146304,
+   "wikipedia": "Ruszcza (Kraków)"
+  },
+  {
+   "id": "miejsce-rybitwy",
+   "kind": "dawna_wies",
+   "name": "Rybitwy",
+   "district": 13,
+   "lat": 50.042891,
+   "lon": 20.035421,
+   "wikipedia": "Rybitwy (Kraków)"
+  },
+  {
+   "id": "miejsce-rzaka",
+   "kind": "dawna_wies",
+   "name": "Rżąka",
+   "district": 12,
+   "lat": 50.00701,
+   "lon": 20.009245,
+   "wikipedia": "Rżąka"
+  },
+  {
+   "id": "miejsce-sidzina",
+   "kind": "dawna_wies",
+   "name": "Sidzina",
+   "district": 8,
+   "lat": 49.98827,
+   "lon": 19.872218,
+   "wikipedia": "Sidzina (Kraków)"
+  },
+  {
+   "id": "miejsce-skotniki",
+   "kind": "dawna_wies",
+   "name": "Skotniki",
+   "district": 8,
+   "lat": 50.016739,
+   "lon": 19.874371,
+   "wikipedia": "Skotniki (Kraków)"
+  },
+  {
+   "id": "miejsce-soboniowice",
+   "kind": "dawna_wies",
+   "name": "Soboniowice",
+   "district": 10,
+   "lat": 49.980001,
+   "lon": 19.989781,
+   "wikipedia": "Soboniowice"
+  },
+  {
+   "id": "miejsce-stare-podgorze",
+   "kind": "dawna_wies",
+   "name": "Stare Podgórze",
+   "district": 13,
+   "lat": 50.04442,
+   "lon": 19.94931,
+   "wikipedia": "Podgórze (Kraków)"
+  },
+  {
+   "id": "miejsce-stradom",
+   "kind": "dawna_wies",
+   "name": "Stradom",
+   "district": 1,
+   "lat": 50.052978,
+   "lon": 19.94065,
+   "wikipedia": "Stradom (Kraków)"
+  },
+  {
+   "id": "miejsce-swoszowice",
+   "kind": "dawna_wies",
+   "name": "Swoszowice",
+   "district": 10,
+   "lat": 49.992381,
+   "lon": 19.942811,
+   "wikipedia": "Swoszowice"
+  },
+  {
+   "id": "miejsce-tonie",
+   "kind": "dawna_wies",
+   "name": "Tonie",
+   "district": 4,
+   "lat": 50.112834,
+   "lon": 19.897893,
+   "wikipedia": "Tonie"
+  },
+  {
+   "id": "miejsce-tyniec",
+   "kind": "dawna_wies",
+   "name": "Tyniec",
+   "district": 8,
+   "lat": 50.015736,
+   "lon": 19.809024,
+   "wikipedia": "Tyniec (Kraków)"
+  },
+  {
+   "id": "miejsce-wadow",
+   "kind": "dawna_wies",
+   "name": "Wadów",
+   "district": 17,
+   "lat": 50.098424,
+   "lon": 20.123841,
+   "wikipedia": "Wadów"
+  },
+  {
+   "id": "miejsce-witkowice",
+   "kind": "dawna_wies",
+   "name": "Witkowice",
+   "district": 4,
+   "lat": 50.103561,
+   "lon": 19.945856,
+   "wikipedia": "Witkowice (Kraków)"
+  },
+  {
+   "id": "miejsce-wola-duchacka",
+   "kind": "dawna_wies",
+   "name": "Wola Duchacka",
+   "district": 11,
+   "lat": 50.020718,
+   "lon": 19.960343,
+   "wikipedia": "Wola Duchacka"
+  },
+  {
+   "id": "miejsce-wola-justowska",
+   "kind": "dawna_wies",
+   "name": "Wola Justowska",
+   "district": 7,
+   "lat": 50.066726,
+   "lon": 19.868795,
+   "wikipedia": "Wola Justowska"
+  },
+  {
+   "id": "miejsce-wolica",
+   "kind": "dawna_wies",
+   "name": "Wolica",
+   "district": 18,
+   "lat": 50.063046,
+   "lon": 20.194993,
+   "wikipedia": "Wolica (Kraków)"
+  },
+  {
+   "id": "miejsce-wroblowice",
+   "kind": "dawna_wies",
+   "name": "Wróblowice",
+   "district": 10,
+   "lat": 49.981269,
+   "lon": 19.946826,
+   "wikipedia": "Wróblowice (Kraków)"
+  },
+  {
+   "id": "miejsce-wrozenice",
+   "kind": "dawna_wies",
+   "name": "Wróżenice",
+   "district": 18,
+   "lat": 50.113145,
+   "lon": 20.185764,
+   "wikipedia": "Wróżenice"
+  },
+  {
+   "id": "miejsce-wyciaze",
+   "kind": "dawna_wies",
+   "name": "Wyciąże",
+   "district": 18,
+   "lat": 50.069763,
+   "lon": 20.164518,
+   "wikipedia": "Wyciąże"
+  },
+  {
+   "id": "miejsce-wegrzynowice",
+   "kind": "dawna_wies",
+   "name": "Węgrzynowice",
+   "district": 17,
+   "lat": 50.111791,
+   "lon": 20.155991,
+   "wikipedia": "Węgrzynowice (Kraków)"
+  },
+  {
+   "id": "miejsce-zablocie",
+   "kind": "dawna_wies",
+   "name": "Zabłocie",
+   "district": 13,
+   "lat": 50.051091,
+   "lon": 19.973502,
+   "wikipedia": "Zabłocie (Kraków)"
+  },
+  {
+   "id": "miejsce-zakrzowek",
+   "kind": "dawna_wies",
+   "name": "Zakrzówek",
+   "district": 8,
+   "lat": 50.041406,
+   "lon": 19.918334,
+   "wikipedia": "Zakrzówek (Kraków)"
+  },
+  {
+   "id": "miejsce-zbydniowice",
+   "kind": "dawna_wies",
+   "name": "Zbydniowice",
+   "district": 10,
+   "lat": 49.972798,
+   "lon": 19.95815,
+   "wikipedia": "Zbydniowice"
+  },
+  {
+   "id": "miejsce-zeslawice",
+   "kind": "dawna_wies",
+   "name": "Zesławice",
+   "district": 17,
+   "lat": 50.104802,
+   "lon": 20.041828,
+   "wikipedia": "Zesławice"
+  },
+  {
+   "id": "miejsce-zwierzyniec",
+   "kind": "dawna_wies",
+   "name": "Zwierzyniec",
+   "district": 7,
+   "lat": 50.055155,
+   "lon": 19.905681,
+   "wikipedia": "Zwierzyniec (Kraków)"
+  },
+  {
+   "id": "miejsce-lagiewniki",
+   "kind": "dawna_wies",
+   "name": "Łagiewniki",
+   "district": 9,
+   "lat": 50.022561,
+   "lon": 19.939369,
+   "wikipedia": "Łagiewniki (Kraków)"
+  },
+  {
+   "id": "miejsce-lobzow",
+   "kind": "dawna_wies",
+   "name": "Łobzów",
+   "district": 5,
+   "lat": 50.07527,
+   "lon": 19.907778,
+   "wikipedia": "Łobzów (Kraków)"
+  },
+  {
+   "id": "miejsce-luczanowice",
+   "kind": "dawna_wies",
+   "name": "Łuczanowice",
+   "district": 17,
+   "lat": 50.10867,
+   "lon": 20.10944,
+   "wikipedia": "Łuczanowice"
+  },
+  {
+   "id": "miejsce-leg",
+   "kind": "dawna_wies",
+   "name": "Łęg",
+   "district": 14,
+   "lat": 50.059722,
+   "lon": 20.023889,
+   "wikipedia": "Łęg (Kraków)"
+  }
+ ]
+}

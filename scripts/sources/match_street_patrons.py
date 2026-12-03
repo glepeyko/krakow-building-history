@@ -92,6 +92,45 @@ def candidates(street):
     return title, {n for n in names if len(n) > 4}
 
 
+PLACE_RULES = [("icka", "ice"), ("ycka", "yce"), ("owska", "ów"), ("owska", "owo"), ("owska", "owa"),
+               ("ewska", "ew"), ("ińska", "in"), ("yńska", "yn"), ("ańska", "ań"), ("ańska", "ane"),
+               ("eńska", "eń"), ("ńska", "ńsk"), ("iecka", "iec"), ("ecka", "ec"), ("ocka", "ock"),
+               ("rska", "rk"), ("awska", "awa"), ("ska", "sk"), ("ska", "sko"), ("ska", "ski"),
+               ("ska", "y"), ("ska", "a"), ("ska", ""), ("cka", "ce"), ("cka", "c"), ("dzka", "dz"),
+               ("icka", "ica"), ("ecka", "ce"), ("ińska", "ino"), ("ówka", "ówka")]
+
+
+def place_candidates(street):
+    """'Myślenicka' → {'Myślenice', …}: one-word adjectival street names."""
+    if " " in street or not street[:1].isupper() or not street.endswith(("ska", "cka", "dzka")):
+        return set()
+    out = set()
+    for suf, rep in PLACE_RULES:
+        if street.endswith(suf) and len(street) > len(suf) + 2:
+            out.add(street[: -len(suf)] + rep)
+    return out
+
+
+def lookup_places(names):
+    """Settlements (Q486972 subclasses) in Poland with an exact Polish label."""
+    vals = " ".join(json.dumps(n, ensure_ascii=False) + "@pl" for n in names)
+    q = f"""
+SELECT ?name ?p ?pLabel ?pDescription ?links ?art WHERE {{
+  VALUES ?name {{ {vals} }}
+  ?p rdfs:label ?name ; wdt:P17 wd:Q36 ; wdt:P31/wdt:P279* wd:Q486972 ; wikibase:sitelinks ?links .
+  OPTIONAL {{ ?art schema:about ?p ; schema:isPartOf <https://pl.wikipedia.org/> }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "pl,en". }}
+}}"""
+    out = {}
+    for b in sparql(q):
+        qid = b["p"]["value"].rsplit("/", 1)[1]
+        out.setdefault(b["name"]["value"], {})[qid] = {
+            "wikidata": qid, "label": b.get("pLabel", {}).get("value", ""),
+            "description": b.get("pDescription", {}).get("value", ""),
+            "links": int(b["links"]["value"]), "wikipedia": b.get("art", {}).get("value", "")}
+    return out
+
+
 def sparql(query):
     for attempt in range(6):
         r = requests.post(SPARQL, data={"query": query}, headers=HEADERS, timeout=180)
@@ -188,7 +227,38 @@ def main():
                     "description": p["description"], "birth": p["birth"], "death": p["death"],
                     "wikipedia": p["wikipedia"], "title": title, "sitelinks": p["links"],
                     "alternatives": [r["wikidata"] for r in ranked[1:4]],
-                    "method": "name-match", "status": "ai_draft_unverified",
+                    "person": True, "method": "name-match", "status": "ai_draft_unverified",
+                    "matched_at": date.today().isoformat()})
+    # Second pass: streets named after a town ("Myślenicka" → Myślenice).
+    pc = {street: (n, place_candidates(street)) for n, street in nostory}
+    pc = {k: v for k, v in pc.items() if v[1]}
+    pnames = sorted({x for _, ns in pc.values() for x in ns})
+    pfound = {}
+    for i in range(0, len(pnames), 200):
+        pfound.update(lookup_places(pnames[i:i + 200]))
+        time.sleep(2)
+    stats.update({"place_streets_considered": len(pc), "place_matched": 0, "place_ambiguous": 0})
+    for street, (n, names) in sorted(pc.items()):
+        hits = {}
+        for nm in names:
+            hits.update(pfound.get(nm, {}))
+        if not hits:
+            continue
+        ranked = sorted(hits.values(), key=lambda r: -r["links"])
+        # Many villages share a name: keep only a clear winner (a town with
+        # 3× the sitelinks of the next candidate) that has a pl.wikipedia article.
+        if len(ranked) > 1 and ranked[0]["links"] < 3 * max(1, ranked[1]["links"]):
+            stats["place_ambiguous"] += 1
+            continue
+        p = ranked[0]
+        if not p["wikipedia"]:
+            continue
+        stats["place_matched"] += 1
+        out.append({"street": street, "addresses": n, "wikidata": p["wikidata"], "label": p["label"],
+                    "description": p["description"], "birth": None, "death": None,
+                    "wikipedia": p["wikipedia"], "title": "", "sitelinks": p["links"],
+                    "alternatives": [r["wikidata"] for r in ranked[1:4]], "person": False,
+                    "method": "name-match-place", "status": "ai_draft_unverified",
                     "matched_at": date.today().isoformat()})
     stats["addresses_matched"] = sum(r["addresses"] for r in out)
     OUT.write_text(json.dumps({"about": __doc__.strip().split("\n\n")[0] + " See the script docstring.",
