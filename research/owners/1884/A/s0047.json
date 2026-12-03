@@ -1,0 +1,485 @@
+{
+ "scan": 47,
+ "page_printed": "48",
+ "reader": "A",
+ "note": "Running head '— 48 —'. Lower part of the page is blank after the last entry.",
+ "rows": [
+  {
+   "text": "Michałowska Józefa, ul. Podwale 5 (2).",
+   "owner": "Michałowska Józefa",
+   "houses": [
+    {
+     "street": "Podwale",
+     "number": "5",
+     "old_number": "2"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Antoni i Leokadja, ul. św. Anny 5 (198).",
+   "owner": "Michałowski Antoni i Leokadja",
+   "houses": [
+    {
+     "street": "św. Anny",
+     "number": "5",
+     "old_number": "198"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Antoni, ul. św. Tomasza 37 (445).",
+   "owner": "Michałowski Antoni",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "37",
+     "old_number": "445"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Antoni, ul. Mikołajska 26 (445).",
+   "owner": "Michałowski Antoni",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "26",
+     "old_number": "445"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Roman, ul. Bracka 12 (157).",
+   "owner": "Michałowski Roman",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "12",
+     "old_number": "157"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Roman, Plac WW. Świętych 6 (147).",
+   "owner": "Michałowski Roman",
+   "houses": [
+    {
+     "street": "Plac WW. Świętych",
+     "number": "6",
+     "old_number": "147"
+    }
+   ]
+  },
+  {
+   "text": "Michałowski Stanisław, ul. Grodzka 10 (58).",
+   "owner": "Michałowski Stanisław",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "10",
+     "old_number": "58"
+    }
+   ]
+  },
+  {
+   "text": "Mieroszewski Stanisław hr., ul. Krupnicza 11 (145).",
+   "owner": "Mieroszewski Stanisław hr.",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "11",
+     "old_number": "145"
+    }
+   ]
+  },
+  {
+   "text": "Mierzyńska Emilja, ul. Basztowa 24 (158).",
+   "owner": "Mierzyńska Emilja",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "24",
+     "old_number": "158"
+    }
+   ]
+  },
+  {
+   "text": "Mikeska Edmund, ul. Sławkowska 25 (286).",
+   "owner": "Mikeska Edmund",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "25",
+     "old_number": "286"
+    }
+   ]
+  },
+  {
+   "text": "Mikucki Stanisław, Seweryna, ul. Krótka 1 (89a).",
+   "owner": "Mikucki Stanisław, Seweryna",
+   "houses": [
+    {
+     "street": "Krótka",
+     "number": "1",
+     "old_number": "89a"
+    }
+   ]
+  },
+  {
+   "text": "Mikułowska Emilja, ul. Mikołajska 32 (448).",
+   "owner": "Mikułowska Emilja",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "32",
+     "old_number": "448"
+    }
+   ]
+  },
+  {
+   "text": "Milieski Alfred, ul. Karmelicka 29 (161).",
+   "owner": "Milieski Alfred",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "29",
+     "old_number": "161"
+    }
+   ]
+  },
+  {
+   "text": "Milieski Franciszek i Alfred, ul. Karmelicka 33 (163) i ul. Batorego 26 (165) 28 (166).",
+   "owner": "Milieski Franciszek i Alfred",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "33",
+     "old_number": "163"
+    },
+    {
+     "street": "Batorego",
+     "number": "26",
+     "old_number": "165"
+    },
+    {
+     "street": "Batorego",
+     "number": "28",
+     "old_number": "166"
+    }
+   ]
+  },
+  {
+   "text": "Milieski Franciszek Ksaw., Rynek główny 29 (23).",
+   "owner": "Milieski Franciszek Ksaw.",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "29",
+     "old_number": "23"
+    }
+   ]
+  },
+  {
+   "text": "Miłkowski Zygmunt, ul. Sławkowska 4 (260).",
+   "owner": "Miłkowski Zygmunt",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "4",
+     "old_number": "260"
+    }
+   ]
+  },
+  {
+   "text": "Mirtenbaum Emanuel, ul. Grodzka 6 (56).",
+   "owner": "Mirtenbaum Emanuel",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "6",
+     "old_number": "56"
+    }
+   ]
+  },
+  {
+   "text": "Miszczyński Franciszek, Zofia, ul. Długa 25 (43).",
+   "owner": "Miszczyński Franciszek, Zofia",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "25",
+     "old_number": "43"
+    }
+   ]
+  },
+  {
+   "text": "Miszczyński Franciszek, Zofia, Plac Matejki 10 (115).",
+   "owner": "Miszczyński Franciszek, Zofia",
+   "houses": [
+    {
+     "street": "Plac Matejki",
+     "number": "10",
+     "old_number": "115"
+    }
+   ]
+  },
+  {
+   "text": "Miszczyński Jacenty, Maryanna, ul. Pędzichów 15 (68).",
+   "owner": "Miszczyński Jacenty, Maryanna",
+   "houses": [
+    {
+     "street": "Pędzichów",
+     "number": "15",
+     "old_number": "68"
+    }
+   ]
+  },
+  {
+   "text": "Mitschein Jan, Franciszka, ul. Pawia 11 (144).",
+   "owner": "Mitschein Jan, Franciszka",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "11",
+     "old_number": "144"
+    }
+   ]
+  },
+  {
+   "text": "Młodecki Paweł, ul. Smoleńsk 21 (65).",
+   "owner": "Młodecki Paweł",
+   "houses": [
+    {
+     "street": "Smoleńsk",
+     "number": "21",
+     "old_number": "65"
+    }
+   ]
+  },
+  {
+   "text": "Moczydłowska Maryanna, ul. Rajska 10 (36).",
+   "owner": "Moczydłowska Maryanna",
+   "houses": [
+    {
+     "street": "Rajska",
+     "number": "10",
+     "old_number": "36"
+    }
+   ]
+  },
+  {
+   "text": "Mohr Karol, ul. Zwierzyniecka 14 (32).",
+   "owner": "Mohr Karol",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "14",
+     "old_number": "32"
+    }
+   ]
+  },
+  {
+   "text": "Mohr Michał Edward, ul. Wiślna 6 (173).",
+   "owner": "Mohr Michał Edward",
+   "houses": [
+    {
+     "street": "Wiślna",
+     "number": "6",
+     "old_number": "173"
+    }
+   ]
+  },
+  {
+   "text": "Molek Jędrzej, ul. Długa 37 (46).",
+   "owner": "Molek Jędrzej",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "37",
+     "old_number": "46"
+    }
+   ]
+  },
+  {
+   "text": "Molęcki Jan Kanty, ul. Biskupia 10 (116).",
+   "owner": "Molęcki Jan Kanty",
+   "houses": [
+    {
+     "street": "Biskupia",
+     "number": "10",
+     "old_number": "116"
+    }
+   ]
+  },
+  {
+   "text": "Molęcki Kasper, Honorata, Plac na Groblach 14 (18).",
+   "owner": "Molęcki Kasper, Honorata",
+   "houses": [
+    {
+     "street": "Plac na Groblach",
+     "number": "14",
+     "old_number": "18"
+    }
+   ]
+  },
+  {
+   "text": "Molken Wolf i Bluma, ul. Józefa 45 (287).",
+   "owner": "Molken Wolf i Bluma",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "45",
+     "old_number": "287"
+    }
+   ]
+  },
+  {
+   "text": "Molkner Feiwusch i Chaja, ul. Ubogich 12 (131b).",
+   "owner": "Molkner Feiwusch i Chaja",
+   "houses": [
+    {
+     "street": "Ubogich",
+     "number": "12",
+     "old_number": "131b"
+    }
+   ]
+  },
+  {
+   "text": "Molowa Agata, ul. Łobzowska 29 (106).",
+   "owner": "Molowa Agata",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "29",
+     "old_number": "106"
+    }
+   ]
+  },
+  {
+   "text": "Morgenstern Henryk, ul. Kopernika 42 (41) ogród.",
+   "owner": "Morgenstern Henryk",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "42",
+     "old_number": "41"
+    }
+   ]
+  },
+  {
+   "text": "Morsztyn Władysław hr., ul. Stolarska 7 (477).",
+   "owner": "Morsztyn Władysław hr.",
+   "houses": [
+    {
+     "street": "Stolarska",
+     "number": "7",
+     "old_number": "477"
+    }
+   ]
+  },
+  {
+   "text": "Mostowski Edward, Zofia hr., ul. Garbarska 1 (111).",
+   "owner": "Mostowski Edward, Zofia hr.",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "1",
+     "old_number": "111"
+    }
+   ]
+  },
+  {
+   "text": "Moderski Stanisław, ul. Pędzichów 3 (62).",
+   "owner": "Moderski Stanisław",
+   "houses": [
+    {
+     "street": "Pędzichów",
+     "number": "3",
+     "old_number": "62"
+    }
+   ]
+  },
+  {
+   "text": "Morawski Ignacy, Salomea, ul. Pędzichów 11 (66).",
+   "owner": "Morawski Ignacy, Salomea",
+   "houses": [
+    {
+     "street": "Pędzichów",
+     "number": "11",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Mölkner Chaim, Chaja, Plac Wolnica 6 (11).",
+   "owner": "Mölkner Chaim, Chaja",
+   "houses": [
+    {
+     "street": "Plac Wolnica",
+     "number": "6",
+     "old_number": "11"
+    }
+   ]
+  },
+  {
+   "text": "Mörser Hirsch Dawid, ul. Jakuba 5 (178).",
+   "owner": "Mörser Hirsch Dawid",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "5",
+     "old_number": "178"
+    }
+   ]
+  },
+  {
+   "text": "Mörser Hirsch Dawid, ul. Ubogich 11 (135).",
+   "owner": "Mörser Hirsch Dawid",
+   "houses": [
+    {
+     "street": "Ubogich",
+     "number": "11",
+     "old_number": "135"
+    }
+   ]
+  },
+  {
+   "text": "Mörser Hirsch Dawid, ul. Józefa 20 (256).",
+   "owner": "Mörser Hirsch Dawid",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "20",
+     "old_number": "256"
+    }
+   ]
+  },
+  {
+   "text": "Mörser Nacha, ul. Krakowska 37 (6).",
+   "owner": "Mörser Nacha",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "37",
+     "old_number": "6"
+    }
+   ]
+  },
+  {
+   "text": "Munk Józef, ul. Ubogich 5 (136b) 9 (134).",
+   "owner": "Munk Józef",
+   "houses": [
+    {
+     "street": "Ubogich",
+     "number": "5",
+     "old_number": "136b"
+    },
+    {
+     "street": "Ubogich",
+     "number": "9",
+     "old_number": "134"
+    }
+   ]
+  }
+ ]
+}

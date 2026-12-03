@@ -1,0 +1,517 @@
+{
+ "scan": 54,
+ "page_printed": "55",
+ "reader": "A",
+ "note": "Running head '— 55 —'; an asterisk ornament at the foot of the list.",
+ "rows": [
+  {
+   "text": "Schamroth Izaak, ul. św. Agnieszki 1 (54) 11 (65).",
+   "owner": "Schamroth Izaak",
+   "houses": [
+    {
+     "street": "św. Agnieszki",
+     "number": "1",
+     "old_number": "54"
+    },
+    {
+     "street": "św. Agnieszki",
+     "number": "11",
+     "old_number": "65"
+    }
+   ]
+  },
+  {
+   "text": "Schamroth Izaak, ul. Koletek 2 (27/8).",
+   "owner": "Schamroth Izaak",
+   "houses": [
+    {
+     "street": "Koletek",
+     "number": "2",
+     "old_number": "27/8"
+    }
+   ]
+  },
+  {
+   "text": "Scheier Leizer Jakób, ul. Szeroka 27 (271).",
+   "owner": "Scheier Leizer Jakób",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "27",
+     "old_number": "271"
+    }
+   ]
+  },
+  {
+   "text": "Schembek Stanisław, ul. Szeroka 41 (216).",
+   "owner": "Schembek Stanisław",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "41",
+     "old_number": "216"
+    }
+   ]
+  },
+  {
+   "text": "Schenker Hinda, ul. Józefa 14 (253).",
+   "owner": "Schenker Hinda",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "14",
+     "old_number": "253"
+    }
+   ]
+  },
+  {
+   "text": "Schenker Izaak i Breindla, ul. Dietlowska 8 (45).",
+   "owner": "Schenker Izaak i Breindla",
+   "houses": [
+    {
+     "street": "Dietlowska",
+     "number": "8",
+     "old_number": "45"
+    }
+   ]
+  },
+  {
+   "text": "Scherer Jakób i t. d., ul. Jakuba 22 (306).",
+   "owner": "Scherer Jakób i t. d.",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "22",
+     "old_number": "306"
+    }
+   ]
+  },
+  {
+   "text": "Schermant Salomon i Berta, ul. Krakowska 45 (25).",
+   "owner": "Schermant Salomon i Berta",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "45",
+     "old_number": "25"
+    }
+   ]
+  },
+  {
+   "text": "Schindler Wincenty, ul. Łobzowska 3 (98).",
+   "owner": "Schindler Wincenty",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "3",
+     "old_number": "98"
+    }
+   ]
+  },
+  {
+   "text": "Schlichting Aniela i Alfred, ul. Floryańska 36 (338).",
+   "owner": "Schlichting Aniela i Alfred",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "36",
+     "old_number": "338"
+    }
+   ]
+  },
+  {
+   "text": "Schmaus Nathan, Leiba, ul. Szeroka 26 (246).",
+   "owner": "Schmaus Nathan, Leiba",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Schmelkes Aleksander, ul. Augustyańska 13 (55) 34 (59).",
+   "owner": "Schmelkes Aleksander",
+   "houses": [
+    {
+     "street": "Augustyańska",
+     "number": "13",
+     "old_number": "55"
+    },
+    {
+     "street": "Augustyańska",
+     "number": "34",
+     "old_number": "59"
+    }
+   ]
+  },
+  {
+   "text": "Schmelkes Aleksander, ul. Krakowska 43 (24). Pusta, pl. p.",
+   "owner": "Schmelkes Aleksander",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "43",
+     "old_number": "24"
+    },
+    {
+     "street": "Pusta",
+     "number": "",
+     "old_number": ""
+    }
+   ],
+   "doubt": "'Pusta, pl. p.' printed after the full stop with no number; read as a second property on ul. Pusta (pl. p. = plac pusty?); structure uncertain, letters clear"
+  },
+  {
+   "text": "Schmelkes Aleksander, ul. Mostowa 4 (353) 6 (354).",
+   "owner": "Schmelkes Aleksander",
+   "houses": [
+    {
+     "street": "Mostowa",
+     "number": "4",
+     "old_number": "353"
+    },
+    {
+     "street": "Mostowa",
+     "number": "6",
+     "old_number": "354"
+    }
+   ]
+  },
+  {
+   "text": "Schmidt Henryk i Karolina, ul. Grodzka 2 (53).",
+   "owner": "Schmidt Henryk i Karolina",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "2",
+     "old_number": "53"
+    }
+   ]
+  },
+  {
+   "text": "Schneider Jan, ul. Podzamcze 3 (4).",
+   "owner": "Schneider Jan",
+   "houses": [
+    {
+     "street": "Podzamcze",
+     "number": "3",
+     "old_number": "4"
+    }
+   ]
+  },
+  {
+   "text": "Schneider Jan, ul. Sławkowska 21 (284).",
+   "owner": "Schneider Jan",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "21",
+     "old_number": "284"
+    }
+   ]
+  },
+  {
+   "text": "Schneider Józef, ul. Wielopole 11 (69).",
+   "owner": "Schneider Józef",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "11",
+     "old_number": "69"
+    }
+   ]
+  },
+  {
+   "text": "Schlosser Izaak, ul. Szeroka 40 (215).",
+   "owner": "Schlosser Izaak",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "40",
+     "old_number": "215"
+    }
+   ]
+  },
+  {
+   "text": "Schonenschein Aron, Dewora, ul. Jakuba 26 (308).",
+   "owner": "Schonenschein Aron, Dewora",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "26",
+     "old_number": "308"
+    }
+   ]
+  },
+  {
+   "text": "Schornstein Leon, ul. Kupa 9 (150/163) i ul. Szlak (190).",
+   "owner": "Schornstein Leon",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "9",
+     "old_number": "150/163"
+    },
+    {
+     "street": "Szlak",
+     "number": "",
+     "old_number": "190"
+    }
+   ]
+  },
+  {
+   "text": "Schornstein Maurycy, ul. św. Katarzyny 4 (66).",
+   "owner": "Schornstein Maurycy",
+   "houses": [
+    {
+     "street": "św. Katarzyny",
+     "number": "4",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Schotta Józef, ul. Długa 36 (18).",
+   "owner": "Schotta Józef",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "36",
+     "old_number": "18"
+    }
+   ]
+  },
+  {
+   "text": "Schön Czesława, ul. Długa 82 (33).",
+   "owner": "Schön Czesława",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "82",
+     "old_number": "33"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Benisch, ul. Estery 12 (121).",
+   "owner": "Schönberg Benisch",
+   "houses": [
+    {
+     "street": "Estery",
+     "number": "12",
+     "old_number": "121"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Dawid, ul. Augustyańska 34 (59) i ul. Pusta (370).",
+   "owner": "Schönberg Dawid",
+   "houses": [
+    {
+     "street": "Augustyańska",
+     "number": "34",
+     "old_number": "59"
+    },
+    {
+     "street": "Pusta",
+     "number": "",
+     "old_number": "370"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Dawid, ul. Mostowa 4 (353) 6 (354).",
+   "owner": "Schönberg Dawid",
+   "houses": [
+    {
+     "street": "Mostowa",
+     "number": "4",
+     "old_number": "353"
+    },
+    {
+     "street": "Mostowa",
+     "number": "6",
+     "old_number": "354"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Dawid, ul. Krakowska 43 (24).",
+   "owner": "Schönberg Dawid",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "43",
+     "old_number": "24"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Nathan, ul. Stradomska 1 (13).",
+   "owner": "Schönberg Nathan",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "1",
+     "old_number": "13"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Tobiasz i Keila, ul. Szeroka 13 (232).",
+   "owner": "Schönberg Tobiasz i Keila",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "13",
+     "old_number": "232"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Wolf, ul. Piekarska 14 (48).",
+   "owner": "Schönberg Wolf",
+   "houses": [
+    {
+     "street": "Piekarska",
+     "number": "14",
+     "old_number": "48"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Wolf, ul. Skawińska 13 (42/3).",
+   "owner": "Schönberg Wolf",
+   "houses": [
+    {
+     "street": "Skawińska",
+     "number": "13",
+     "old_number": "42/3"
+    }
+   ]
+  },
+  {
+   "text": "Schönberg Wolf, Necha, ul. Wązka 16 (300).",
+   "owner": "Schönberg Wolf, Necha",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "16",
+     "old_number": "300"
+    }
+   ]
+  },
+  {
+   "text": "Schönker Süssmann, Małka, ul. Szeroka 22 (242).",
+   "owner": "Schönker Süssmann, Małka",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "22",
+     "old_number": "242"
+    }
+   ]
+  },
+  {
+   "text": "Schönthal Szymon, ul. Jakuba 25 (190).",
+   "owner": "Schönthal Szymon",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "25",
+     "old_number": "190"
+    }
+   ]
+  },
+  {
+   "text": "Schöppel Józef i Amalia, ul. św. Gertrudy 27 (503).",
+   "owner": "Schöppel Józef i Amalia",
+   "houses": [
+    {
+     "street": "św. Gertrudy",
+     "number": "27",
+     "old_number": "503"
+    }
+   ]
+  },
+  {
+   "text": "Schrager Estera, ul. Krakowska 16 (92).",
+   "owner": "Schrager Estera",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "16",
+     "old_number": "92"
+    }
+   ]
+  },
+  {
+   "text": "Schramm Nathan, ul. Szeroka 25 (245).",
+   "owner": "Schramm Nathan",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "25",
+     "old_number": "245"
+    }
+   ]
+  },
+  {
+   "text": "Schreiber Izaak, Rebeka, ul. Krakowska 26 (88).",
+   "owner": "Schreiber Izaak, Rebeka",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "26",
+     "old_number": "88"
+    }
+   ]
+  },
+  {
+   "text": "Schreiber Izaak, Rebeka, ul. Miodowa 5 (108).",
+   "owner": "Schreiber Izaak, Rebeka",
+   "houses": [
+    {
+     "street": "Miodowa",
+     "number": "5",
+     "old_number": "108"
+    }
+   ]
+  },
+  {
+   "text": "Schubert Wanda, ul. Grodzka 35 (98).",
+   "owner": "Schubert Wanda",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "35",
+     "old_number": "98"
+    }
+   ]
+  },
+  {
+   "text": "Schwander Jakób Nathan, ul. Bożego Ciała 11 (319).",
+   "owner": "Schwander Jakób Nathan",
+   "houses": [
+    {
+     "street": "Bożego Ciała",
+     "number": "11",
+     "old_number": "319"
+    }
+   ]
+  },
+  {
+   "text": "Schwartz Henryk, ul. Grodzka 13 (88).",
+   "owner": "Schwartz Henryk",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "13",
+     "old_number": "88"
+    }
+   ]
+  }
+ ]
+}

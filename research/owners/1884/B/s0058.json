@@ -1,0 +1,475 @@
+{
+ "scan": 58,
+ "page_printed": "59",
+ "reader": "B",
+ "note": "",
+ "rows": [
+  {
+   "text": "Süsser Leib i Rachla, ul. Krakowska 17 (73).",
+   "owner": "Süsser Leib i Rachla",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "17",
+     "old_number": "73"
+    }
+   ]
+  },
+  {
+   "text": "Süsser Maurycy i Sima, Plac Dominikański 5 (488).",
+   "owner": "Süsser Maurycy i Sima",
+   "houses": [
+    {
+     "street": "Plac Dominikański",
+     "number": "5",
+     "old_number": "488"
+    }
+   ]
+  },
+  {
+   "text": "Süssmann Hinda, ul. Józefa 14 (253).",
+   "owner": "Süssmann Hinda",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "14",
+     "old_number": "253"
+    }
+   ]
+  },
+  {
+   "text": "Süssholtz Itla, ul. Józefa 34 (192).",
+   "owner": "Süssholtz Itla",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "34",
+     "old_number": "192"
+    }
+   ]
+  },
+  {
+   "text": "Świądrowska Ewa Wiktorya, ul. Floryańska 11 (348).",
+   "owner": "Świądrowska Ewa Wiktorya",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "11",
+     "old_number": "348"
+    }
+   ]
+  },
+  {
+   "text": "Świątek Franciszek, ul. św. Jana 30 (303).",
+   "owner": "Świątek Franciszek",
+   "houses": [
+    {
+     "street": "św. Jana",
+     "number": "30",
+     "old_number": "303"
+    }
+   ]
+  },
+  {
+   "text": "Szancer Ludwika, Plac Szczepański 6 (242).",
+   "owner": "Szancer Ludwika",
+   "houses": [
+    {
+     "street": "Plac Szczepański",
+     "number": "6",
+     "old_number": "242"
+    }
+   ]
+  },
+  {
+   "text": "Szancer Zygmunt, Wiktorya, ul. Karmelicka 42 (151).",
+   "owner": "Szancer Zygmunt, Wiktorya",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "42",
+     "old_number": "151"
+    }
+   ]
+  },
+  {
+   "text": "Szczepanowski Aleksander, ul. Karmelicka 34 (49).",
+   "owner": "Szczepanowski Aleksander",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "34",
+     "old_number": "49"
+    }
+   ]
+  },
+  {
+   "text": "Szczepański Alfred, ul. Szlak 18 (172).",
+   "owner": "Szczepański Alfred",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "18",
+     "old_number": "172"
+    }
+   ]
+  },
+  {
+   "text": "Szczurek Marcin, Józefa, ul. Wolska 21 (76).",
+   "owner": "Szczurek Marcin, Józefa",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "21",
+     "old_number": "76"
+    }
+   ]
+  },
+  {
+   "text": "Szczygielska Małgorzata, ul. Garbarska 6 (80).",
+   "owner": "Szczygielska Małgorzata",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "6",
+     "old_number": "80"
+    }
+   ]
+  },
+  {
+   "text": "Szewczyk Juljanna, ul. Smoleńsk 25 (66).",
+   "owner": "Szewczyk Juljanna",
+   "houses": [
+    {
+     "street": "Smoleńsk",
+     "number": "25",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Szlachtowski Feliks, ul. Podwale 12 (85).",
+   "owner": "Szlachtowski Feliks",
+   "houses": [
+    {
+     "street": "Podwale",
+     "number": "12",
+     "old_number": "85"
+    }
+   ]
+  },
+  {
+   "text": "Szpengler Feliksa, ul. Grodzka 8 (57).",
+   "owner": "Szpengler Feliksa",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "8",
+     "old_number": "57"
+    }
+   ]
+  },
+  {
+   "text": "Szpital dla dzieci św. Ludwika, ul. Strzelecka 2 i 4 (39).",
+   "owner": "Szpital dla dzieci św. Ludwika",
+   "houses": [
+    {
+     "street": "Strzelecka",
+     "number": "2 i 4",
+     "old_number": "39"
+    }
+   ]
+  },
+  {
+   "text": "Szpital św. Łazarza, ul. Kopernika 15 (48) 17 (49) 19 (50).",
+   "owner": "Szpital św. Łazarza",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "15",
+     "old_number": "48"
+    },
+    {
+     "street": "Kopernika",
+     "number": "17",
+     "old_number": "49"
+    },
+    {
+     "street": "Kopernika",
+     "number": "19",
+     "old_number": "50"
+    }
+   ]
+  },
+  {
+   "text": "Szpital ubogich kościoła P. M., ul. Szpitalna 21 (405).",
+   "owner": "Szpital ubogich kościoła P. M.",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "21",
+     "old_number": "405"
+    }
+   ]
+  },
+  {
+   "text": "Szpital wojskowy, Wawel 11.",
+   "owner": "Szpital wojskowy",
+   "houses": [
+    {
+     "street": "Wawel",
+     "number": "11",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Szpital izraelicki, ul. Skawińska 8 (37).",
+   "owner": "Szpital izraelicki",
+   "houses": [
+    {
+     "street": "Skawińska",
+     "number": "8",
+     "old_number": "37"
+    }
+   ]
+  },
+  {
+   "text": "Szpital izraelicki, patrz Bractwo pielęgnujące chorych.",
+   "owner": "Szpital izraelicki",
+   "houses": [],
+   "see": "Bractwo pielęgnujące chorych"
+  },
+  {
+   "text": "Szpakowski Witalis, Ermina, ul. Karmelicka 20 (45).",
+   "owner": "Szpakowski Witalis, Ermina",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "20",
+     "old_number": "45"
+    }
+   ]
+  },
+  {
+   "text": "Szpor Amalja, ul. Mikołajska 12 (438).",
+   "owner": "Szpor Amalja",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "12",
+     "old_number": "438"
+    }
+   ]
+  },
+  {
+   "text": "Szujska Joanna, ul. Krupnicza 26 (14).",
+   "owner": "Szujska Joanna",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "26",
+     "old_number": "14"
+    }
+   ]
+  },
+  {
+   "text": "Szumańczowski Ludwik, Rynek główny 9 (48).",
+   "owner": "Szumańczowski Ludwik",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "9",
+     "old_number": "48"
+    }
+   ]
+  },
+  {
+   "text": "Szumańczowski Ludwik, ul. Stolarska 5 (476).",
+   "owner": "Szumańczowski Ludwik",
+   "houses": [
+    {
+     "street": "Stolarska",
+     "number": "5",
+     "old_number": "476"
+    }
+   ]
+  },
+  {
+   "text": "Szydłowski Piotr, ul. Krupnicza 22 (12).",
+   "owner": "Szydłowski Piotr",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "22",
+     "old_number": "12"
+    }
+   ]
+  },
+  {
+   "text": "Szymczykiewicz Maryanna, ul. Karmelicka 8 (39).",
+   "owner": "Szymczykiewicz Maryanna",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "8",
+     "old_number": "39"
+    }
+   ]
+  },
+  {
+   "text": "Szymczykiewicz Sebastyan, Marya, ul. Wielopole 8 (87).",
+   "owner": "Szymczykiewicz Sebastyan, Marya",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "8",
+     "old_number": "87"
+    }
+   ]
+  },
+  {
+   "text": "Szymczykiewicz Wincenty, Anna, ul. Karmelicka 24 (47).",
+   "owner": "Szymczykiewicz Wincenty, Anna",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "24",
+     "old_number": "47"
+    }
+   ]
+  },
+  {
+   "text": "Szymczykiewicz Wincenty, Anna, ul. Rajska 6 (168).",
+   "owner": "Szymczykiewicz Wincenty, Anna",
+   "houses": [
+    {
+     "street": "Rajska",
+     "number": "6",
+     "old_number": "168"
+    }
+   ]
+  },
+  {
+   "text": "Taffet Rachel, ul. Jakuba 26 (308).",
+   "owner": "Taffet Rachel",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "26",
+     "old_number": "308"
+    }
+   ]
+  },
+  {
+   "text": "Tarnowska Róża hr., ul. Szlak 38 (183).",
+   "owner": "Tarnowska Róża hr.",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "38",
+     "old_number": "183"
+    }
+   ]
+  },
+  {
+   "text": "Tarnowska Róża hr., ul. Warszawska 12 (141).",
+   "owner": "Tarnowska Róża hr.",
+   "houses": [
+    {
+     "street": "Warszawska",
+     "number": "12",
+     "old_number": "141"
+    }
+   ]
+  },
+  {
+   "text": "Tatarczuch Franciszek, ul. św. Krzyża 10 (418).",
+   "owner": "Tatarczuch Franciszek",
+   "houses": [
+    {
+     "street": "św. Krzyża",
+     "number": "10",
+     "old_number": "418"
+    }
+   ]
+  },
+  {
+   "text": "Tatarczuch Franciszek, ul. Mikołajska 16 (440).",
+   "owner": "Tatarczuch Franciszek",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "16",
+     "old_number": "440"
+    }
+   ]
+  },
+  {
+   "text": "Teatr, ul. Jagiellońska 1 i 3 (232).",
+   "owner": "Teatr",
+   "houses": [
+    {
+     "street": "Jagiellońska",
+     "number": "1 i 3",
+     "old_number": "232"
+    }
+   ]
+  },
+  {
+   "text": "Teichmann Anna, Rynek główny 13 (52).",
+   "owner": "Teichmann Anna",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "13",
+     "old_number": "52"
+    }
+   ]
+  },
+  {
+   "text": "Tengler Jakób, Karolina, ul. Karmelicka 52 (53).",
+   "owner": "Tengler Jakób, Karolina",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "52",
+     "old_number": "53"
+    }
+   ]
+  },
+  {
+   "text": "Terpiński Władysław, Józefa i t. d., ul. św. Jana 32 (304).",
+   "owner": "Terpiński Władysław, Józefa i t. d.",
+   "houses": [
+    {
+     "street": "św. Jana",
+     "number": "32",
+     "old_number": "304"
+    }
+   ]
+  },
+  {
+   "text": "Thorn Estera, ul. Podgórska 4 (337).",
+   "owner": "Thorn Estera",
+   "houses": [
+    {
+     "street": "Podgórska",
+     "number": "4",
+     "old_number": "337"
+    }
+   ]
+  },
+  {
+   "text": "Thorn Leibel, ul. Stradomska 7 (16).",
+   "owner": "Thorn Leibel",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "7",
+     "old_number": "16"
+    }
+   ]
+  }
+ ]
+}

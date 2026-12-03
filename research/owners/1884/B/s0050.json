@@ -1,0 +1,501 @@
+{
+ "scan": 50,
+ "page_printed": "51",
+ "reader": "B",
+ "note": "Running head \"— 51 —\".",
+ "rows": [
+  {
+   "text": "Pieguszewski Wincenty, Marya, Rynek kleparski 22 (188) 24 (109).",
+   "owner": "Pieguszewski Wincenty, Marya",
+   "houses": [
+    {
+     "street": "Rynek kleparski",
+     "number": "22",
+     "old_number": "188"
+    },
+    {
+     "street": "Rynek kleparski",
+     "number": "24",
+     "old_number": "109"
+    }
+   ]
+  },
+  {
+   "text": "Piekarski Walenty, ul. Koletek 9 (31).",
+   "owner": "Piekarski Walenty",
+   "houses": [
+    {
+     "street": "Koletek",
+     "number": "9",
+     "old_number": "31"
+    }
+   ]
+  },
+  {
+   "text": "Pieniążek Przemysław, ul. Bracka 10 (156).",
+   "owner": "Pieniążek Przemysław",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "10",
+     "old_number": "156"
+    }
+   ]
+  },
+  {
+   "text": "Pieterkiewicz Władysław i Wanda, ul. Szewska 8 (209).",
+   "owner": "Pieterkiewicz Władysław i Wanda",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "8",
+     "old_number": "209"
+    }
+   ]
+  },
+  {
+   "text": "Piotrowska Marya, ul. Mikołajska 13 (454).",
+   "owner": "Piotrowska Marya",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "13",
+     "old_number": "454"
+    }
+   ]
+  },
+  {
+   "text": "Piotrowski Witold, ul. Smoleńsk 3 (10b) 9 (59/60).",
+   "owner": "Piotrowski Witold",
+   "houses": [
+    {
+     "street": "Smoleńsk",
+     "number": "3",
+     "old_number": "10b"
+    },
+    {
+     "street": "Smoleńsk",
+     "number": "9",
+     "old_number": "59/60"
+    }
+   ]
+  },
+  {
+   "text": "Plater Anna, ul. Blichowa 6 (55).",
+   "owner": "Plater Anna",
+   "houses": [
+    {
+     "street": "Blichowa",
+     "number": "6",
+     "old_number": "55"
+    }
+   ]
+  },
+  {
+   "text": "Plater Anna, ul. Kopernika 13 (54).",
+   "owner": "Plater Anna",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "13",
+     "old_number": "54"
+    }
+   ]
+  },
+  {
+   "text": "Platowicz Marya, ul. Straszewskiego 23 (72).",
+   "owner": "Platowicz Marya",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "23",
+     "old_number": "72"
+    }
+   ]
+  },
+  {
+   "text": "Platowicz Marya, ul. Wolska 3 (73).",
+   "owner": "Platowicz Marya",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "3",
+     "old_number": "73"
+    }
+   ]
+  },
+  {
+   "text": "Płatek Maciej, Anna, ul. Długa 38 (19).",
+   "owner": "Płatek Maciej, Anna",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "38",
+     "old_number": "19"
+    }
+   ]
+  },
+  {
+   "text": "Pochwalski Tadeusz, Bolesław, ul. Karmelicka 5 (55)",
+   "owner": "Pochwalski Tadeusz, Bolesław",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "5",
+     "old_number": "55"
+    }
+   ]
+  },
+  {
+   "text": "Pochwalski Tadeusz, ul. Karmelicka 7 (56).",
+   "owner": "Pochwalski Tadeusz",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "7",
+     "old_number": "56"
+    }
+   ]
+  },
+  {
+   "text": "Podczaski Stanisław, ul. Floryańska 24 (332).",
+   "owner": "Podczaski Stanisław",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "24",
+     "old_number": "332"
+    }
+   ]
+  },
+  {
+   "text": "Podgórski Franciszek, ul. Zwierzyniecka 18 (34).",
+   "owner": "Podgórski Franciszek",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "18",
+     "old_number": "34"
+    }
+   ]
+  },
+  {
+   "text": "Podkalicka Anna, ul. Smoleńsk 25 (66).",
+   "owner": "Podkalicka Anna",
+   "houses": [
+    {
+     "street": "Smoleńsk",
+     "number": "25",
+     "old_number": "66"
+    }
+   ]
+  },
+  {
+   "text": "Pokutyńska Ludwika, Józef i Marya, ul. Bracka 11 (161/2).",
+   "owner": "Pokutyńska Ludwika, Józef i Marya",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "11",
+     "old_number": "161/2"
+    }
+   ]
+  },
+  {
+   "text": "Pokutyński Józef, Marya, ul. Karmelicka 31 (162).",
+   "owner": "Pokutyński Józef, Marya",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "31",
+     "old_number": "162"
+    }
+   ]
+  },
+  {
+   "text": "Pokutyński Józef i Marya, ul. Sławkowska 20 (268).",
+   "owner": "Pokutyński Józef i Marya",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "20",
+     "old_number": "268"
+    }
+   ]
+  },
+  {
+   "text": "Poller Adolf, ul. Szpitalna 30 (39?) 32 (392) 34 (393).",
+   "owner": "Poller Adolf",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "30",
+     "old_number": "39?"
+    },
+    {
+     "street": "Szpitalna",
+     "number": "32",
+     "old_number": "392"
+    },
+    {
+     "street": "Szpitalna",
+     "number": "34",
+     "old_number": "393"
+    }
+   ],
+   "doubt": "last digit of the first bracket number damaged in print (looks like 1, followed by 392, 393)"
+  },
+  {
+   "text": "Pollaschek Paulina Feliksa, ul. Floryańska 11 (348).",
+   "owner": "Pollaschek Paulina Feliksa",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "11",
+     "old_number": "348"
+    }
+   ]
+  },
+  {
+   "text": "Ponczyńska Gabryela, ul. Floryańska 35 (360).",
+   "owner": "Ponczyńska Gabryela",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "35",
+     "old_number": "360"
+    }
+   ]
+  },
+  {
+   "text": "Popiel Antoni, ul. Basztowa 3 (121).",
+   "owner": "Popiel Antoni",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "3",
+     "old_number": "121"
+    }
+   ]
+  },
+  {
+   "text": "Popiel Franciszek Wacław, ul. Szewska 13 (224).",
+   "owner": "Popiel Franciszek Wacław",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "13",
+     "old_number": "224"
+    }
+   ]
+  },
+  {
+   "text": "Popiel Konstanty, ul. Starowiślna 3 (79).",
+   "owner": "Popiel Konstanty",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "3",
+     "old_number": "79"
+    }
+   ]
+  },
+  {
+   "text": "Popiel Marya, ul. Garncarska 1 (154).",
+   "owner": "Popiel Marya",
+   "houses": [
+    {
+     "street": "Garncarska",
+     "number": "1",
+     "old_number": "154"
+    }
+   ]
+  },
+  {
+   "text": "Popiel Paweł, ul. św. Jana 20 (298).",
+   "owner": "Popiel Paweł",
+   "houses": [
+    {
+     "street": "św. Jana",
+     "number": "20",
+     "old_number": "298"
+    }
+   ]
+  },
+  {
+   "text": "Popiołek Wiktorya, ul. Podwale 9 (82).",
+   "owner": "Popiołek Wiktorya",
+   "houses": [
+    {
+     "street": "Podwale",
+     "number": "9",
+     "old_number": "82"
+    }
+   ]
+  },
+  {
+   "text": "Poss Josel, ul. Szeroka 1 (218).",
+   "owner": "Poss Josel",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "1",
+     "old_number": "218"
+    }
+   ]
+  },
+  {
+   "text": "Poss Lewek, ul Szeroka 26 (246).",
+   "owner": "Poss Lewek",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Potocka Anna hr., ul Kopernika 23 (51)",
+   "owner": "Potocka Anna hr.",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "23",
+     "old_number": "51"
+    }
+   ]
+  },
+  {
+   "text": "Potocka Marya, Ewa hr., ul. Straszewskiego 16 (8).",
+   "owner": "Potocka Marya, Ewa hr.",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "16",
+     "old_number": "8"
+    }
+   ]
+  },
+  {
+   "text": "Potocka Katarzyna hr., ul. św. Tomasza 32 (413).",
+   "owner": "Potocka Katarzyna hr.",
+   "houses": [
+    {
+     "street": "św. Tomasza",
+     "number": "32",
+     "old_number": "413"
+    }
+   ]
+  },
+  {
+   "text": "Potocka Katarzyna hr., Rynek główny 28 (22).",
+   "owner": "Potocka Katarzyna hr.",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "28",
+     "old_number": "22"
+    }
+   ]
+  },
+  {
+   "text": "Potocki Artur hr., Rynek główny 27 (21).",
+   "owner": "Potocki Artur hr.",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "27",
+     "old_number": "21"
+    }
+   ]
+  },
+  {
+   "text": "Potocki Artur hr., ul. Straszewskiego 13 i 14 (7).",
+   "owner": "Potocki Artur hr.",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "13 i 14",
+     "old_number": "7"
+    }
+   ]
+  },
+  {
+   "text": "Potulicka Zofia, Józefa hr., ul. Starowiślna 14 (76).",
+   "owner": "Potulicka Zofia, Józefa hr.",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "14",
+     "old_number": "76"
+    }
+   ]
+  },
+  {
+   "text": "Potulicka Zofia hr., ul. Wolska 8 (67b) i Rybaki (38) pl. p.",
+   "owner": "Potulicka Zofia hr.",
+   "houses": [
+    {
+     "street": "Wolska",
+     "number": "8",
+     "old_number": "67b"
+    },
+    {
+     "street": "Rybaki",
+     "number": "",
+     "old_number": "38"
+    }
+   ]
+  },
+  {
+   "text": "Potulicki Kazimierz hr., ul. Bernardyńska 16 (38).",
+   "owner": "Potulicki Kazimierz hr.",
+   "houses": [
+    {
+     "street": "Bernardyńska",
+     "number": "16",
+     "old_number": "38"
+    }
+   ]
+  },
+  {
+   "text": "Potrzebiński Franciszek i Katarzyna, ul. Rakowicka 19 (117).",
+   "owner": "Potrzebiński Franciszek i Katarzyna",
+   "houses": [
+    {
+     "street": "Rakowicka",
+     "number": "19",
+     "old_number": "117"
+    }
+   ]
+  },
+  {
+   "text": "Pozowska Elżbieta, ul. Garncarska 12 i 14 (22).",
+   "owner": "Pozowska Elżbieta",
+   "houses": [
+    {
+     "street": "Garncarska",
+     "number": "12 i 14",
+     "old_number": "22"
+    }
+   ]
+  },
+  {
+   "text": "Praszkiewicz Juljanna, ul. Szewska 20 (215) 22 (216).",
+   "owner": "Praszkiewicz Juljanna",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "20",
+     "old_number": "215"
+    },
+    {
+     "street": "Szewska",
+     "number": "22",
+     "old_number": "216"
+    }
+   ]
+  }
+ ]
+}

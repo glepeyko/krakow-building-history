@@ -666,6 +666,7 @@
       const shard = await loadShard(street.file);
       if (rawNumber) renderAddress(shard, rawNumber);
       else renderStreet(shard);
+      updateShareUrl(street.name, rawNumber);
     } catch (err) {
       resultsEl.innerHTML = `<div class="no-result"><strong>Nie udało się wczytać danych ulicy.</strong><p>${esc(err.message)}</p></div>`;
     }
@@ -696,7 +697,32 @@
     window.location.href = mailto;
   });
 
-  loadData().catch((err) => {
+  // ---------------------------------------------------------------
+  // Shareable links: ?ul=Floriańska&nr=14 (owner decision 2026-12-02)
+  // ---------------------------------------------------------------
+  function updateShareUrl(streetName, number) {
+    if (!window.history || !window.history.replaceState) return;
+    const params = new URLSearchParams();
+    params.set("ul", streetName);
+    if (number) params.set("nr", number);
+    const url = `${window.location.pathname}?${params.toString()}${window.location.hash}`;
+    try {
+      window.history.replaceState(null, "", url);
+    } catch (err) {
+      // file:// previews and sandboxed frames may refuse; the search still works.
+    }
+  }
+
+  function searchFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const ul = (params.get("ul") || "").trim();
+    if (!ul) return;
+    streetInput.value = ul.slice(0, 200);
+    numberInput.value = (params.get("nr") || "").trim().slice(0, 20);
+    form.requestSubmit();
+  }
+
+  loadData().then(searchFromUrl).catch((err) => {
     resultsEl.innerHTML = `<div class="no-result"><strong>Nie udało się wczytać bazy danych.</strong><p>${esc(err.message)}</p></div>`;
   });
 })();

@@ -1,0 +1,470 @@
+{
+ "scan": 30,
+ "page_printed": "31",
+ "reader": "A",
+ "note": "Running head \"— 31 —\"; letter E ends and section F begins after a blank line.",
+ "rows": [
+  {
+   "text": "Eisenbach Rachla, ul. Szeroka 2 (219).",
+   "owner": "Eisenbach Rachla",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "2",
+     "old_number": "219"
+    }
+   ]
+  },
+  {
+   "text": "Eisenberg Markus, ul. Jakuba 13 (185)",
+   "owner": "Eisenberg Markus",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "13",
+     "old_number": "185"
+    }
+   ]
+  },
+  {
+   "text": "Ekier Jan, ul. Karmelicka 18 (44).",
+   "owner": "Ekier Jan",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "18",
+     "old_number": "44"
+    }
+   ]
+  },
+  {
+   "text": "Eliazer Estera, ul. Kupa 16 (143).",
+   "owner": "Eliazer Estera",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "16",
+     "old_number": "143"
+    }
+   ]
+  },
+  {
+   "text": "Elster Bluma, ul. Izaaka 1 (159).",
+   "owner": "Elster Bluma",
+   "houses": [
+    {
+     "street": "Izaaka",
+     "number": "1",
+     "old_number": "159"
+    }
+   ]
+  },
+  {
+   "text": "Emeryci księża, dom zwany „Marków“, ul. Sławkowska 24 (270).",
+   "owner": "Emeryci księża",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "24",
+     "old_number": "270"
+    }
+   ]
+  },
+  {
+   "text": "Engel Jakób, ul. Jakuba, 24 (312).",
+   "owner": "Engel Jakób",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "24",
+     "old_number": "312"
+    }
+   ]
+  },
+  {
+   "text": "Engelstein Lieba, ul. Stradomska 19 (22).",
+   "owner": "Engelstein Lieba",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "19",
+     "old_number": "22"
+    }
+   ]
+  },
+  {
+   "text": "Engelstein Paulina, ul. Podbrzezie 20 (104a).",
+   "owner": "Engelstein Paulina",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "20",
+     "old_number": "104a"
+    }
+   ]
+  },
+  {
+   "text": "Engelstein Samuel, ul. Józefa 4 (248).",
+   "owner": "Engelstein Samuel",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "4",
+     "old_number": "248"
+    }
+   ]
+  },
+  {
+   "text": "Engländer Nachmann, Anna, ul. Lubicz 17 (11).",
+   "owner": "Engländer Nachmann, Anna",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "17",
+     "old_number": "11"
+    }
+   ]
+  },
+  {
+   "text": "Epstein Aron, ul. Józefa 37 (283).",
+   "owner": "Epstein Aron",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "37",
+     "old_number": "283"
+    }
+   ]
+  },
+  {
+   "text": "Epstein Ferdynand i Juljusz, Rynek główny 12 (51).",
+   "owner": "Epstein Ferdynand i Juljusz",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "12",
+     "old_number": "51"
+    }
+   ]
+  },
+  {
+   "text": "Epstein Ferdynand i Juljusz, ul. Stolarska 9 (478).",
+   "owner": "Epstein Ferdynand i Juljusz",
+   "houses": [
+    {
+     "street": "Stolarska",
+     "number": "9",
+     "old_number": "478"
+    }
+   ]
+  },
+  {
+   "text": "Epstein Honorata, Tadeusz, Plac Szczepański 6 (242).",
+   "owner": "Epstein Honorata, Tadeusz",
+   "houses": [
+    {
+     "street": "Plac Szczepański",
+     "number": "6",
+     "old_number": "242"
+    }
+   ]
+  },
+  {
+   "text": "Ertel Elżbieta, ul. Długa 42 (20).",
+   "owner": "Ertel Elżbieta",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "42",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Fagotner Manels, ul. Jakuba 9 (182/3).",
+   "owner": "Fagotner Manels",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "9",
+     "old_number": "182/3"
+    }
+   ]
+  },
+  {
+   "text": "Färber Nathan, ul. Krakowska 1 (82).",
+   "owner": "Färber Nathan",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "1",
+     "old_number": "82"
+    }
+   ]
+  },
+  {
+   "text": "Feder Natan, ul. Jakuba 7 (180/1).",
+   "owner": "Feder Natan",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "7",
+     "old_number": "180/1"
+    }
+   ]
+  },
+  {
+   "text": "Federowicz Adam, ul. Rakowicka 11 (110).",
+   "owner": "Federowicz Adam",
+   "houses": [
+    {
+     "street": "Rakowicka",
+     "number": "11",
+     "old_number": "110"
+    }
+   ]
+  },
+  {
+   "text": "Federowicz Adam, ul. Topolowa 5 (112).",
+   "owner": "Federowicz Adam",
+   "houses": [
+    {
+     "street": "Topolowa",
+     "number": "5",
+     "old_number": "112"
+    }
+   ]
+  },
+  {
+   "text": "Federowicz Jan i Eleonora, ul. Szczepańska 3 (234).",
+   "owner": "Federowicz Jan i Eleonora",
+   "houses": [
+    {
+     "street": "Szczepańska",
+     "number": "3",
+     "old_number": "234"
+    }
+   ],
+   "note": "a dot/mark above the first e of the surname, probably a speck"
+  },
+  {
+   "text": "Feik Franciszka Maryanna, ul. Floryańska 20 (330).",
+   "owner": "Feik Franciszka Maryanna",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "20",
+     "old_number": "330"
+    }
+   ]
+  },
+  {
+   "text": "Feintuch Izrael i Pessla, ul. Piekarska 9 (50) i 11 (51).",
+   "owner": "Feintuch Izrael i Pessla",
+   "houses": [
+    {
+     "street": "Piekarska",
+     "number": "9",
+     "old_number": "50"
+    },
+    {
+     "street": "Piekarska",
+     "number": "11",
+     "old_number": "51"
+    }
+   ]
+  },
+  {
+   "text": "Feintuch Pessla, ul. Karmelicka 22 (46).",
+   "owner": "Feintuch Pessla",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "22",
+     "old_number": "46"
+    }
+   ]
+  },
+  {
+   "text": "Feintuch Stanisław, Rynek główny 6 (45).",
+   "owner": "Feintuch Stanisław",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "6",
+     "old_number": "45"
+    }
+   ]
+  },
+  {
+   "text": "Feldmann Estera i t. d., ul. Ciemna 3 (210).",
+   "owner": "Feldmann Estera i t. d.",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "3",
+     "old_number": "210"
+    }
+   ]
+  },
+  {
+   "text": "Feldman Kiwe, Jakób i t. d., ul. Kupa 15 (155).",
+   "owner": "Feldman Kiwe, Jakób i t. d.",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "15",
+     "old_number": "155"
+    }
+   ]
+  },
+  {
+   "text": "Fendler Sara, Salomon i t. d., Plac Nowy 5 (114).",
+   "owner": "Fendler Sara, Salomon i t. d.",
+   "houses": [
+    {
+     "street": "Plac Nowy",
+     "number": "5",
+     "old_number": "114"
+    }
+   ]
+  },
+  {
+   "text": "Fendler Sara, Salomon i t. d., ul. Józefa 12 (252).",
+   "owner": "Fendler Sara, Salomon i t. d.",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "12",
+     "old_number": "252"
+    }
+   ]
+  },
+  {
+   "text": "Feuer Benjamin, ul. Senacka 6 (135).",
+   "owner": "Feuer Benjamin",
+   "houses": [
+    {
+     "street": "Senacka",
+     "number": "6",
+     "old_number": "135"
+    }
+   ]
+  },
+  {
+   "text": "Filipkiewicz Walerya i Leon, ul. Grodzka 23 (92).",
+   "owner": "Filipkiewicz Walerya i Leon",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "23",
+     "old_number": "92"
+    }
+   ]
+  },
+  {
+   "text": "Fink Manele i t. d., ul. Ciemna 13 (193).",
+   "owner": "Fink Manele i t. d.",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "13",
+     "old_number": "193"
+    }
+   ]
+  },
+  {
+   "text": "Fischel Simche, ul. Szeroka 26 (246).",
+   "owner": "Fischel Simche",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Fischer Abe i Sara, ul. Krakowska 15 (74).",
+   "owner": "Fischer Abe i Sara",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "15",
+     "old_number": "74"
+    }
+   ]
+  },
+  {
+   "text": "Fischer Dawid, Tauba, ul. Izaaka 4 (164).",
+   "owner": "Fischer Dawid, Tauba",
+   "houses": [
+    {
+     "street": "Izaaka",
+     "number": "4",
+     "old_number": "164"
+    }
+   ]
+  },
+  {
+   "text": "Fischer Jan, Józefa i t. d., ul. Wielopole 3 (73).",
+   "owner": "Fischer Jan, Józefa i t. d.",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "3",
+     "old_number": "73"
+    }
+   ]
+  },
+  {
+   "text": "Fischer Zuzanna, Rynek główny 39 (33) i 40 (34).",
+   "owner": "Fischer Zuzanna",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "39",
+     "old_number": "33"
+    },
+    {
+     "street": "Rynek główny",
+     "number": "40",
+     "old_number": "34"
+    }
+   ]
+  },
+  {
+   "text": "Fischlowitz Izaak, Abraham, ul. Jakuba 21 (189).",
+   "owner": "Fischlowitz Izaak, Abraham",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "21",
+     "old_number": "189"
+    }
+   ]
+  },
+  {
+   "text": "Fischmann Sara, ul. Ciemna 16 (196).",
+   "owner": "Fischmann Sara",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "16",
+     "old_number": "196"
+    }
+   ]
+  },
+  {
+   "text": "Flach Joanna, ul. Grodzka 48 (75).",
+   "owner": "Flach Joanna",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "48",
+     "old_number": "75"
+    }
+   ]
+  }
+ ]
+}

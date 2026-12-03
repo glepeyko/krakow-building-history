@@ -22,7 +22,7 @@
    "fetch": {
     "status": "ok",
     "pages": 265,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -46,7 +46,7 @@
    "fetch": {
     "status": "ok",
     "pages": 66,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    },
    "note": "Polona's record says 2-44, but this copy holds only nos. 2-14; 16-44 is chmiel-florianska-2b."
   },
@@ -71,7 +71,7 @@
    "fetch": {
     "status": "ok",
     "pages": 141,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -95,7 +95,7 @@
    "fetch": {
     "status": "ok",
     "pages": 204,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -120,7 +120,7 @@
    "fetch": {
     "status": "ok",
     "pages": 158,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -144,7 +144,7 @@
    "fetch": {
     "status": "ok",
     "pages": 129,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -169,7 +169,7 @@
    "fetch": {
     "status": "ok",
     "pages": 221,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -193,7 +193,7 @@
    "fetch": {
     "status": "ok",
     "pages": 153,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -217,7 +217,7 @@
    "fetch": {
     "status": "ok",
     "pages": 141,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -238,7 +238,7 @@
    "fetch": {
     "status": "ok",
     "pages": 340,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -259,7 +259,7 @@
    "fetch": {
     "status": "ok",
     "pages": 291,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -280,7 +280,7 @@
    "fetch": {
     "status": "ok",
     "pages": 204,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -301,7 +301,7 @@
    "fetch": {
     "status": "ok",
     "pages": 256,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -322,7 +322,7 @@
    "fetch": {
     "status": "ok",
     "pages": 640,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -343,7 +343,7 @@
    "fetch": {
     "status": "ok",
     "pages": 862,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -364,7 +364,7 @@
    "fetch": {
     "status": "ok",
     "pages": 450,
-    "fetched_at": "2026-11-20"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -385,7 +385,7 @@
    "fetch": {
     "status": "ok",
     "pages": 927,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -406,7 +406,7 @@
    "fetch": {
     "status": "ok",
     "pages": 1081,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -427,7 +427,7 @@
    "fetch": {
     "status": "ok",
     "pages": 904,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -448,7 +448,7 @@
    "fetch": {
     "status": "ok",
     "pages": 580,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -469,7 +469,7 @@
    "fetch": {
     "status": "ok",
     "pages": 405,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -490,7 +490,7 @@
    "fetch": {
     "status": "ok",
     "pages": 410,
-    "fetched_at": "2026-11-28"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -513,7 +513,7 @@
    "fetch": {
     "status": "ok",
     "pages": 354,
-    "fetched_at": "2026-11-26"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -534,7 +534,7 @@
    "fetch": {
     "status": "ok",
     "pages": 223,
-    "fetched_at": "2026-11-26"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -559,7 +559,7 @@
    "fetch": {
     "status": "blocked",
     "error": "host archive.org not reachable from this environment",
-    "checked_at": "2026-11-20"
+    "checked_at": "2026-12-02"
    }
   },
   {
@@ -580,7 +580,7 @@
    "fetch": {
     "status": "ok",
     "pages": 536,
-    "fetched_at": "2026-11-26"
+    "fetched_at": "2026-12-02"
    }
   },
   {
@@ -601,7 +601,7 @@
    "fetch": {
     "status": "ok",
     "pages": 21,
-    "fetched_at": "2026-11-26"
+    "fetched_at": "2026-12-02"
    }
   }
  ]

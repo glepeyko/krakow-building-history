@@ -1,0 +1,495 @@
+{
+ "scan": 34,
+ "page_printed": "35",
+ "reader": "B",
+ "note": "Running head '— 35 —' skipped.",
+ "rows": [
+  {
+   "text": "Gmina starozakonnych, ul. Szeroka 1 (218) 16 (235) 23 (243) 25 (245).",
+   "owner": "Gmina starozakonnych",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "1",
+     "old_number": "218"
+    },
+    {
+     "street": "Szeroka",
+     "number": "16",
+     "old_number": "235"
+    },
+    {
+     "street": "Szeroka",
+     "number": "23",
+     "old_number": "243"
+    },
+    {
+     "street": "Szeroka",
+     "number": "25",
+     "old_number": "245"
+    }
+   ]
+  },
+  {
+   "text": "Gmina starozakonnych, ul. Ubogich 8 (130).",
+   "owner": "Gmina starozakonnych",
+   "houses": [
+    {
+     "street": "Ubogich",
+     "number": "8",
+     "old_number": "130"
+    }
+   ]
+  },
+  {
+   "text": "Goebel Jerzy i Stanisław, Plac WW. Świętych 10 (151).",
+   "owner": "Goebel Jerzy i Stanisław",
+   "houses": [
+    {
+     "street": "Plac WW. Świętych",
+     "number": "10",
+     "old_number": "151"
+    }
+   ]
+  },
+  {
+   "text": "Goebel Jerzy i Stanisław, ul. Grodzka 15 (89).",
+   "owner": "Goebel Jerzy i Stanisław",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "15",
+     "old_number": "89"
+    }
+   ]
+  },
+  {
+   "text": "Goebel Roman, Plac WW. Świętych 9 (150).",
+   "owner": "Goebel Roman",
+   "houses": [
+    {
+     "street": "Plac WW. Świętych",
+     "number": "9",
+     "old_number": "150"
+    }
+   ]
+  },
+  {
+   "text": "Goldblum Gitla, ul. Wiślna 5 (177).",
+   "owner": "Goldblum Gitla",
+   "houses": [
+    {
+     "street": "Wiślna",
+     "number": "5",
+     "old_number": "177"
+    }
+   ]
+  },
+  {
+   "text": "Goldgart Abraham i Deicha, ul. Stradomska 16 (10/11).",
+   "owner": "Goldgart Abraham i Deicha",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "16",
+     "old_number": "10/11"
+    }
+   ]
+  },
+  {
+   "text": "Goldgart Abraham i Deicha, ul. Grodzka 26 (64).",
+   "owner": "Goldgart Abraham i Deicha",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "26",
+     "old_number": "64"
+    }
+   ]
+  },
+  {
+   "text": "Goldfinger Markus, ul. św. Filipa 11 (74).",
+   "owner": "Goldfinger Markus",
+   "houses": [
+    {
+     "street": "św. Filipa",
+     "number": "11",
+     "old_number": "74"
+    }
+   ]
+  },
+  {
+   "text": "Goldstein Sara Ryfka, ul. Szeroka 28 (204).",
+   "owner": "Goldstein Sara Ryfka",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "28",
+     "old_number": "204"
+    }
+   ]
+  },
+  {
+   "text": "Goldstoff Leibel, ul. św. Agnieszki 7 (63).",
+   "owner": "Goldstoff Leibel",
+   "houses": [
+    {
+     "street": "św. Agnieszki",
+     "number": "7",
+     "old_number": "63"
+    }
+   ]
+  },
+  {
+   "text": "Goldwasser Ewa i Józef, ul. Wązka 1 (278).",
+   "owner": "Goldwasser Ewa i Józef",
+   "houses": [
+    {
+     "street": "Wązka",
+     "number": "1",
+     "old_number": "278"
+    }
+   ]
+  },
+  {
+   "text": "Goldwasser Leja, ul. Kupa 17 (156).",
+   "owner": "Goldwasser Leja",
+   "houses": [
+    {
+     "street": "Kupa",
+     "number": "17",
+     "old_number": "156"
+    }
+   ]
+  },
+  {
+   "text": "Goldwerth Herschel Jonasz, ul. Szeroka 3 (220).",
+   "owner": "Goldwerth Herschel Jonasz",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "3",
+     "old_number": "220"
+    }
+   ]
+  },
+  {
+   "text": "Golińska Rozalja, ul. Stradomska 3 (14).",
+   "owner": "Golińska Rozalja",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "3",
+     "old_number": "14"
+    }
+   ]
+  },
+  {
+   "text": "Goliński Filip, Salomea, Rynek kleparski 20 (113).",
+   "owner": "Goliński Filip, Salomea",
+   "houses": [
+    {
+     "street": "Rynek kleparski",
+     "number": "20",
+     "old_number": "113"
+    }
+   ]
+  },
+  {
+   "text": "Gołowski Jan Nep., ul. Loretańska 20 i 22 (16).",
+   "owner": "Gołowski Jan Nep.",
+   "houses": [
+    {
+     "street": "Loretańska",
+     "number": "20 i 22",
+     "old_number": "16"
+    }
+   ]
+  },
+  {
+   "text": "Gołemberski Ferdynand i t. d., ul. Rybaki 2 (36).",
+   "owner": "Gołemberski Ferdynand i t. d.",
+   "houses": [
+    {
+     "street": "Rybaki",
+     "number": "2",
+     "old_number": "36"
+    }
+   ]
+  },
+  {
+   "text": "Gołemberski Ferd., Regina i Stan., ul. Rybaki 3 (35).",
+   "owner": "Gołemberski Ferd., Regina i Stan.",
+   "houses": [
+    {
+     "street": "Rybaki",
+     "number": "3",
+     "old_number": "35"
+    }
+   ]
+  },
+  {
+   "text": "Gorczyńska Józefa, ul. św. Marka 8 (256).",
+   "owner": "Gorczyńska Józefa",
+   "houses": [
+    {
+     "street": "św. Marka",
+     "number": "8",
+     "old_number": "256"
+    }
+   ]
+  },
+  {
+   "text": "Gorzkowski Jakób, ul. Łobzowska 17 (102).",
+   "owner": "Gorzkowski Jakób",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "17",
+     "old_number": "102"
+    }
+   ]
+  },
+  {
+   "text": "Gostkowski A., ul. Bracka 3 i 5 (158).",
+   "owner": "Gostkowski A.",
+   "houses": [
+    {
+     "street": "Bracka",
+     "number": "3 i 5",
+     "old_number": "158"
+    }
+   ]
+  },
+  {
+   "text": "Gottlieb Gołda, ul. Szeroka 26 (246).",
+   "owner": "Gottlieb Gołda",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "26",
+     "old_number": "246"
+    }
+   ]
+  },
+  {
+   "text": "Gottlieb Józef Mojżesz, Plac Bawół 4 (304).",
+   "owner": "Gottlieb Józef Mojżesz",
+   "houses": [
+    {
+     "street": "Plac Bawół",
+     "number": "4",
+     "old_number": "304"
+    }
+   ]
+  },
+  {
+   "text": "Gottlieb Józef, ul. Ciemna 10 (197).",
+   "owner": "Gottlieb Józef",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "10",
+     "old_number": "197"
+    }
+   ]
+  },
+  {
+   "text": "Górecki Kazimierz, ul. Basztowa 2 (112).",
+   "owner": "Górecki Kazimierz",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "2",
+     "old_number": "112"
+    }
+   ]
+  },
+  {
+   "text": "Górecki Tomasz, ul. Zwierzyniecka 13 (39).",
+   "owner": "Górecki Tomasz",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "13",
+     "old_number": "39"
+    }
+   ]
+  },
+  {
+   "text": "Górnisiewicz Marcela, ul. Krowoderska 25 (169).",
+   "owner": "Górnisiewicz Marcela",
+   "houses": [
+    {
+     "street": "Krowoderska",
+     "number": "25",
+     "old_number": "169"
+    }
+   ]
+  },
+  {
+   "text": "Górska Seweryna, ul. Garbarska 7 (70).",
+   "owner": "Górska Seweryna",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "7",
+     "old_number": "70"
+    }
+   ]
+  },
+  {
+   "text": "Górski Wincenty, ul. Długa 63 (53).",
+   "owner": "Górski Wincenty",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "63",
+     "old_number": "53"
+    }
+   ]
+  },
+  {
+   "text": "Götz Albina, ul. Krupnicza 2 (5).",
+   "owner": "Götz Albina",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "2",
+     "old_number": "5"
+    }
+   ]
+  },
+  {
+   "text": "Götz Jan, ul. Podwale 6 (3) 7 (4).",
+   "owner": "Götz Jan",
+   "houses": [
+    {
+     "street": "Podwale",
+     "number": "6",
+     "old_number": "3"
+    },
+    {
+     "street": "Podwale",
+     "number": "7",
+     "old_number": "4"
+    }
+   ]
+  },
+  {
+   "text": "Götz Jan, ul. Krupnicza 6 (6).",
+   "owner": "Götz Jan",
+   "houses": [
+    {
+     "street": "Krupnicza",
+     "number": "6",
+     "old_number": "6"
+    }
+   ]
+  },
+  {
+   "text": "Götz Jan, ul. Karmelicka 57 (143a).",
+   "owner": "Götz Jan",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "57",
+     "old_number": "143a"
+    }
+   ]
+  },
+  {
+   "text": "Göttlich Samuel, Feiwel, ul. Ciemna 15 (195).",
+   "owner": "Göttlich Samuel, Feiwel",
+   "houses": [
+    {
+     "street": "Ciemna",
+     "number": "15",
+     "old_number": "195"
+    }
+   ]
+  },
+  {
+   "text": "Grabowski Ignacy, Zofia Józefa, ul. Długa 49 i 51 (48).",
+   "owner": "Grabowski Ignacy, Zofia Józefa",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "49 i 51",
+     "old_number": "48"
+    }
+   ]
+  },
+  {
+   "text": "Grabowska Marya, ul. Kolejowa 14 (25).",
+   "owner": "Grabowska Marya",
+   "houses": [
+    {
+     "street": "Kolejowa",
+     "number": "14",
+     "old_number": "25"
+    }
+   ]
+  },
+  {
+   "text": "Grajower Izaak i Małka, ul. Sebastyana (125).",
+   "owner": "Grajower Izaak i Małka",
+   "houses": [
+    {
+     "street": "Sebastyana",
+     "number": "",
+     "old_number": "125"
+    }
+   ]
+  },
+  {
+   "text": "Graupe Karol, ul. Stradomska 11 (18).",
+   "owner": "Graupe Karol",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "11",
+     "old_number": "18"
+    }
+   ]
+  },
+  {
+   "text": "Graff Elżbieta, ul. Karmelicka 48 (51).",
+   "owner": "Graff Elżbieta",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "48",
+     "old_number": "51"
+    }
+   ]
+  },
+  {
+   "text": "Graffowa E., ul. Sławkowska 8 (262).",
+   "owner": "Graffowa E.",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "8",
+     "old_number": "262"
+    }
+   ]
+  },
+  {
+   "text": "Gralewski Ignacy, Plac na Groblach 17 (21) 20 (24).",
+   "owner": "Gralewski Ignacy",
+   "houses": [
+    {
+     "street": "Plac na Groblach",
+     "number": "17",
+     "old_number": "21"
+    },
+    {
+     "street": "Plac na Groblach",
+     "number": "20",
+     "old_number": "24"
+    }
+   ]
+  }
+ ]
+}

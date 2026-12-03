@@ -1,0 +1,501 @@
+{
+ "scan": 46,
+ "page_printed": "47",
+ "reader": "A",
+ "note": "Running head '— 47 —'. Lower part of the page is blank after the last entry.",
+ "rows": [
+  {
+   "text": "Margulies Lazar i Jacheta, ul. Krakowska 7 (79).",
+   "owner": "Margulies Lazar i Jacheta",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "7",
+     "old_number": "79"
+    }
+   ]
+  },
+  {
+   "text": "Margulies Joel, Nachan, ul. Józefa 15 (273).",
+   "owner": "Margulies Joel, Nachan",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "15",
+     "old_number": "273"
+    }
+   ]
+  },
+  {
+   "text": "Margulies Leib, ul. Augustyańska 18 (61).",
+   "owner": "Margulies Leib",
+   "houses": [
+    {
+     "street": "Augustyańska",
+     "number": "18",
+     "old_number": "61"
+    }
+   ]
+  },
+  {
+   "text": "Margulies Leib, ul. Krakowska 9 (78) 25 (71).",
+   "owner": "Margulies Leib",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "9",
+     "old_number": "78"
+    },
+    {
+     "street": "Krakowska",
+     "number": "25",
+     "old_number": "71"
+    }
+   ]
+  },
+  {
+   "text": "Markheim Zygmunt, Amalja, ul. Dietlowska 6 (43).",
+   "owner": "Markheim Zygmunt, Amalja",
+   "houses": [
+    {
+     "street": "Dietlowska",
+     "number": "6",
+     "old_number": "43"
+    }
+   ]
+  },
+  {
+   "text": "Markiewicz Agnieszka, ul. Łobzowska 4 (88).",
+   "owner": "Markiewicz Agnieszka",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "4",
+     "old_number": "88"
+    }
+   ]
+  },
+  {
+   "text": "Markiewicz Andrzej, ul. Garncarska 9 (137).",
+   "owner": "Markiewicz Andrzej",
+   "houses": [
+    {
+     "street": "Garncarska",
+     "number": "9",
+     "old_number": "137"
+    }
+   ]
+  },
+  {
+   "text": "Markowicz Hirsch, ul. Szeroka 20 (239).",
+   "owner": "Markowicz Hirsch",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "20",
+     "old_number": "239"
+    }
+   ]
+  },
+  {
+   "text": "Markus Anna i t. d., ul. Starowiślna 19 (120).",
+   "owner": "Markus Anna i t. d.",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "19",
+     "old_number": "120"
+    }
+   ]
+  },
+  {
+   "text": "Masłowski Antoni, ul. Grodzka 42 (72).",
+   "owner": "Masłowski Antoni",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "42",
+     "old_number": "72"
+    }
+   ]
+  },
+  {
+   "text": "Maślanka Wiktorya, ul. Długa 49 i 51 (48).",
+   "owner": "Maślanka Wiktorya",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "49 i 51",
+     "old_number": "48"
+    }
+   ]
+  },
+  {
+   "text": "Matejko Jan, Zygmunt i Teodora, ul. Floryańska 41 (363).",
+   "owner": "Matejko Jan, Zygmunt i Teodora",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "41",
+     "old_number": "363"
+    }
+   ]
+  },
+  {
+   "text": "Matews Ryfka, ul. Skawińska 10 (38) 12 (39) 14 (44).",
+   "owner": "Matews Ryfka",
+   "houses": [
+    {
+     "street": "Skawińska",
+     "number": "10",
+     "old_number": "38"
+    },
+    {
+     "street": "Skawińska",
+     "number": "12",
+     "old_number": "39"
+    },
+    {
+     "street": "Skawińska",
+     "number": "14",
+     "old_number": "44"
+    }
+   ]
+  },
+  {
+   "text": "Matkowicz Estera, ul. Józefa 34 (192).",
+   "owner": "Matkowicz Estera",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "34",
+     "old_number": "192"
+    }
+   ]
+  },
+  {
+   "text": "Matlińska Stanisława, ul. Karmelicka 45 (67).",
+   "owner": "Matlińska Stanisława",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "45",
+     "old_number": "67"
+    }
+   ]
+  },
+  {
+   "text": "Matłachowska Eleonora i Florentyna, ul. Floryańska 16 (328).",
+   "owner": "Matłachowska Eleonora i Florentyna",
+   "houses": [
+    {
+     "street": "Floryańska",
+     "number": "16",
+     "old_number": "328"
+    }
+   ]
+  },
+  {
+   "text": "Matusińska Stanisława, ul. Mikołajska 11 (453).",
+   "owner": "Matusińska Stanisława",
+   "houses": [
+    {
+     "street": "Mikołajska",
+     "number": "11",
+     "old_number": "453"
+    }
+   ]
+  },
+  {
+   "text": "Matusiński Jacek i Stanisława, ul. Garncarska 17 (155).",
+   "owner": "Matusiński Jacek i Stanisława",
+   "houses": [
+    {
+     "street": "Garncarska",
+     "number": "17",
+     "old_number": "155"
+    }
+   ]
+  },
+  {
+   "text": "Matyasik Tomasz i Agnieszka, ul. Łobzowska 32 (95).",
+   "owner": "Matyasik Tomasz i Agnieszka",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "32",
+     "old_number": "95"
+    }
+   ]
+  },
+  {
+   "text": "Mauelber Rykla, ul. Józefa 45 (287).",
+   "owner": "Mauelber Rykla",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "45",
+     "old_number": "287"
+    }
+   ]
+  },
+  {
+   "text": "Maurizio Paris, Rynek główny 38 (32).",
+   "owner": "Maurizio Paris",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "38",
+     "old_number": "32"
+    }
+   ]
+  },
+  {
+   "text": "Mayzner Józef, Anna, ul. Garbarska 14 (76).",
+   "owner": "Mayzner Józef, Anna",
+   "houses": [
+    {
+     "street": "Garbarska",
+     "number": "14",
+     "old_number": "76"
+    }
+   ]
+  },
+  {
+   "text": "Mazal Edward, ul. Karmelicka 51 (170), pl. pusty.",
+   "owner": "Mazal Edward",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "51",
+     "old_number": "170"
+    }
+   ]
+  },
+  {
+   "text": "Mazurski Michał i Marya, ul. Sławkowska 18 (267).",
+   "owner": "Mazurski Michał i Marya",
+   "houses": [
+    {
+     "street": "Sławkowska",
+     "number": "18",
+     "old_number": "267"
+    }
+   ]
+  },
+  {
+   "text": "Mąsiorska Juljanna, ul. Zwierzyniecka 12 (31).",
+   "owner": "Mąsiorska Juljanna",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "12",
+     "old_number": "31"
+    }
+   ]
+  },
+  {
+   "text": "Meisels Józef, ul. Józefa 23 (277) i Jasna (132).",
+   "owner": "Meisels Józef",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "23",
+     "old_number": "277"
+    },
+    {
+     "street": "Jasna",
+     "number": "",
+     "old_number": "132"
+    }
+   ]
+  },
+  {
+   "text": "Meissner Adolf, Józef, Plac Matejki 4 (120).",
+   "owner": "Meissner Adolf, Józef",
+   "houses": [
+    {
+     "street": "Plac Matejki",
+     "number": "4",
+     "old_number": "120"
+    }
+   ]
+  },
+  {
+   "text": "Meller Jozua ul. Jakuba 24 (312).",
+   "owner": "Meller Jozua",
+   "houses": [
+    {
+     "street": "Jakuba",
+     "number": "24",
+     "old_number": "312"
+    }
+   ]
+  },
+  {
+   "text": "Mendelsburg Albert, Rynek główny 15 (9).",
+   "owner": "Mendelsburg Albert",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "15",
+     "old_number": "9"
+    }
+   ]
+  },
+  {
+   "text": "Mendelsohn Cypra, ul. Szeroka 7 (226).",
+   "owner": "Mendelsohn Cypra",
+   "houses": [
+    {
+     "street": "Szeroka",
+     "number": "7",
+     "old_number": "226"
+    }
+   ]
+  },
+  {
+   "text": "Merkert Aleksander, ul. Szczepańska 5 (235).",
+   "owner": "Merkert Aleksander",
+   "houses": [
+    {
+     "street": "Szczepańska",
+     "number": "5",
+     "old_number": "235"
+    }
+   ]
+  },
+  {
+   "text": "Merz Eleonora, ul. Sebastyana, plac pusty.",
+   "owner": "Merz Eleonora",
+   "houses": [
+    {
+     "street": "Sebastyana",
+     "number": "",
+     "old_number": ""
+    }
+   ]
+  },
+  {
+   "text": "Meyer Helena, ul. Wielopole 5 (91).",
+   "owner": "Meyer Helena",
+   "houses": [
+    {
+     "street": "Wielopole",
+     "number": "5",
+     "old_number": "91"
+    }
+   ]
+  },
+  {
+   "text": "Merz Leonora, ul. Szpitalna 19 (404).",
+   "owner": "Merz Leonora",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "19",
+     "old_number": "404"
+    }
+   ]
+  },
+  {
+   "text": "Męcki Teofil, ul. Długa 6 (3).",
+   "owner": "Męcki Teofil",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "6",
+     "old_number": "3"
+    }
+   ]
+  },
+  {
+   "text": "Miarczyński Jan, Juljanna, ul. Długa 61 (52).",
+   "owner": "Miarczyński Jan, Juljanna",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "61",
+     "old_number": "52"
+    }
+   ]
+  },
+  {
+   "text": "Miaskowska Franciszka, Plac na Groblach 16 (20).",
+   "owner": "Miaskowska Franciszka",
+   "houses": [
+    {
+     "street": "Plac na Groblach",
+     "number": "16",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Miaskowski Paweł, Magdalena, ul. Blichowa 12 (57).",
+   "owner": "Miaskowski Paweł, Magdalena",
+   "houses": [
+    {
+     "street": "Blichowa",
+     "number": "12",
+     "old_number": "57"
+    }
+   ]
+  },
+  {
+   "text": "Michalczewski Piotr, Elżbieta, ul. Biskupia 14 (118).",
+   "owner": "Michalczewski Piotr, Elżbieta",
+   "houses": [
+    {
+     "street": "Biskupia",
+     "number": "14",
+     "old_number": "118"
+    }
+   ]
+  },
+  {
+   "text": "Michalska Teresa, ul. nad Rudawą 4 (53).",
+   "owner": "Michalska Teresa",
+   "houses": [
+    {
+     "street": "nad Rudawą",
+     "number": "4",
+     "old_number": "53"
+    }
+   ]
+  },
+  {
+   "text": "Michalski Jan i Barbara, ul. Długa 64 (29).",
+   "owner": "Michalski Jan i Barbara",
+   "houses": [
+    {
+     "street": "Długa",
+     "number": "64",
+     "old_number": "29"
+    }
+   ]
+  },
+  {
+   "text": "Michalski Ignacy, ul. Karmelicka 12 (41).",
+   "owner": "Michalski Ignacy",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "12",
+     "old_number": "41"
+    }
+   ]
+  },
+  {
+   "text": "Michalski Józef, ul. Sebastyana (130).",
+   "owner": "Michalski Józef",
+   "houses": [
+    {
+     "street": "Sebastyana",
+     "number": "",
+     "old_number": "130"
+    }
+   ]
+  }
+ ]
+}

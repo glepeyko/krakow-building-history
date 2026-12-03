@@ -1,0 +1,474 @@
+{
+ "scan": 38,
+ "page_printed": "39",
+ "reader": "A",
+ "note": "Page 39 (running head \"— 39 —\"); list rows Janik … Kamińska; letter K section begins.",
+ "rows": [
+  {
+   "text": "Janik Teodor, ul. Kopernika 26 (34/5).",
+   "owner": "Janik Teodor",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "26",
+     "old_number": "34/5"
+    }
+   ]
+  },
+  {
+   "text": "Janikowska Stanisława, ul. Basztowa 4 (122).",
+   "owner": "Janikowska Stanisława",
+   "houses": [
+    {
+     "street": "Basztowa",
+     "number": "4",
+     "old_number": "122"
+    }
+   ]
+  },
+  {
+   "text": "Jankoś Jakób, Maryanna, ul. Zwierzyniecka 17 (41).",
+   "owner": "Jankoś Jakób, Maryanna",
+   "houses": [
+    {
+     "street": "Zwierzyniecka",
+     "number": "17",
+     "old_number": "41"
+    }
+   ]
+  },
+  {
+   "text": "Jankowska Olimpia, ul. Szczepańska 11 (238).",
+   "owner": "Jankowska Olimpia",
+   "houses": [
+    {
+     "street": "Szczepańska",
+     "number": "11",
+     "old_number": "238"
+    }
+   ]
+  },
+  {
+   "text": "Janowska Józefa, ul. Szewska 19 (227).",
+   "owner": "Janowska Józefa",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "19",
+     "old_number": "227"
+    }
+   ]
+  },
+  {
+   "text": "Janowska Marya, ul. Kolejowa 16 (63).",
+   "owner": "Janowska Marya",
+   "houses": [
+    {
+     "street": "Kolejowa",
+     "number": "16",
+     "old_number": "63"
+    }
+   ]
+  },
+  {
+   "text": "Januar Markus i Zlate, ul. Stradomska 17 (21).",
+   "owner": "Januar Markus i Zlate",
+   "houses": [
+    {
+     "street": "Stradomska",
+     "number": "17",
+     "old_number": "21"
+    }
+   ]
+  },
+  {
+   "text": "Januszkiewicz Teodora, ul. Karmelicka 41 (65).",
+   "owner": "Januszkiewicz Teodora",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "41",
+     "old_number": "65"
+    }
+   ]
+  },
+  {
+   "text": "Jarek Błażej i Julja, ul. Dietlowska 26 (105).",
+   "owner": "Jarek Błażej i Julja",
+   "houses": [
+    {
+     "street": "Dietlowska",
+     "number": "26",
+     "old_number": "105"
+    }
+   ]
+  },
+  {
+   "text": "Jarosz Stanisława, ul. Starowiślna 18 i 20 (78).",
+   "owner": "Jarosz Stanisława",
+   "houses": [
+    {
+     "street": "Starowiślna",
+     "number": "18 i 20",
+     "old_number": "78"
+    }
+   ]
+  },
+  {
+   "text": "Jaroszyński Józef, ul. Pawia 1 (1).",
+   "owner": "Jaroszyński Józef",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "1",
+     "old_number": "1"
+    }
+   ]
+  },
+  {
+   "text": "Jarynkiewicz Jakób, Józefa, ul. Łobzowska 35 (107).",
+   "owner": "Jarynkiewicz Jakób, Józefa",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "35",
+     "old_number": "107"
+    }
+   ]
+  },
+  {
+   "text": "Jarynkiewicz Józefa, ul. Szewska 5 (220).",
+   "owner": "Jarynkiewicz Józefa",
+   "houses": [
+    {
+     "street": "Szewska",
+     "number": "5",
+     "old_number": "220"
+    }
+   ]
+  },
+  {
+   "text": "Jasiński Błażej i Agnieszka, ul. Poselska 19 (497).",
+   "owner": "Jasiński Błażej i Agnieszka",
+   "houses": [
+    {
+     "street": "Poselska",
+     "number": "19",
+     "old_number": "497"
+    }
+   ]
+  },
+  {
+   "text": "Jasiński Józef, Maryanna i t. d., ul. Krakowska 63 (34) 65 (35).",
+   "owner": "Jasiński Józef, Maryanna i t. d.",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "63",
+     "old_number": "34"
+    },
+    {
+     "street": "Krakowska",
+     "number": "65",
+     "old_number": "35"
+    }
+   ]
+  },
+  {
+   "text": "Jaszczurowski Józef, ul. Jagiellońska 9 (205).",
+   "owner": "Jaszczurowski Józef",
+   "houses": [
+    {
+     "street": "Jagiellońska",
+     "number": "9",
+     "old_number": "205"
+    }
+   ]
+  },
+  {
+   "text": "Jaworska Paulina, Rynek główny 23 (17).",
+   "owner": "Jaworska Paulina",
+   "houses": [
+    {
+     "street": "Rynek główny",
+     "number": "23",
+     "old_number": "17"
+    }
+   ]
+  },
+  {
+   "text": "Jaworska Wanda, ul. Pawia 13 (143).",
+   "owner": "Jaworska Wanda",
+   "houses": [
+    {
+     "street": "Pawia",
+     "number": "13",
+     "old_number": "143"
+    }
+   ]
+  },
+  {
+   "text": "Jendel Helena, ul. Garncarska 6 (20).",
+   "owner": "Jendel Helena",
+   "houses": [
+    {
+     "street": "Garncarska",
+     "number": "6",
+     "old_number": "20"
+    }
+   ]
+  },
+  {
+   "text": "Jezierski Antoni i Karolina, ul. Szpitalna 9 (399).",
+   "owner": "Jezierski Antoni i Karolina",
+   "houses": [
+    {
+     "street": "Szpitalna",
+     "number": "9",
+     "old_number": "399"
+    }
+   ]
+  },
+  {
+   "text": "Jędrzejek Florentyna, ul Łobzowska 29 (106).",
+   "owner": "Jędrzejek Florentyna",
+   "houses": [
+    {
+     "street": "Łobzowska",
+     "number": "29",
+     "old_number": "106"
+    }
+   ]
+  },
+  {
+   "text": "John August Alfred, ul. Lubicz 15 (9/10).",
+   "owner": "John August Alfred",
+   "houses": [
+    {
+     "street": "Lubicz",
+     "number": "15",
+     "old_number": "9/10"
+    }
+   ]
+  },
+  {
+   "text": "John Juliusz August i Matylda, ul. Stolarska 13 (480).",
+   "owner": "John Juliusz August i Matylda",
+   "houses": [
+    {
+     "street": "Stolarska",
+     "number": "13",
+     "old_number": "480"
+    }
+   ]
+  },
+  {
+   "text": "John Juljusz August, ul. Krakowska 18 (91).",
+   "owner": "John Juljusz August",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "18",
+     "old_number": "91"
+    }
+   ]
+  },
+  {
+   "text": "Josephsthal Lebel, ul. Estery 14 (122).",
+   "owner": "Josephsthal Lebel",
+   "houses": [
+    {
+     "street": "Estery",
+     "number": "14",
+     "old_number": "122"
+    }
+   ]
+  },
+  {
+   "text": "Judkiewicz Juda, ul. Mostowa 10 (330b) 12 (330a).",
+   "owner": "Judkiewicz Juda",
+   "houses": [
+    {
+     "street": "Mostowa",
+     "number": "10",
+     "old_number": "330b"
+    },
+    {
+     "street": "Mostowa",
+     "number": "12",
+     "old_number": "330a"
+    }
+   ]
+  },
+  {
+   "text": "Jugendfein Adolf, ul. Szlak 29 (176).",
+   "owner": "Jugendfein Adolf",
+   "houses": [
+    {
+     "street": "Szlak",
+     "number": "29",
+     "old_number": "176"
+    }
+   ]
+  },
+  {
+   "text": "Jurkiewicz Hinde, ul. Podbrzezie 22 (104c).",
+   "owner": "Jurkiewicz Hinde",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "22",
+     "old_number": "104c"
+    }
+   ]
+  },
+  {
+   "text": "Jurkiewicz Hinde, przedtem Dębice Teresa, ul. Podbrzezie (368).",
+   "owner": "Jurkiewicz Hinde, przedtem Dębice Teresa",
+   "houses": [
+    {
+     "street": "Podbrzezie",
+     "number": "",
+     "old_number": "368"
+    }
+   ]
+  },
+  {
+   "text": "Kabat Marya, ul. Straszewskiego 17 (9).",
+   "owner": "Kabat Marya",
+   "houses": [
+    {
+     "street": "Straszewskiego",
+     "number": "17",
+     "old_number": "9"
+    }
+   ]
+  },
+  {
+   "text": "Kacerz Władysław, Karolina, ul. Warszawska 11 (142).",
+   "owner": "Kacerz Władysław, Karolina",
+   "houses": [
+    {
+     "street": "Warszawska",
+     "number": "11",
+     "old_number": "142"
+    }
+   ]
+  },
+  {
+   "text": "Kachane Perla, Plac Nowy 5 (114).",
+   "owner": "Kachane Perla",
+   "houses": [
+    {
+     "street": "Plac Nowy",
+     "number": "5",
+     "old_number": "114"
+    }
+   ]
+  },
+  {
+   "text": "Kachane Perla, ul. Józefa 12 (252).",
+   "owner": "Kachane Perla",
+   "houses": [
+    {
+     "street": "Józefa",
+     "number": "12",
+     "old_number": "252"
+    }
+   ]
+  },
+  {
+   "text": "Kachane Race, ul. Krakowska 4 (98) 8 (96).",
+   "owner": "Kachane Race",
+   "houses": [
+    {
+     "street": "Krakowska",
+     "number": "4",
+     "old_number": "98"
+    },
+    {
+     "street": "Krakowska",
+     "number": "8",
+     "old_number": "96"
+    }
+   ]
+  },
+  {
+   "text": "Kaczmarski Jan Kanty, ul. św. Marka 6 (257).",
+   "owner": "Kaczmarski Jan Kanty",
+   "houses": [
+    {
+     "street": "św. Marka",
+     "number": "6",
+     "old_number": "257"
+    }
+   ]
+  },
+  {
+   "text": "Kaczmarski Jan Kanty, ul. Grodzka 32 (67).",
+   "owner": "Kaczmarski Jan Kanty",
+   "houses": [
+    {
+     "street": "Grodzka",
+     "number": "32",
+     "old_number": "67"
+    }
+   ]
+  },
+  {
+   "text": "Kaczorowski Karol, ul. Kopernika 26 (34/5).",
+   "owner": "Kaczorowski Karol",
+   "houses": [
+    {
+     "street": "Kopernika",
+     "number": "26",
+     "old_number": "34/5"
+    }
+   ]
+  },
+  {
+   "text": "Kaden Gustaw, ul. Karmelicka 46 (50).",
+   "owner": "Kaden Gustaw",
+   "houses": [
+    {
+     "street": "Karmelicka",
+     "number": "46",
+     "old_number": "50"
+    }
+   ]
+  },
+  {
+   "text": "Kałuski Mikołaj, Małgorzata, ul Blichowa 1 (62).",
+   "owner": "Kałuski Mikołaj, Małgorzata",
+   "houses": [
+    {
+     "street": "Blichowa",
+     "number": "1",
+     "old_number": "62"
+    }
+   ]
+  },
+  {
+   "text": "Kałużyński Jan, Piotr, Juljan, ul. Pędzichów 16 (95).",
+   "owner": "Kałużyński Jan, Piotr, Juljan",
+   "houses": [
+    {
+     "street": "Pędzichów",
+     "number": "16",
+     "old_number": "95"
+    }
+   ]
+  },
+  {
+   "text": "Kamińska Józefa, Plac Matejki 3 (119).",
+   "owner": "Kamińska Józefa",
+   "houses": [
+    {
+     "street": "Plac Matejki",
+     "number": "3",
+     "old_number": "119"
+    }
+   ]
+  }
+ ]
+}
