@@ -1,0 +1,14 @@
+{"id": "miejsce-debniki", "name": "Dębniki", "kind": "dawna_wies", "district": 8,
+ "text": "Dębniki były osobną wsią na prawym brzegu Wisły, wzmiankowaną po raz pierwszy w 1254 r.; w drugiej połowie XVI w. należały do wielkorządów krakowskich [1]. Do Krakowa włączono je w 1909 r. jako XI dzielnicę katastralną [1]. W latach 1889–1919 przy ul. Barskiej 12 działała fabryka pieców kaflowych Józefa Niedźwieckiego, wytwarzająca także ceramikę artystyczną [1]. Od 1938 r. do końca wojny w domu przy ul. Tynieckiej 10 mieszkał Karol Wojtyła [1].",
+ "sources": [{"title": "Wikipedia: Dębniki (Kraków) (wersja 80671564)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=D%C4%99bniki_%28Krak%C3%B3w%29&oldid=80671564"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/D%C4%99bniki_%28Krak%C3%B3w%29",
+ "facts": [
+  "first mention 1254: \"Pierwsze wzmianki o Dębnikach, wcześniej znanych jako oddzielna wieś, pochodzą z 1254 r.\"",
+  "right bank: \"Położone są na prawym, południowym brzegu Wisły\"",
+  "wielkorządy: \"Wieś położona w drugiej połowie XVI wieku w powiecie szczyrzyckim województwa krakowskiego, należała do wielkorządów krakowskich\"",
+  "incorporated 1909: \"Dębniki zostały włączone do Krakowa w 1909 r. jako XI dzielnica katastralna.\"",
+  "factory: \"W 1889 r. przy ul. Barskiej 12 powstałą Fabryka Pieców Kaflowych Józefa Niedźwieckiego i Spółki, produkująca ceramikę użyteczną i artystyczną.\" ... \"fabryka została zlikwidowana w 1919 r.\"",
+  "Wojtyła: \"W 1938 r. do domu Feliksa Kaczorowskiego, na ul. Tynieckiej 10 wprowadził się Karol Wojtyła i mieszkał tam do zakończenia wojny.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

@@ -1,0 +1,10 @@
+{"id": "miejsce-zbydniowice", "name": "Zbydniowice", "kind": "dawna_wies", "district": 10,
+ "text": "Zbydniowice, dawniej osobna wieś, zostały włączone do Krakowa 1 stycznia 1986 r., choć 20 ha ich gruntów należało do miasta już od 1 stycznia 1973 r. [1] Leży tu najdalej na południe wysunięty skrawek Krakowa, którego granicę wyznacza rzeka Wilga. [1]",
+ "sources": [{"title": "Wikipedia: Zbydniowice (wersja 79010776)", "url": "https://pl.wikipedia.org/w/index.php?title=Zbydniowice&oldid=79010776"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Zbydniowice",
+ "facts": [
+  "incorporation: 'Włączone do Krakowa 1 stycznia 1986, choć 20 ha wsi Zbydniowice włączono do Krakowa już 1 stycznia 1973'",
+  "southernmost: 'W Zbydniowicach znajduje się najdalej na południe wysunięty fragment terenu, należący do granic administracyjnych Krakowa, którego granicą przebiega rzeka Wilga.'",
+  "the cached article is a stub (764 characters): no earliest mention or owners given, so point 1 is limited to 'wieś'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

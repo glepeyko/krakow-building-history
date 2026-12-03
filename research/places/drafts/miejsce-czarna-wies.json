@@ -1,0 +1,14 @@
+{"id": "miejsce-czarna-wies", "name": "Czarna Wieś", "kind": "dawna_wies", "district": 5,
+ "text": "Czarna Wieś była wsią królewską lokowaną na prawie niemieckim, po raz pierwszy wzmiankowaną w 1358 r., a w 1673 r. włączoną do jurydyki Garbary, podległej Krakowowi [1]. Do miasta przyłączono ją jako XIV dzielnicę katastralną, razem z przysiółkiem Kawiory [1]. Na jej gruntach założono w 1885 r. Park Krakowski, a w latach 1888–1889 Park im. Henryka Jordana [1]. W okresie międzywojennym powstały tu m.in. główny budynek Akademii Górniczo-Hutniczej, gmach Biblioteki Jagiellońskiej i Muzeum Narodowe [1].",
+ "sources": [{"title": "Wikipedia: Czarna Wieś (Kraków) (wersja 79889989)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Czarna_Wie%C5%9B_%28Krak%C3%B3w%29&oldid=79889989"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Czarna_Wie%C5%9B_%28Krak%C3%B3w%29",
+ "facts": [
+  "\"Czarna Wieś była wzmiankowana po raz pierwszy jako własność królewska w 1358, lokowana na prawie niemieckim.\"",
+  "\"W 1673 włączona została do jurydyki Garbary, podlegającej Krakowowi.\"",
+  "Incorporation year CONFLICT in the article: lead \"W 1909 roku przyłączona do Krakowa jako XIV dzielnica katastralna.\" vs history \"Czarna Wieś została włączona do Krakowa w 1910 jako XIV dzielnica katastralna.\" — year left out of the text.",
+  "\"Przysiółkiem Czarnej Wsi od XIV wieku były Kawiory, włączone wraz z nią do Krakowa do XIV dzielnicy katastralnej.\"",
+  "\"Na gruntach Czarnej Wsi powstały do dziś istniejące parki: w 1885 – Park Krakowski (założony przez Stanisława Rehmana), w latach 1888–1889 – ... Park im. Henryka Jordana\"",
+  "\"W okresie międzywojennym na terenie Czarnej Wsi wybudowano szereg monumentalnych gmachów: Szkoły Przemysłowej, w latach 1923–1935 głównego budynku Akademii Górniczo-Hutniczej, ... w latach 1931–1939 Biblioteki Jagiellońskiej, w latach 1934-1939 Muzeum Narodowego.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

@@ -1,0 +1,15 @@
+{"id": "miejsce-mogila", "name": "Mogiła", "kind": "dawna_wies", "district": 18,
+ "text": "W 1222 r. biskup krakowski Iwo Odrowąż podarował cystersom wieś Clara Tumba i ufundował kościół; nazwa Mogiła pojawia się w dokumentach po raz pierwszy w 1291 r., a w drugiej połowie XVI w. była to wieś duchowna opactwa cystersów [1]. Według legendy nazwa wiąże się z kopcem usypanym dla Wandy, córki Kraka – w Mogile znajduje się Kopiec Wandy [1]. W 1949 r. na polach w północnej części wsi rozpoczęto budowę Nowej Huty, a 1 stycznia 1951 r. obszar gminy Mogiła, poza gromadą Prusy, włączono do Krakowa [1]. Zabytkami są tu m.in. opactwo cystersów oraz modrzewiowy kościół św. Bartłomieja z XV wieku [1].",
+ "sources": [{"title": "Wikipedia: Mogiła (Kraków) (wersja 80823956)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Mogi%C5%82a_%28Krak%C3%B3w%29&oldid=80823956"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Mogi%C5%82a_%28Krak%C3%B3w%29",
+ "facts": [
+  "1222: \"W 1222 roku biskup krakowski Iwo Odrowąż podarował wieś Clara Tumba cystersom oraz ufundował kościół.\"",
+  "1291: \"W 1291 roku po raz pierwszy w dokumentach pojawia się nazwa Mogiła.\"",
+  "16th c.: \"Wieś duchowna, własność Opactwa Cystersów w Mogile położona była w drugiej połowie XVI wieku w powiecie proszowskim\"",
+  "legend: \"Nazwa miejscowości według legendy wiąże się z Wandą, córką legendarnego władcy Krakowa – Kraka ... W pobliżu miejsca, gdzie zostało odnalezione jej ciało, usypano mogiłę.\"; \"W Mogile znajduje się Kopiec Wandy\"",
+  "Nowa Huta: \"W 1949 roku na polach w północnej części Mogiły rozpoczęto budowę Nowej Huty.\"",
+  "1951: \"1 stycznia 1951, podobnie jak reszta Nowej Huty, cały obszar gminy Mogiła z wyjątkiem gromady Prusy został włączony w granice Krakowa.\"",
+  "monuments: \"Opactwo Cystersów z XIII, XIV, XVIII wieku\"; \"modrzewiowy Kościół pw. św. Bartłomieja z XV wieku\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

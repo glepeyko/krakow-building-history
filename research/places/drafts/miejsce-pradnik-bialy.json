@@ -1,0 +1,14 @@
+{"id": "miejsce-pradnik-bialy", "name": "Prądnik Biały", "kind": "dawna_wies", "district": 4,
+ "text": "Wieś Prądnik, zapisana około 1123 roku jako Prutnic, należała do biskupów krakowskich, a w 1220 roku biskup Iwo Odrowąż założył tu pierwszy szpital w Krakowie, prowadzony przez zakon Ducha Świętego [1]. Tutejsza biała mąka i chleb prądnicki były sławne, a w 1547 roku biskup Samuel Maciejowski zbudował renesansowy pałac, letnią rezydencję biskupów, w której toczą się rozmowy z „Dworzanina polskiego” Łukasza Górnickiego [1]. Ustawa o Wielkim Krakowie z 1909 roku objęła dużą część wsi, a resztę włączono do Krakowa w 1941 roku [1]. Na fundamentach pałacu biskupiego na początku XIX wieku wzniesiono dwór, dziś Dworek Białoprądnicki, centrum kulturalne okolicy [1].",
+ "sources": [{"title": "Wikipedia: Prądnik Biały (wersja 80625597)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Pr%C4%85dnik_Bia%C5%82y&oldid=80625597"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Pr%C4%85dnik_Bia%C5%82y",
+ "facts": [
+  "c. 1123: \"W najstarszym zapisie z ok. 1123 r. nosiła nazwę Prutnic i należała do biskupów krakowskich.\"",
+  "hospital: \"W 1220 r. biskup krakowski Iwo Odrowąż założył na jej terenie pierwszy szpital w Krakowie, prowadzony przez Zakon Kanoników Ducha Św. De Saxia.\"",
+  "bread: \"Sławna była tutejsza biała mąka i chleb, zwany prądnickim.\"",
+  "palace: \"w 1547 r. bp Samuel Maciejowski wybudował renesansowy pałac z ogrodem stanowiący letnią rezydencję biskupów krakowskich ... To tutaj właśnie toczą się erudycyjne rozmowy bohaterów dzieła Górnickiego „Dworzanin polski”\"",
+  "incorporation: \"Ustawa o Wielkim Krakowie weszła w życie w 1909 roku i objęła ona m.in. dużą część ówczesnego Prądnika Białego (mniej więcej do dzisiejszej ul. Opolskiej). Pozostała część wsi została włączona do Krakowa w 1941 roku.\"",
+  "manor: \"Na początku XIX wieku ... na fundamentach dawnego pałacu biskupiego wzniesiono obecny dwór z oficynami\"; \"Zespół dworsko-parkowy Dworek Białoprądnicki stanowi centrum kulturalne Prądnika Białego.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

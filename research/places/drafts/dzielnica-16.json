@@ -1,0 +1,21 @@
+{
+ "id": "dzielnica-16",
+ "name": "Bieńczyce",
+ "kind": "dzielnica",
+ "district": 16,
+ "text": "Dzielnica XVI Bieńczyce do 1990 r. wchodziła w skład dzielnicy Nowa Huta [1]. Poza Bieńczycami obejmuje osiedla, m.in. Kalinowe, Strusia, Wysokie, Złotej Jesieni, Przy Arce, Na Lotnisku, Albertyńskie, Jagiellońskie, Kazimierzowskie, Kościuszkowskie i Niepodległości [1]. Urząd dzielnicy mieści się na os. Kalinowym 4 [1].",
+ "sources": [
+  {
+   "title": "Wikipedia: Dzielnica XVI Bieńczyce (wersja 80188161)",
+   "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_XVI_Bie%C5%84czyce&oldid=80188161"
+  }
+ ],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_XVI_Bie%C5%84czyce",
+ "facts": [
+  "\"Do 1990 r. wchodziła w skład dzielnicy Nowa Huta.\"",
+  "Units: \"Bieńczyce, Osiedle Albertyńskie, Osiedle Jagiellońskie, Osiedle Kalinowe, Osiedle Kazimierzowskie, Osiedle Kościuszkowskie, Osiedle Na Lotnisku, Osiedle Niepodległości, Osiedle Przy Arce, Osiedle Strusia, Osiedle Wysokie, Osiedle Złotej Jesieni\"",
+  "\"Siedziba urzędu Dzielnicy XVI Bieńczyce w Krakowie na osiedlu Kalinowym 4\""
+ ],
+ "status": "ai_draft_unverified",
+ "researched_at": "2026-12-03"
+}

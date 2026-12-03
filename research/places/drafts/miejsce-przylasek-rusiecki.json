@@ -1,0 +1,13 @@
+{"id": "miejsce-przylasek-rusiecki", "name": "Przylasek Rusiecki", "kind": "dawna_wies", "district": 18,
+ "text": "Przylasek Rusiecki powstał jako wieś na wykarczowanym terenie lasu należącego do Ruszczy; pierwsze informacje o wiosce Las Rusiecki pochodzą z 1782 roku [1]. Przez wieki była ona kolejno własnością Branickich, Badenich i Popielów, a w 1973 r. przyłączono ją do Krakowa [1]. Kilkanaście tutejszych zbiorników wodnych powstało po zalaniu wyrobisk żwirowni; nad jednym z nich jest plaża z kąpieliskiem, a pozostałe służą wędkarzom [1].",
+ "sources": [{"title": "Wikipedia: Przylasek Rusiecki (wersja 80991048)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Przylasek_Rusiecki&oldid=80991048"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Przylasek_Rusiecki",
+ "facts": [
+  "origin: \"Wieś powstała na terenie wykarczowanego lasu należącego do Ruszczy.\"",
+  "1782: \"Pierwsze informacje o istnieniu wioski Las Rusiecki pochodzą z 1782.\"",
+  "owners: \"Przez wieki stanowiła ona kolejno własność rodzin: Branickich, Badenich i Popielów.\"",
+  "1973: \"W 1973 miejscowość została przyłączona do Krakowa.\"",
+  "lakes: \"W Przylasku znajduje się kilkanaście zbiorników wodnych, powstałych po zalaniu wyrobisk żwirowni. Nad jednym z nich znajduje się plaża z kąpieliskiem, zmodernizowanym w 2021, a pozostałe to tereny wędkarskie.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

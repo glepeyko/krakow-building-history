@@ -1,0 +1,15 @@
+{"id": "miejsce-ludwinow", "name": "Ludwinów", "kind": "dawna_wies", "district": 8,
+ "text": "Tereny Ludwinowa, położone na prawym brzegu Wisły przy ujściu Wilgi, pojawiają się w źródłach w 1377 r. pod nazwą Błonie; działał tu folwark biskupów krakowskich z cegielnią, wapiennikiem, stawami i młynem [1]. Około 1732 r. biskup Konstanty Felicjan Szaniawski przekazał wieś jako uposażenie seminarium duchownego na Stradomiu i właśnie w akcie jej nabycia po raz pierwszy pojawiła się nazwa Ludwinów [1]. Z części wsi i kilku domów nad Wisłą powstało w 1785 r. miasto Podgórze, a w 1887 r. zbudowano pierwszy drewniany most łączący Ludwinów z Krakowem [1]. W ramach projektu Wielkiego Krakowa prezydenta Juliusza Leo Ludwinów stał się IX dzielnicą katastralną miasta [1].",
+ "sources": [{"title": "Wikipedia: Ludwinów (Kraków) (wersja 81106048)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Ludwin%C3%B3w_%28Krak%C3%B3w%29&oldid=81106048"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Ludwin%C3%B3w_%28Krak%C3%B3w%29",
+ "facts": [
+  "location: \"część Krakowa, leżąca na prawym brzegu Wisły, wzdłuż rzeki Wilgi, przy jej ujściu do Wisły\"",
+  "1377: \"Tereny obecnego Ludwinowa po raz pierwszy pojawiły się we wzmiankach w 1377 r. pod nazwą Błonie.\"",
+  "folwark: \"W Błoniu funkcjonował folwark biskupów krakowskich z cegielnią, wapiennikiem, stawami rybnymi i młynem na Wildze.\"",
+  "Szaniawski: \"biskupa Konstantego Felicjana Szaniawskiego herbu Junosza, który ok. 1732 r. przekazał ją jako uposażenie założonemu przez siebie seminarium duchownemu na krakowskim Stradomiu ... W akcie nabycia wsi przez biskupa po raz pierwszy pojawia się nazwa Ludwinów.\"",
+  "Podgórze (quoted Słownik geograficzny in the article): \"W roku 1785 powstało z części tej wsi i kilku domów nad Wisłą zwanych Podgórzem miasto Podgórze.\"",
+  "bridge: \"W 1887 r. wybudowany został pierwszy drewniany most łączący Ludwinów z Krakowem.\"",
+  "incorporation: lead says \"1 kwietnia 1911 została włączona do Krakowa jako jego IX dzielnica katastralna\", history section says \"19 października 1910 ... Ludwinów został włączony do Krakowa jako IX dzielnica katastralna\" — the article contradicts itself, so the date is left out of the text"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

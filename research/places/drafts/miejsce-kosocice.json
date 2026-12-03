@@ -1,0 +1,13 @@
+{"id": "miejsce-kosocice", "name": "Kosocice", "kind": "dawna_wies", "district": 10,
+ "text": "Kosocice to dawna wieś na wzgórzach Pogórza Wielickiego, około 9 km na południowy wschód od centrum Krakowa, z jedną z najstarszych parafii w diecezji krakowskiej, poświadczoną pewnie w 1236 roku [1]. Obecny kościół św. Marii Magdaleny pochodzi z początku XX w. i stanął na miejscu spalonego [1]. Niedaleko kościoła zachowały się dwa XIX-wieczne forty, Kosocice i Barycz, które odegrały dużą rolę w odparciu rosyjskiej ofensywy w grudniu 1914 roku [1]. Do Krakowa Kosocice włączono 1 stycznia 1973 roku [1].",
+ "sources": [{"title": "Wikipedia: Kosocice (wersja 80713575)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Kosocice&oldid=80713575"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Kosocice",
+ "facts": [
+  "location: \"Kosocice leżą wśród pagórkowatych wzniesień Pogórza Wielickiego, w odległości ok. 9 km na południowy wschód od centrum Krakowa.\"",
+  "parish: \"parafia kosocicka i kościół św. Marii Magdaleny (nowy, pochodzący z początku XX w., wybudowany na miejscu spalonego) jest jedną z najstarszych w diecezji krakowskiej\"",
+  "1236: \"wskazuje rok 1236 jako pewny, w którym istniała już kosocicka fara\"",
+  "forts: \"Niedaleko kosocickiej fary zachowały się do dziś dwa XIX-wieczne forty (Fort 50 ½ W Kosocice i Fort 50 ½ O Barycz), które odegrały dużą rolę w odparciu ofensywy rosyjskiej w grudniu 1914 r.\"",
+  "incorporated: \"dawna wieś włączona do miasta 1 stycznia 1973\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

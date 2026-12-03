@@ -1,0 +1,10 @@
+{"id": "miejsce-wegrzynowice", "name": "Węgrzynowice", "kind": "dawna_wies", "district": 17,
+ "text": "Węgrzynowice wzmiankowano po raz pierwszy w 1385 r., a w 1398 r. S. Rosłowicz przekazał wieś benedyktynom z Tyńca. [1] Pod koniec XVIII w. należała do skarbu państwa, a w 1790 r. przeszła w ręce prywatne. [1] Do Krakowa Węgrzynowice przyłączono 1 stycznia 1986 r. jako osiedle dzielnicy Nowa Huta, a od 2006 r. należą do Dzielnicy XVII Wzgórza Krzesławickie. [1]",
+ "sources": [{"title": "Wikipedia: Węgrzynowice (Kraków) (wersja 78987356)", "url": "https://pl.wikipedia.org/w/index.php?title=W%C4%99grzynowice_%28Krak%C3%B3w%29&oldid=78987356"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/W%C4%99grzynowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "1385, 1398 Tyniec: 'Pierwsze wzmianki pochodzą z 1385 roku. W 1398 roku S. Rosłowicz przekazuje wieś klasztorowi Benedyktynów w Tyńcu.'",
+  "state, 1790 private: 'Pod koniec XVIII wieku wieś należy do skarbu państwa, a w 1790 roku w rękach prywatnych.'",
+  "1986, 2006: 'Węgrzynowice zostały przyłączone do Krakowa 1 stycznia 1986 roku, jako osiedle dzielnicy Nowa Huta.' 'Od 2006 roku należą do dzielnicy XVII Wzgórza Krzesławickie.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

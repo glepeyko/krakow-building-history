@@ -1,0 +1,15 @@
+{"id": "miejsce-pychowice", "name": "Pychowice", "kind": "dawna_wies", "district": 8,
+ "text": "Pychowice, położone przy ujściu Potoku Pychowickiego do Wisły, wzmiankowano po raz pierwszy w 1254 roku w opisie wsi Dębniki [1]. W XVI wieku wieś należała do dóbr prestymonialnych kapituły katedralnej krakowskiej, a w 1581 roku liczyła 4 łany kmiece i 6 zagród z rolą [1]. Do Krakowa włączyły ją w 1941 roku niemieckie władze okupacyjne, a po wojnie decyzję tę utrzymano [1]. Z czasów Twierdzy Kraków zostały tu nieczynne tunele zwane kawernami, a przy ul. Tynieckiej 106 stoi wpisany do rejestru zabytków zespół dworsko-parkowy z przełomu XIX i XX wieku [1].",
+ "sources": [{"title": "Wikipedia: Pychowice (wersja 80945426)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Pychowice&oldid=80945426"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Pychowice"
+,
+ "facts": [
+  "location: \"Położony u ujścia Potoku Pychowickiego do Wisły\"",
+  "1254: \"Pierwsza wzmianka o wsi Pychowice pojawiła się w 1254 roku w opisie wsi Dębniki.\"",
+  "1581 / chapter: \"W 1581 wieś liczyła 4 łany kmiecie, 6 zagród z rolą ... W tym okresie należała do dóbr prestymonialnych kapituły katedralnej krakowskiej\"",
+  "1941: \"W 1941 roku, na mocy decyzji niemieckich władz okupacyjnych o rozszerzeniu granic miasta Krakowa, Pychowice stały się jego częścią. Po wojnie decyzję utrzymano w mocy.\"",
+  "caverns: \"znajduje się kilka nieczynnych tuneli zwanych kawernami ... będących pozostałością po fortyfikacjach twierdzy Kraków\"",
+  "manor: \"zespół dworsko-parkowy w Pychowicach z przełomu XIX i XX wieku przy ul. Tynieckiej 106 ... (nr A-702)\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

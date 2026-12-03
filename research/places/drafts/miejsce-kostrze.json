@@ -1,0 +1,11 @@
+{"id": "miejsce-kostrze", "name": "Kostrze", "kind": "dawna_wies", "district": 8,
+ "text": "Kostrze to dawna podkrakowska wieś na południowo-zachodnich zboczach wzgórza Solnik, przy drodze z Krakowa do Tyńca (ul. Tyniecka), której dzieje sięgają XIV wieku [1]. Do Krakowa przyłączono ją w 1941 r. jako XXX dzielnicę katastralną [1]. Na tutejszych łąkach znajduje się stanowisko kosaćca syberyjskiego [1].",
+ "sources": [{"title": "Wikipedia: Kostrze (wersja 69497010)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Kostrze&oldid=69497010"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Kostrze",
+ "facts": [
+  "location: \"położone malowniczo na południowo-zachodnich zboczach wzgórza Solnik, przy drodze prowadzącej z centrum Krakowa do Tyńca (ul. Tyniecka)\"",
+  "14th c. / 1941: \"Ta niegdyś podkrakowska wieś została przyłączona do Krakowa w 1941, jako XXX dzielnica katastralna, posiada długie i bogate dzieje sięgające XIV wieku.\"",
+  "iris (image caption): \"Łąki w Kostrzu ze stanowiskiem kosaćca syberyjskiego\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

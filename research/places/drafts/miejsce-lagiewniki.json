@@ -1,0 +1,12 @@
+{"id": "miejsce-lagiewniki", "name": "Łagiewniki", "kind": "dawna_wies", "district": 9,
+ "text": "Łagiewniki założono w 1373 r., a ich nazwa pochodzi od słowa łagiewnik, oznaczającego bednarza, słodownika, piwowara lub miodosytnika; w drugiej połowie XVI w. była to wieś królewska w kluczu myślenickim, uposażeniu kasztelanów krakowskich. [1] Na przełomie XIX i XX w., po odkryciu złóż iłów łupkowych i gipsu, okolica stała się dużym okręgiem przemysłowym z cegielniami i młynami. [1] W latach 1889–1893 powstał tu klasztor Sióstr Matki Bożej Miłosierdzia, a w 1941 r. Łagiewniki razem z Borkiem Fałęckim włączono do Krakowa. [1] Dziś są znane przede wszystkim z sanktuarium Bożego Miłosierdzia, do którego pielgrzymowali papieże Jan Paweł II, Benedykt XVI i Franciszek. [1]",
+ "sources": [{"title": "Wikipedia: Łagiewniki (Kraków) (wersja 80625295)", "url": "https://pl.wikipedia.org/w/index.php?title=%C5%81agiewniki_%28Krak%C3%B3w%29&oldid=80625295"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/%C5%81agiewniki_%28Krak%C3%B3w%29",
+ "facts": [
+  "1373, name: 'Osada ta została założona w roku 1373. Nazwa ... pochodzi od słowa łagiewnik oznaczającego bednarza, słodownika, piwowara lub miodosytnika.'",
+  "royal village, klucz myślenicki: 'Wieś królewska położona była w drugiej połowie XVI wieku w powiecie szczyrzyckim ... Wchodziła w skład klucza myślenickiego, stanowiącego uposażenie kasztelanów krakowskich'",
+  "industry: 'kiedy na przełomie XIX i XX wieku odkryto złoża iłów łupkowych i gipsu, okolica ta stała się dużym okręgiem przemysłowym w Krakowie. Budowano młyny, piekarnie, cegielnie'",
+  "convent, 1941: 'W latach 1889–1893 przy obecnej ul. Siostry Faustyny powstał klasztor Sióstr Matki Bożej Miłosierdzia.' 'W roku 1941 Łagiewniki wraz z Borkiem Fałęckim włączono do miasta Krakowa.'",
+  "sanctuary, popes: 'Znane są z sanktuarium Bożego Miłosierdzia. Do Łagiewnik pielgrzymowali papieże Jan Paweł II, Benedykt XVI oraz Franciszek.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

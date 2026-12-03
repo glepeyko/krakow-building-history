@@ -1,0 +1,12 @@
+{"id": "dzielnica-02", "name": "Grzegórzki", "kind": "dzielnica", "district": 2,
+ "text": "Dzielnica II Grzegórzki wzięła nazwę od wsi Grzegórzki, którą w 1910 r. włączono w granice Krakowa [1]. Do 1990 r. jej obszar należał do dzielnicy Śródmieście [1]. W jej skład wchodzą Grzegórzki, Dąbie, Olsza, Wesoła i Osiedle Oficerskie [1]. Od południa sięga Wisły, a od wschodu częściowo biegnie wzdłuż rzeki Białuchy [1].",
+ "sources": [{"title": "Wikipedia: Dzielnica II Grzegórzki (wersja 80188089)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_II_Grzeg%C3%B3rzki&oldid=80188089"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_II_Grzeg%C3%B3rzki",
+ "facts": [
+  "Name and 1910: \"Nazwa pochodzi od wsi Grzegórzki, włączonej w 1910 roku w granice miasta.\"",
+  "Until 1990: \"Do 1990 roku w dzielnicy Śródmieście.\"",
+  "Units: \"Dąbie, Grzegórzki, Olsza, Osiedle Oficerskie, Wesoła\"",
+  "Borders: \"z Dzielnicą XIII graniczy na odcinku – od ujścia rzeki Białuchy do rzeki Wisły w kierunku zachodnim środkiem rzeki Wisły\"; \"dalej na południe wschodnią stroną rzeki Białuchy do jej ujścia do rzeki Wisły\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

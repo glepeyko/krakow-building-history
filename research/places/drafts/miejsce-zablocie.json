@@ -1,0 +1,13 @@
+{"id": "miejsce-zablocie", "name": "Zabłocie", "kind": "dawna_wies", "district": 13,
+ "text": "Nazwa Zabłocie, oznaczająca teren „za błotem”, pojawia się w źródłach w 1334 r.; w XIV w. Kazimierz Wielki sprzedał miastu Kazimierz leżącą tu wieś Czyżową, a nad Wisłą powstał port do handlu solą z Wieliczki. [1] Od 1784 r. Zabłocie stanowiło wschodnią część miasta Podgórza i razem z nim w 1915 r. zostało przyłączone do Krakowa. [1] Na przełomie XIX i XX w. stało się dzielnicą przemysłową, a w czasie okupacji w tutejszych zakładach, m.in. w fabryce „Emalia” Oskara Schindlera, pracowali więźniowie getta i obozu w Płaszowie. [1] Po 1989 r. okolica podupadła, a od końca lat 90. XX w. trwa jej rewitalizacja. [1]",
+ "sources": [{"title": "Wikipedia: Zabłocie (Kraków) (wersja 80037342)", "url": "https://pl.wikipedia.org/w/index.php?title=Zab%C5%82ocie_%28Krak%C3%B3w%29&oldid=80037342"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Zab%C5%82ocie_%28Krak%C3%B3w%29",
+ "facts": [
+  "name, 1334: 'Nazwa „Zabłocie” oznacza teren położony „za błotem” i po raz pierwszy pojawiła się w źródłach w 1334 roku'",
+  "Czyżowa sold, salt port: 'król Kazimierz Wielki stopniowo (w 1357 i 1370 roku) sprzedał miastu Kazimierz wieś Czyżową, leżącą na terenie współczesnego Zabłocia' 'W tym okresie zbudowano na Zabłociu port nad Wisłą, który umożliwiał handel na większą skalę wydobywaną w Wieliczce solą kamienną.'",
+  "1784 part of Podgórze, 1915: 'dawna wieś będąca od 1784 wschodnią częścią miasta Podgórza' 'W 1915 Zabłocie, wraz z Podgórzem, zostało przyłączone do miasta Krakowa.'",
+  "industrial: 'Okres największego rozwoju tego terenu przypada na przełom XIX i XX wieku, kiedy to powstają zakłady kolejowe i przemysłowe'",
+  "WWII forced labour: 'od 1942 roku doprowadzano tam grupy robotników z krakowskiego getta, a po jego likwidacji w marcu 1943, z obozu płaszowskiego' ... 'Fabryce Naczyń Emaliowanych Oskara Schindlera „Emalia”'",
+  "decline, revitalisation: 'Po 1989 ... okolica podupadła. Od końca lat 90. XX wieku podjęto działania mające na celu rewitalizację'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

@@ -1,0 +1,16 @@
+{"id": "miejsce-piasek", "name": "Piasek", "kind": "dawna_wies", "district": 1,
+ "text": "Piasek to dawna jurydyka na zachód od bramy Szewskiej, pierwotnie zwana Garbarami od osiadłych tu krakowskich garbarzy; w XIV w. były tu osady królewskie, a w 1363 r. Kazimierz Wielki sprzedał Krakowowi prawo sądowe w tych wsiach [1]. Po najeździe arcyksięcia Maksymiliana Habsburga w 1587 r., gdy garbarze kontaktowali się z nieprzyjacielem, miasto spaliło przedmieście w odwecie [1]. Garbary jako jedyna jurydyka miały własny ratusz, zachowany w XVIII-wiecznej formie przy ul. Karmelickiej 12, a nazwa Piasek, wzięta od terenu kościoła karmelitów, utrwaliła się dopiero w XIX wieku [1]. Później Piasek był IV dzielnicą katastralną Krakowa, a w 1994 r. uznano go wraz z innymi częściami śródmieścia za pomnik historii [1].",
+ "sources": [{"title": "Wikipedia: Piasek (Kraków) (wersja 79111059)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Piasek_%28Krak%C3%B3w%29&oldid=79111059"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Piasek_%28Krak%C3%B3w%29",
+ "facts": [
+  "jurydyka: \"Na zachód od bramy Szewskiej rozciągało się przedmieście Garbary, będące jurydyką miejską\"",
+  "Garbary name: \"Pierwotnie obszar ten znany był pod nazwą Garbary, jako że osiedlili się na nim krakowscy garbarze.\"",
+  "1363: \"W XIV w. były tam osady królewskie, takie jak: Czarna Wieś, Czarna Ulica, Pobrzezie. W 1363 król Kazimierz Wielki sprzedał Krakowowi prawo sądowe w wyżej wspomnianych wsiach.\"",
+  "1587: \"najazd arcyksięcia Maksymiliana Habsburga w 1587, kiedy garbarze zdradzili Kraków, kontaktując się z nieprzyjacielem. Uwolniony Kraków zastosował wobec Garbar represje, polegające m.in. na spaleniu przedmieścia\"",
+  "town hall: \"Garbary – jako jedyna jurydyka – posiadały własny ratusz, który znajduje się w swojej XVIII-wiecznej formie przy ul. Karmelickiej 12.\"",
+  "name Piasek: \"Nazwa Piasek utrwaliła się dopiero w XIX w. i pochodzi od określenia „piasek” dla terenu, na którym wznosi się kościół Karmelitów Trzewiczkowych.\"",
+  "IV district / 1994: \"Jest to dawna IV dzielnica katastralna Krakowa.\"; \"W 1994 Piasek wraz ze Starym Miastem, Wawelem, Stradomiem, Kazimierzem, Podgórzem i Nowym Światem został uznany za pomnik historii.\"",
+  "the article gives no incorporation year; 'Później' only orders the facts and could be dropped by the editor"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

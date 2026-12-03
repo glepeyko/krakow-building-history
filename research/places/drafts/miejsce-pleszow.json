@@ -1,0 +1,14 @@
+{"id": "miejsce-pleszow", "name": "Pleszów", "kind": "dawna_wies", "district": 18,
+ "text": "Pleszów był wsią wzmiankowaną po raz pierwszy w 1313 r., lokowaną w 1315 r. na prawie średzkim na mocy przywileju Władysława Łokietka; w 1961 r. odkryto tu bogaty skarb srebrny z licznymi monetami z X i XI wieku [1]. Wieś należała do szlachty i często zmieniała właścicieli, a w XIX w. Kirchmayerowie zbudowali murowany dwór i założyli park ze stawami rybnymi [1]. W 1949 r. na gruntach Pleszowa zaczęto budować kombinat Huty im. Lenina, a w 1951 r. wieś przyłączono do Krakowa [1]. Zachował się klasycystyczny kościół św. Wincentego z lat 1806–1809, z częścią wyposażenia z nieistniejącego krakowskiego kościoła Wszystkich Świętych [1].",
+ "sources": [{"title": "Wikipedia: Pleszów (wersja 78987324)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Plesz%C3%B3w&oldid=78987324"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Plesz%C3%B3w",
+ "facts": [
+  "1313/1315: \"Najstarszą wzmiankę o Pleszowie odnaleziono w dokumencie z 1313, w 1315 wieś była lokowana na podstawie przywileju księcia Władysława Łokietka na prawie średzkim.\"",
+  "hoard: \"w 1961 odkryto na terenie Pleszowa wyjątkowo bogaty skarb srebrny zawierający liczne monety z X i XI w.\"",
+  "owners: \"Wieś stanowiła własność szlachecką i wielokrotnie zmieniała właścicieli\"; \"W XIX w. właścicielami wsi byli Kirchmayerowie, staraniem których wzniesiono nowy murowany dwór oraz założono park ze stawami rybnymi.\"",
+  "steelworks: \"W 1949 na terenach należących do wsi Pleszów rozpoczęto wznoszenie kombinatu metalurgicznego Huty im. Lenina\"",
+  "1951: \"W 1951 Pleszów przyłączono do Krakowa.\"",
+  "church: \"Kościół pw. św. Wincentego, wybudowany w latach 1806–1809 w stylu klasycystycznym, część wyposażenia pochodzi z nieistniejącego krakowskiego kościoła Wszystkich Świętych.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

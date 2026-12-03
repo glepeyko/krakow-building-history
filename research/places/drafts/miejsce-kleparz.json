@@ -1,0 +1,14 @@
+{"id": "miejsce-kleparz", "name": "Kleparz", "kind": "dawna_wies", "district": 1,
+ "text": "Osadnictwo na Kleparzu wiąże się z kościołem św. Floriana, ufundowanym po 1184 r. przez biskupa Gedkę; w 1366 r. Kazimierz Wielki lokował tu na prawie magdeburskim miasto, nazwane od wezwania kościoła Florencją [1]. Miasto słynęło z targów zbożem, płodami rolnymi i bydłem oraz z licznych oberż i zajazdów, a spis z 1632 r. wymienia stajnie na 2380 koni [1]. Pozbawiony murów Kleparz niszczono przy kolejnych oblężeniach Krakowa; w 1792 r. włączono go w granice Krakowa, a prawa miejskie ostatecznie utracił w 1794 roku [1]. W latach 1879–1880 przy placu Matejki, na części dawnego rynku kleparskiego, wzniesiono Gmach Główny Akademii Sztuk Pięknych [1].",
+ "sources": [{"title": "Wikipedia: Kleparz (wersja 81389490)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Kleparz&oldid=81389490"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Kleparz",
+ "facts": [
+  "origin: \"Początek osadnictwa na terenie Kleparza związany jest z ufundowaniem po 1184 r. kościoła św. Floriana przez biskupa krakowskiego Gedkę.\"",
+  "charter: \"Formalnej i pewnej już lokacji miejskiej na prawie magdeburskim dokonał Kazimierz Wielki w 1366 r., nadając miastu nazwę Florencja od wezwania kościoła parafialnego.\"",
+  "markets/inns: \"Na cotygodniowych targach handlowano głównie zbożem i produktami rolnymi, a także bydłem\"; \"O specyfice Kleparza stanowiła duża liczba oberż i zajazdów dla podróżnych, według spisu z roku 1632 w tym miasteczku były stajnie dla 2380 koni.\"",
+  "no walls/sieges: \"miasto leżące na otwartym przedpolu Krakowa nie posiadało murów obronnych ... Oblężenia Krakowa wiązały się ze zniszczeniem Kleparza\"",
+  "incorporation: \"W 1792, zgodnie z zaleceniami Sejmu Wielkiego, włączono miasto w granice administracyjne Krakowa. Ostatecznie prawa miejskie utracił w roku 1794.\"",
+  "ASP: \"w latach 1879–1880 wzniesiono przy placu Jana Matejki (część dawnego rynku Kleparza) Gmach Główny Akademii Sztuk Pięknych\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

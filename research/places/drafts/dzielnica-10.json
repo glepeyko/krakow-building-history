@@ -1,0 +1,22 @@
+{
+ "id": "dzielnica-10",
+ "name": "Swoszowice",
+ "kind": "dzielnica",
+ "district": 10,
+ "text": "Dzielnica X Swoszowice do 1990 r. wchodziła w skład dzielnicy Podgórze [1]. Obejmuje m.in. Swoszowice, Jugowice, Kliny Borkowskie, Opatkowice, Kosocice, Rajsko, Soboniowice, Wróblowice, Zbydniowice, Barycz i Łysą Górę [1]. Znajdują się w niej m.in. osiedla domów jednorodzinnych, np. Jugowice i Kliny [1]. W 2006 r. w jej obrębie utworzono jednostkę pomocniczą niższego rzędu, Osiedle Uzdrowisko Swoszowice [1].",
+ "sources": [
+  {
+   "title": "Wikipedia: Dzielnica X Swoszowice (wersja 80188122)",
+   "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_X_Swoszowice&oldid=80188122"
+  }
+ ],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_X_Swoszowice",
+ "facts": [
+  "\"Do 1990 r. wchodziła w skład dzielnicy Podgórze.\"",
+  "Units: \"Bania, Barycz, Jugowice, Kliny Borkowskie, Kosocice, Lusina, Łysa Góra, Opatkowice, Rajsko, Siarczana Góra, Soboniowice, Swoszowice, Wróblowice, Zbydniowice\"",
+  "\"Na terenie dzielnicy X znajdują m.in. osiedla domków jednorodzinnych np. Jugowice i Kliny.\"",
+  "\"26 września 2006, w ramach Dzielnicy X Swoszowice, została utworzona jednostka pomocnicza niższego rzędu – Osiedle Uzdrowisko Swoszowice.\""
+ ],
+ "status": "ai_draft_unverified",
+ "researched_at": "2026-12-03"
+}

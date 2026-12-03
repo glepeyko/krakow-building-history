@@ -1,0 +1,11 @@
+{"id": "miejsce-bronowice", "name": "Bronowice", "kind": "dawna_wies", "district": 6,
+ "text": "Historyczne Bronowice to obszar dwóch dawnych wsi podkrakowskich: Bronowic Małych, zwanych dawniej Polskimi, i Bronowic Wielkich, zwanych dawniej Niemieckimi [1]. Historia tego obszaru sięga XIII w., a w XX w. szybko się on zabudowywał [1]. W latach 1934–1941, tuż przed włączeniem Bronowic do Krakowa, istniała gmina Bronowice Małe [1]. Dziś Bronowice Małe należą do Dzielnicy VI Bronowice, a Bronowice Wielkie do Dzielnicy IV Prądnik Biały [1].",
+ "sources": [{"title": "Wikipedia: Bronowice (Kraków) (wersja 73659235)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Bronowice_%28Krak%C3%B3w%29&oldid=73659235"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Bronowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "\"Historyczne Bronowice to łączny obszar dwóch dawnych podkrakowskich wsi: Bronowice Małe (dawniej Bronowice Polskie, obecnie część Dzielnicy VI Bronowice), Bronowice Wielkie (dawniej Bronowice Niemieckie, obecnie część Dzielnicy IV Prądnik Biały).\"",
+  "\"Ze względu na długą historię (sięgającą XIII wieku), a następnie dynamiczny rozwój urbanistyczny tego obszaru w XX wieku ...\"",
+  "\"W latach 1934–1941 – bezpośrednio przed włączeniem Bronowic do Krakowa – istniała ponadto gmina Bronowice Małe.\" (the incorporation year itself is not stated, so no year is given)"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

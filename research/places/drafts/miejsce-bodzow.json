@@ -1,0 +1,12 @@
+{"id": "miejsce-bodzow", "name": "Bodzów", "kind": "dawna_wies", "district": 8,
+ "text": "Bodzów to dawna wieś, wzmiankowana po raz pierwszy w XII w., która pod koniec XVI w. należała do dóbr prestymonialnych kapituły katedralnej krakowskiej [1]. Do Krakowa przyłączono ją w 1941 r. jako XXIX dzielnicę katastralną; dziś jest osiedlem [1]. Zachował się tu pierwotny układ urbanistyczny i XIX-wieczna sieć dróg, a najcenniejszym zabytkiem jest kaplica Matki Boskiej Śnieżnej ufundowana w 1637 r. [1]. W południowej części osiedla znajdują się pozostałości austriackiego fortu artyleryjskiego Bodzów [1].",
+ "sources": [{"title": "Wikipedia: Bodzów (Kraków) (wersja 70261011)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Bodz%C3%B3w_%28Krak%C3%B3w%29&oldid=70261011"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Bodz%C3%B3w_%28Krak%C3%B3w%29",
+ "facts": [
+  "\"Dawna wieś, obecnie osiedle, przyłączona do Krakowa w 1941 roku jako XXIX dzielnica katastralna.\"",
+  "\"Wzmiankowana po raz pierwszy w XII wieku. Wieś dóbr prestymonialnych kapituły katedralnej krakowskiej w powiecie szczyrzyckim województwa krakowskiego w końcu XVI wieku.\"",
+  "\"W obrębie osiedla zachował się pierwotny układ urbanistyczny i XIX wieczny układ dróg. Najcenniejszym zabytkiem Bodzowa jest Kaplica Matki Boskiej Śnieżnej ufundowana w 1637 roku.\"",
+  "\"W południowej części osiedla znajdują się relikty austriackiego fortu artyleryjskiego Bodzów.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

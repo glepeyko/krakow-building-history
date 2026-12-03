@@ -1,0 +1,13 @@
+{"id": "miejsce-stradom", "name": "Stradom", "kind": "dawna_wies", "district": 1,
+ "text": "Stradom był południowym przedmieściem Krakowa, położonym na podmokłym terenie między dzisiejszymi Plantami a dawnym korytem Starej Wisły, często zalewanym przez rzekę. [1] Pierwsza wzmianka o nim pochodzi z 1378 r., a przedmieście nazywano też Mostem Królewskim od mostu łączącego Kraków z Kazimierzem. [1] W 1419 r. Władysław Jagiełło włączył Stradom do Kazimierza, a w latach 1858–1954 był on VII dzielnicą katastralną Krakowa. [1] Od 1994 r. Stradom należy, razem ze Starym Miastem i Kazimierzem, do obszaru uznanego za Pomnik historii. [1]",
+ "sources": [{"title": "Wikipedia: Stradom (Kraków) (wersja 79378229)", "url": "https://pl.wikipedia.org/w/index.php?title=Stradom_%28Krak%C3%B3w%29&oldid=79378229"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Stradom_%28Krak%C3%B3w%29",
+ "facts": [
+  "southern suburb, marshy, flooded: 'Dawniej był południowym przedmieściem Krakowa, położonym pomiędzy Plantami a korytem Starej Wisły' 'Był to teren podmokły i często ulegający zalewom przez Wisłę.'",
+  "1378: 'Pierwsza wzmianka o Stradomiu pochodzi z 1378'",
+  "Most Królewski: 'Przedmieście to nosiło też nazwę Mostu Królewskiego ... od mostu, który łączył Kraków z Kazimierzem'",
+  "1419: 'Władysław Jagiełło w roku 1419 włączył Stradom do Kazimierza'",
+  "1858–1954: 'W latach 1858–1954 był VII katastralną dzielnicą Krakowa'",
+  "1994 Pomnik historii: 'W 1994 roku Stradom wraz ze Starym Miastem, Wawelem, Kazimierzem, Piaskiem, Podgórzem i Nowym Światem został uznany za Pomnik historii'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

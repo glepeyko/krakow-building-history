@@ -1,0 +1,11 @@
+{"id": "miejsce-rybitwy", "name": "Rybitwy", "kind": "dawna_wies", "district": 13,
+ "text": "Rybitwy otrzymały lokację na prawie niemieckim w 1294 r., za panowania Wacława II, a centrum wsi leżało w rejonie dzisiejszej ul. Golikówka. [1] Od przełomu XIV i XV w. do 1783 r. wieś należała do cystersów z Mogiły, po czym przeszła na skarb państwa. [1] W 1941 r. liczące 848 mieszkańców Rybitwy włączono do Krakowa jako XLVI dzielnicę katastralną, a od 1991 r. są częścią Dzielnicy XIII Podgórze. [1]",
+ "sources": [{"title": "Wikipedia: Rybitwy (Kraków) (wersja 81248277)", "url": "https://pl.wikipedia.org/w/index.php?title=Rybitwy_%28Krak%C3%B3w%29&oldid=81248277"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Rybitwy_%28Krak%C3%B3w%29",
+ "facts": [
+  "location 1294 under Wenceslas II, centre at Golikówka: 'Rybitwy uzyskały lokację na prawie niemieckim w 1294 roku w okresie panowania króla Wacława II. Wytyczone centrum wsi stanowił rejon obecnej ul. Golikówka'",
+  "Cistercians of Mogiła until 1783: 'Na przełomie XIV i XV wieku Rybitwy zostały własnością opactwa cystersów w Mogile (... stanowiła własność cystersów do 1783 roku)' 'W 1783 roku wieś przeszła na rzecz skarbu państwa'",
+  "1941: 'W 1941 roku Rybitwy, liczące 848 mieszkańców, włączono w obręb Krakowa jako XLVI dzielnica katastralna miasta'",
+  "1991: 'a od 1991 roku do XIII dzielnicy Podgórze'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

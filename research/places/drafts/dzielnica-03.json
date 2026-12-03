@@ -1,0 +1,22 @@
+{
+ "id": "dzielnica-03",
+ "name": "Prądnik Czerwony",
+ "kind": "dzielnica",
+ "district": 3,
+ "text": "Dzielnica III Prądnik Czerwony do 1991 r. należała do dzielnicy Śródmieście [1]. Objęła przede wszystkim historyczne tereny Prądnika Czerwonego, Olszy i Rakowic, a także fragmenty Dąbia, Grzegórzek, Warszawskiego, Prądnika Białego i Górki Narodowej [1]. Część pól dawnej wsi Rakowice z terenem dawnego lotniska Kraków-Rakowice-Czyżyny oraz fragmenty Prądnika Czerwonego przypadły natomiast dzielnicom XIV Czyżyny i XV Mistrzejowice, utworzonym w 1991 r. po likwidacji dzielnicy Nowa Huta [1]. Granice z dzielnicami Stare Miasto, Grzegórzki i Prądnik Biały wyznaczają głównie linie kolejowe [1].",
+ "sources": [
+  {
+   "title": "Wikipedia: Dzielnica III Prądnik Czerwony (wersja 80188095)",
+   "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_III_Pr%C4%85dnik_Czerwony&oldid=80188095"
+  }
+ ],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_III_Pr%C4%85dnik_Czerwony",
+ "facts": [
+  "\"Do 1991 roku wchodziła w skład dzielnicy Śródmieście.\"",
+  "\"W skład Dzielnicy III Prądnik Czerwony weszły historyczne tereny przede wszystkim Prądnika Czerwonego, Olszy i Rakowic, ale także fragmenty Dąbia, Grzegórzek, Warszawskiego, Prądnika Białego i Górki Narodowej.\"",
+  "\"Poza Dzielnicą pozostały natomiast fragmenty lub nawet spore części Olszy włączone do Dzielnicy II Grzegórzki oraz pól należących niegdyś do wsi Rakowice wraz z terenami dawnego lotniska Kraków-Rakowice-Czyżyny, a także Prądnika Czerwonego, które zostały one włączone do dzielnic, powstałych w miejsce zlikwidowanej w 1991 dzielnicy Nowa Huta – XIV Czyżyny i XV Mistrzejowice.\"",
+  "\"Najbardziej rzucającymi się w oczy granicami Dzielnicy III ... są linie kolejowe ... wyznaczają jasne i czytelne granice z Dzielnicami I Stare Miasto, II Grzegórzki i IV Prądnik Biały.\""
+ ],
+ "status": "ai_draft_unverified",
+ "researched_at": "2026-12-03"
+}

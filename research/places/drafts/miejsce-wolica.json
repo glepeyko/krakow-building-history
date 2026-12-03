@@ -1,0 +1,11 @@
+{"id": "miejsce-wolica", "name": "Wolica", "kind": "dawna_wies", "district": 18,
+ "text": "Wolica jest znana ze źródeł od 1389 r., gdy zapisano ją jako Vola, a w XIV w. lokowano ją na prawie niemieckim. [1] Wieś miała w ciągu wieków wielu właścicieli, m.in. Białaczowskich, Wodzisławskich, Lubomirskich, Morsztynów i Wodzickich, i przez większość swoich dziejów należała do parafii w Górce Kościelnickiej. [1] Do Krakowa Wolicę włączono w 1973 r., a od 1991 r. należy do Dzielnicy XVIII Nowa Huta. [1]",
+ "sources": [{"title": "Wikipedia: Wolica (Kraków) (wersja 78987341)", "url": "https://pl.wikipedia.org/w/index.php?title=Wolica_%28Krak%C3%B3w%29&oldid=78987341"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Wolica_%28Krak%C3%B3w%29",
+ "facts": [
+  "1389 Vola, German law 14th c.: 'Pierwsza informacja o wsi pochodzi z 1389 roku wzmiankowana jako Vola' 'W XIV wieku miał miejsce akt lokacyjny na prawie niemieckim.'",
+  "owners: 'byli nimi m.in. Białaczowscy, Wodzisławscy, Lubomirscy, Morsztynowie, Wodziccy'",
+  "parish: 'Do XIV wieku wieś podlegała parafii w Górce Kościelnickiej, potem (koniec XIV i XV w.) w Pobiedniku Małym i ponownie (do czasów obecnych) w Górce Kościelnickiej.'",
+  "1973, 1991: 'Miejscowość została włączona do Krakowa w 1973 r. Od 1991 roku należy do XVIII Dzielnicy Nowa Huta.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

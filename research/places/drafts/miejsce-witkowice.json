@@ -1,0 +1,13 @@
+{"id": "miejsce-witkowice", "name": "Witkowice", "kind": "dawna_wies", "district": 4,
+ "text": "Witkowice należały do kapituły krakowskiej; według Długosza część wsi Prądnik, podarowanej kapitule przez prepozyta Wita, nazwano na jego cześć Witkowicami. [1] Była to wieś prestymonialna, oddawana kanonikom w czasowe użytkowanie, a w 1440 r. Władysław Warneńczyk przeniósł ją na prawo niemieckie. [1] W 1927 r. wybuch amunicji zniszczył prochownię Twierdzy Kraków i część zabudowy wsi. [1] Do Krakowa Witkowice włączono z dniem 1 czerwca 1941 r., a w latach 90. XX w. nad doliną Prądnika powstało osiedle Witkowice Nowe. [1]",
+ "sources": [{"title": "Wikipedia: Witkowice (Kraków) (wersja 80404049)", "url": "https://pl.wikipedia.org/w/index.php?title=Witkowice_%28Krak%C3%B3w%29&oldid=80404049"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Witkowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "Wit, chapter, name: 'Prepozyt Wit ... podarował kapitule krakowskiej wieś Prądnik i dwa działy w Marszowicach. Informację ta powtórzył Długosz ... dodając, że na cześć prepozyta część wsi nazwano Witkowicami'",
+  "prestimonial village: 'Witkowice były wsią prestymonialną i oddawano ją w czasowe użytkowanie kanonikom w zamian za ustaloną roczną opłatę'",
+  "1440: '10 lutego 1440 roku król Władysław III Warneńczyk wydał dokument przenoszący Witkowice z prawa polskiego na niemieckie.'",
+  "1927 explosion: 'prochownię, którą w 1927 r. zniszczył wraz z częścią zabudowy wsi potężny wybuch amunicji'",
+  "1941: 'Dekret ... z 28 maja 1941 roku włączył z dniem 1 czerwca 1941 tereny Witkowic do Krakowa.'",
+  "Witkowice Nowe: 'W latach 90. nad doliną Prądnika wzniesiono Osiedle Witkowice Nowe.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

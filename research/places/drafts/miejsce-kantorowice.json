@@ -1,0 +1,13 @@
+{"id": "miejsce-kantorowice", "name": "Kantorowice", "kind": "dawna_wies", "district": 17,
+ "text": "Kantorowice były niewielką osadą folwarczną, wzmiankowaną po raz pierwszy w 1288 r. jako własność bożogrobców z Miechowa [1]. W XIV w. wieś kilkakrotnie zmieniała właścicieli, aż synowie Hanka z Chełmu sprzedali ją cystersom z Mogiły; w drugiej połowie XVI w. była wsią duchowną opactwa mogilskiego [1]. W 1951 r. Kantorowice włączono do Krakowa jako LVII dzielnicę katastralną, wchodzącą w skład dzielnicy administracyjnej Nowa Huta [1].",
+ "sources": [{"title": "Wikipedia: Kantorowice (Kraków) (wersja 79010762)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Kantorowice_%28Krak%C3%B3w%29&oldid=79010762"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Kantorowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "small settlement: \"dawna niewielka osada folwarczna położona 13 km na północny wschód od centrum Krakowa\"",
+  "first mention: \"Wieś Kantorowice po raz pierwszy jest wzmiankowana w 1288 roku, od tego czasu należała do zakonu bożogrobców w Miechowie\"",
+  "14th c. owners: \"W XIV w. w Kantorowicach kilkakrotnie zmieniali się właściciele. ... w 1395 r. odsprzedał wieś Hankowi z Chełmu, którego synowie sprzedali ją zakonowi cystersów w Mogile.\"",
+  "16th c.: \"Wieś duchowna, własność Opactwa Cystersów w Mogile, położona była w drugiej połowie XVI wieku w powiecie proszowskim\"",
+  "incorporated: \"W 1951 roku Kantorowice zostały włączone do Krakowa jako LVII dzielnica katastralna, która stanowiła część dzielnicy administracyjnej Nowej Huty.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

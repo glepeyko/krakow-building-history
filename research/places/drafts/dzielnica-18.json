@@ -1,0 +1,21 @@
+{
+ "id": "dzielnica-18",
+ "name": "Nowa Huta",
+ "kind": "dzielnica",
+ "district": 18,
+ "text": "Dzielnica XVIII Nowa Huta do 1990 r. wchodziła w skład dzielnicy Nowa Huta [1]. Jest największą pod względem powierzchni dzielnicą Krakowa [1]. Obok osiedli Centrum A–E i innych osiedli nowohuckich, takich jak Hutnicze, Willowe czy Szklane Domy, obejmuje m.in. Mogiłę, Pleszów, Branice, Kościelniki, Ruszczę, Wyciąże i Przylasek Rusiecki [1]. Urząd dzielnicy mieści się na os. Centrum B 6 [1].",
+ "sources": [
+  {
+   "title": "Wikipedia: Dzielnica XVIII Nowa Huta (wersja 80188156)",
+   "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_XVIII_Nowa_Huta&oldid=80188156"
+  }
+ ],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_XVIII_Nowa_Huta",
+ "facts": [
+  "\"Do 1990 r. wchodziła w skład dzielnicy Nowa Huta. Jest to największa pod względem powierzchni dzielnica Krakowa.\"",
+  "Units include: \"Branice, Centrum A ... Centrum E, Kościelniki, Mogiła, Osiedle Hutnicze, Osiedle Szklane Domy, Osiedle Willowe, Pleszów, Przylasek Rusiecki, Ruszcza, Wyciąże\"",
+  "\"Siedziba urzędu Dzielnicy XVIII Nowa Huta w Krakowie na osiedlu Centrum B 6\""
+ ],
+ "status": "ai_draft_unverified",
+ "researched_at": "2026-12-03"
+}

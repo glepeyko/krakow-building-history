@@ -283,9 +283,11 @@
     const sources = new Set();
 
     const patrons = st.named_after || [];
+    // patrons matched by the street's name (scripts/sources/match_street_patrons*.py)
+    const isMatch = (v) => v.startsWith("name-match") || v === "editor-match";
     if (patrons.length) {
       const people = patrons.filter((p) => p.person);
-      const byName = patrons.some((p) => (p.via || []).some((v) => v.startsWith("name-match")));
+      const byName = patrons.some((p) => (p.via || []).some(isMatch));
       const label = people.length === patrons.length
         ? (patrons.length > 1 ? "Patroni ulicy" : "Patron ulicy")
         : people.length ? "Nazwa ulicy upamiętnia"
@@ -295,12 +297,12 @@
         const years = p.years && !/\d{4}/.test(p.description || "") ? ` (${esc(p.years)})` : "";
         const desc = p.description ? ` — ${esc(p.description)}` : "";
         (p.via || []).forEach((v) => sources.add(v === "osm" ? "OpenStreetMap (name:etymology)"
-          : v.startsWith("name-match") ? "Wikidane (dopasowanie po nazwie ulicy)" : "Wikidane"));
-        if (!(p.via || []).some((v) => v.startsWith("name-match"))) sources.add("Wikidane");
+          : isMatch(v) ? "Wikidane (dopasowanie po nazwie ulicy)" : "Wikidane"));
+        if (!(p.via || []).some(isMatch)) sources.add("Wikidane");
         return `${name}${years}${desc}`;
       });
       const matchNote = byName && st.patron_status !== "verified"
-        ? ` <span class="ai-note">(dopasowanie po nazwie ulicy przygotowane automatycznie, niezweryfikowane)</span>` : "";
+        ? ` <span class="ai-note">(dopasowanie po nazwie ulicy przygotowane automatycznie lub przez AI, niezweryfikowane)</span>` : "";
       parts.push(`<p>${esc(label)}: ${items.join("; ")}.${matchNote}</p>`);
     }
 

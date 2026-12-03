@@ -1,0 +1,12 @@
+{"id": "miejsce-zakrzowek", "name": "Zakrzówek", "kind": "dawna_wies", "district": 8,
+ "text": "Zakrzówek to dawna wieś, wzmiankowana po raz pierwszy w 1238 r., której nazwa oznaczała miejsce „za krzami”, czyli za krzakami. [1] W drugiej połowie XIX w. zbudowano tu umocnienia i koszary Twierdzy Kraków, a w 1909 r. wieś włączono do Krakowa jako X dzielnicę katastralną. [1] W miejscu dawnego kamieniołomu powstał Zalew Zakrzówek, a sąsiednie Skałki Twardowskiego eksploatowano jako kamieniołom wapienia do 1990 r. [1]",
+ "sources": [{"title": "Wikipedia: Zakrzówek (Kraków) (wersja 77936086)", "url": "https://pl.wikipedia.org/w/index.php?title=Zakrz%C3%B3wek_%28Krak%C3%B3w%29&oldid=77936086"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Zakrz%C3%B3wek_%28Krak%C3%B3w%29",
+ "facts": [
+  "1238: 'Pierwsze wzmianki o Zakrzówku pochodzą z 1238 r.'",
+  "name: 'Nazwa Zakrzówek pochodzi od topograficznego terminu, oznaczającego niegdyś miejsce za krzami (krzakami).' (in a section tagged as needing verification)",
+  "fortress: 'W drugiej połowie XIX wieku zostały zbudowane umocnienia i koszary, które stanowiły część twierdzy Kraków.'",
+  "1909: 'Dawna wieś włączona do Krakowa w 1909 r. jako X dzielnica katastralna.'",
+  "reservoir, quarry until 1990: 'Zalew Zakrzówek, który powstał w miejscu dawnego kamieniołomu. W sąsiedztwie zalewu, już na Dębnikach, znajdują się ... Skałkami Twardowskiego. Do 1990 roku były one eksploatowane jako wapienny kamieniołom.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

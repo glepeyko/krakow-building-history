@@ -214,7 +214,7 @@ class StreetPatronsTests(unittest.TestCase):
         for m in d["streets"]:
             with self.subTest(street=m["street"]):
                 self.assertRegex(m["wikidata"], r"^Q\d+$")
-                self.assertIn(m["method"], ("name-match", "name-match-place"))
+                self.assertIn(m["method"], ("name-match", "name-match-place", "editor-match"))
                 self.assertIn(m["status"], ("ai_draft_unverified", "verified"))
                 if m["status"] == "verified":
                     self.assertEqual(m.get("approved_by"), "owner")

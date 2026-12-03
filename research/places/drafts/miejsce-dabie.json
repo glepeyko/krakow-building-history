@@ -1,0 +1,13 @@
+{"id": "miejsce-dabie", "name": "Dąbie", "kind": "dawna_wies", "district": 2,
+ "text": "Dąbie to dawna wieś, wzmiankowana po raz pierwszy w 1254 r. jako Dambe, własność norbertanek; w 1348 r. Kazimierz Wielki nadał ją cystersom z Mogiły, a w 1389 r. odkupiło ją miasto Kraków [1]. Do Krakowa przyłączono ją 1 kwietnia 1911 r., razem z Beszczem i Głębinowem, jako XX dzielnicę katastralną [1]. W 1893 r. Austriacy zbudowali tu koszary artylerii, a w 1931 r. przy ul. Fabrycznej powstała Państwowa Wytwórnia Wódek [1]. W 1961 r. na Wiśle wybudowano Stopień Wodny Dąbie [1].",
+ "sources": [{"title": "Wikipedia: Dąbie (Kraków) (wersja 80060916)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=D%C4%85bie_%28Krak%C3%B3w%29&oldid=80060916"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/D%C4%85bie_%28Krak%C3%B3w%29",
+ "facts": [
+  "\"Dąbie wzmiankowane było po raz pierwszy już w roku 1254, jako Dambe, własność klasztoru norbertanek\"",
+  "\"W 1348 roku Kazimierz Wielki nadał Dąbie wraz z oboma brzegami Wisły klasztorowi cystersów w Mogile. Jednak już w 1389 miasto Kraków odkupiło Dąbie\"",
+  "\"dawna wieś przyłączona do miasta 1 kwietnia 1911 roku z Beszczem i Głębinowem jako jego XX dzielnica katastralna\"",
+  "\"W 1893 Austriacy zbudowali tu koszary dla pułku artylerii.\"; \"W 1931 przy ulicy Fabrycznej powstały zakłady Państwowej Wytwórni Wódek.\"",
+  "\"W 1961 wybudowano na Wiśle Stopień Wodny Dąbie.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

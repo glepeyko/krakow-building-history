@@ -20,6 +20,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -36,7 +37,12 @@ TITLES = {"księdza": "ks.", "generała": "gen.", "kardynała": "kard.", "biskup
           "rotmistrza": "rtm.", "kapitana": "kpt.", "porucznika": "por.", "podpułkownika": "ppłk",
           "hetmana": "hetm.", "admirała": "adm.", "doktor": "dr", "inżyniera": "inż.", "komandora": "kmdr",
           "harcmistrza": "hm.", "brata": "br.", "siostry": "s.", "ojca": "o.", "matki": "m."}
-SKIP_FIRST = {"świętego", "świętej", "błogosławionego", "błogosławionej", "króla", "królowej", "papieża",
+SAINTS = {"świętego": "święty", "świętej": "święta", "błogosławionego": "błogosławiony",
+          "błogosławionej": "błogosławiona"}
+TITLE_WORDS = {"ks.": ("duchown", "ksiądz", "prezbiter", "kapłan", "biskup", "prałat", "zakonnik"),
+               "kard.": ("kardynał",), "gen.": ("generał", "wojskow"), "bp": ("biskup",), "abp": ("arcybiskup",),
+               "płk": ("pułkownik", "wojskow", "oficer"), "prof.": ("profesor", "naukow", "uczon")}
+SKIP_FIRST = {"króla", "królowej", "papieża",
               "osiedle", "aleja", "plac", "rondo", "most", "bulwar", "park", "skwer", "kopiec"}
 # States whose citizens count as a Polish connection.
 POLISH_STATES = {"Q36", "Q211274", "Q207272", "Q172107", "Q151624", "Q1649871", "Q28513", "Q131964",
@@ -70,6 +76,13 @@ def candidates(street):
     title = ""
     if words[0].lower() in SKIP_FIRST:
         return None, set()
+    if words[0].lower() in SAINTS:
+        st = SAINTS[words[0].lower()]
+        rest = words[1:]
+        if len(rest) != 1:
+            return None, set()
+        noms = word_forms(rest[0], True)
+        return "św.", {f"{st} {n}" for n in noms} | {f"św. {n}" for n in noms}
     if words[0].lower() in TITLES:
         title = TITLES[words[0].lower()]
         words = words[1:]
@@ -101,10 +114,14 @@ PLACE_RULES = [("icka", "ice"), ("ycka", "yce"), ("owska", "ów"), ("owska", "ow
 
 
 def place_candidates(street):
-    """'Myślenicka' → {'Myślenice', …}: one-word adjectival street names."""
-    if " " in street or not street[:1].isupper() or not street.endswith(("ska", "cka", "dzka")):
+    """'Myślenicka' → {'Myślenice', …}: one-word adjectival street names;
+    any one- or two-word street is also tried as itself ('Golkowice'), but
+    such a noun match is kept only for a place inside Kraków."""
+    if not street[:1].isupper() or len(street.split()) > 2 or any(c.isdigit() for c in street):
         return set()
-    out = set()
+    out = {street}
+    if " " in street or not street.endswith(("ska", "cka", "dzka")):
+        return out
     for suf, rep in PLACE_RULES:
         if street.endswith(suf) and len(street) > len(suf) + 2:
             out.add(street[: -len(suf)] + rep)
@@ -112,12 +129,16 @@ def place_candidates(street):
 
 
 def lookup_places(names):
-    """Settlements (Q486972 subclasses) in Poland with an exact Polish label."""
+    """Settlements (Q486972 subclasses) in Poland, or any place located in
+    Kraków (P131* Q31487), with an exact Polish label."""
     vals = " ".join(json.dumps(n, ensure_ascii=False) + "@pl" for n in names)
     q = f"""
-SELECT ?name ?p ?pLabel ?pDescription ?links ?art WHERE {{
+SELECT ?name ?p ?pLabel ?pDescription ?links ?art ?krk WHERE {{
   VALUES ?name {{ {vals} }}
-  ?p rdfs:label ?name ; wdt:P17 wd:Q36 ; wdt:P31/wdt:P279* wd:Q486972 ; wikibase:sitelinks ?links .
+  ?p rdfs:label ?name ; wdt:P17 wd:Q36 ; wikibase:sitelinks ?links .
+  OPTIONAL {{ ?p wdt:P131+ wd:Q31487 . BIND(true AS ?krk) }}
+  FILTER(BOUND(?krk) || EXISTS {{ ?p wdt:P31/wdt:P279* wd:Q486972 }})
+  FILTER NOT EXISTS {{ ?p wdt:P31 wd:Q79007 }}
   OPTIONAL {{ ?art schema:about ?p ; schema:isPartOf <https://pl.wikipedia.org/> }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "pl,en". }}
 }}"""
@@ -127,7 +148,8 @@ SELECT ?name ?p ?pLabel ?pDescription ?links ?art WHERE {{
         out.setdefault(b["name"]["value"], {})[qid] = {
             "wikidata": qid, "label": b.get("pLabel", {}).get("value", ""),
             "description": b.get("pDescription", {}).get("value", ""),
-            "links": int(b["links"]["value"]), "wikipedia": b.get("art", {}).get("value", "")}
+            "links": int(b["links"]["value"]), "wikipedia": b.get("art", {}).get("value", ""),
+            "krakow": "krk" in b, "noun": b["name"]["value"] == b.get("_street", "")}
     return out
 
 
@@ -177,6 +199,11 @@ WHERE {{
     return out
 
 
+def normalize(s):
+    s = unicodedata.normalize("NFKD", (s or "").replace("ł", "l").replace("Ł", "L"))
+    return "".join(c for c in s if not unicodedata.combining(c)).lower().strip()
+
+
 def main():
     nostory = json.loads(sys.argv[1] and Path(sys.argv[1]).read_text(encoding="utf-8")) if len(sys.argv) > 1 else None
     if nostory is None:
@@ -186,7 +213,11 @@ def main():
             if "(gmina" in s["name"]:
                 continue
             d = json.loads((ROOT / "data" / "streets" / f"{s['file']}.json").read_text(encoding="utf-8"))
-            st = d.get("story") or {}
+            st = dict(d.get("story") or {})
+            # patrons this script found earlier count as "no story", so a re-run
+            # regenerates them instead of dropping them
+            st["named_after"] = [x for x in st.get("named_after", [])
+                                 if not any(str(v).startswith("name-match") for v in x.get("via", []))]
             if not any(st.get(k) for k in ("named_after", "names", "old_names", "wikipedia", "history")):
                 nostory.append([len(d.get("numbers", {})), s["name"]])
     cand = {}
@@ -212,7 +243,12 @@ def main():
             stats["no_match"] += 1
             continue
         ranked = sorted(people.values(), key=lambda r: -r["links"])
-        if len(ranked) > 1 and ranked[0]["links"] < 3 * max(1, ranked[1]["links"]):
+        if title in TITLE_WORDS and len(ranked) > 1:
+            fit = [r for r in ranked if any(w in r["description"].lower() for w in TITLE_WORDS[title])]
+            if len(fit) == 1:
+                ranked = fit + [r for r in ranked if r is not fit[0]]
+                ranked[0] = dict(ranked[0], links=max(r["links"] for r in ranked) * 2 + 1)
+        if len(ranked) > 1 and ranked[0]["links"] < 2 * max(1, ranked[1]["links"]):
             stats["ambiguous"] += 1
             continue
         p = ranked[0]
@@ -241,10 +277,17 @@ def main():
     for street, (n, names) in sorted(pc.items()):
         hits = {}
         for nm in names:
-            hits.update(pfound.get(nm, {}))
+            for qid, rec in pfound.get(nm, {}).items():
+                if nm == street and not rec["krakow"]:
+                    continue  # a common-noun street equal to some village's name
+                hits[qid] = rec
         if not hits:
             continue
         ranked = sorted(hits.values(), key=lambda r: -r["links"])
+        krk = [r for r in ranked if r["krakow"]]
+        if len(krk) == 1:  # a part of Kraków with that name wins
+            ranked = krk + [r for r in ranked if r is not krk[0]]
+            ranked[0] = dict(ranked[0], links=max(r["links"] for r in ranked) * 3 + 1)
         # Many villages share a name: keep only a clear winner (a town with
         # 3× the sitelinks of the next candidate) that has a pl.wikipedia article.
         if len(ranked) > 1 and ranked[0]["links"] < 3 * max(1, ranked[1]["links"]):
@@ -252,6 +295,10 @@ def main():
             continue
         p = ranked[0]
         if not p["wikipedia"]:
+            continue
+        # "Osiedle Górali" → item "Osiedle Górali": the street IS the place, which
+        # tells the visitor nothing (and same-named nouns are often not the origin)
+        if street.startswith("Osiedle ") or normalize(p["label"]) == normalize(street):
             continue
         stats["place_matched"] += 1
         out.append({"street": street, "addresses": n, "wikidata": p["wikidata"], "label": p["label"],

@@ -1,0 +1,12 @@
+{"id": "miejsce-rakowice", "name": "Rakowice", "kind": "dawna_wies", "district": 3,
+ "text": "Rakowice, znane ze źródeł od 1244 r., były od XIII w. do końca I Rzeczypospolitej wsią królewską w zarządzie wielkorządców. [1] W 1912 r. zbudowano tu lotnisko, które 31 października 1918 r. jako pierwsze przeszło w polskie ręce, a dziś na jego terenie działa Muzeum Lotnictwa Polskiego. [1] Do Krakowa wieś włączono w 1941 r. jako XLIII dzielnicę katastralną, a od 1991 r. należy do Dzielnicy III Prądnik Czerwony. [1] Po wojnie na dawnych przysiółkach Wieczysta i Ugorek wyrosły osiedla z wielkiej płyty. [1]",
+ "sources": [{"title": "Wikipedia: Rakowice (Kraków) (wersja 81107514)", "url": "https://pl.wikipedia.org/w/index.php?title=Rakowice_%28Krak%C3%B3w%29&oldid=81107514"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Rakowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "first info 1244; royal village: 'Pierwsze informacje o wsi Rakowice pochodzą z roku 1244.' 'Od XIII wieku do końca I Rzeczypospolitej była wsią królewską należącą do wielkorządców.'",
+  "airfield 1912, first Polish airfield 31 Oct 1918: 'W 1912 r. na terenie Rakowic wybudowano lotnisko' ... 'zostało wyzwolone przez oddziały polskie w dniu wyzwolenia Krakowa 31 października 1918 r. jako pierwsze polskie lotnisko'",
+  "museum today: 'Obecnie na tym terenie funkcjonuje Muzeum Lotnictwa Polskiego'",
+  "incorporation 1941, 1991 district III: 'Rakowice zostały przyłączone do Krakowa w 1941 r. jako XLIII dzielnica katastralna Krakowa.' 'w 1991 r. – częścią Dzielnicy III Prądnik Czerwony'",
+  "post-war estates: 'W okresie powojennym nastąpiła intensywna zabudowa osiedlami z wielkiej płyty dwóch przysiółków Rakowic – Ugorka i Wieczystej.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

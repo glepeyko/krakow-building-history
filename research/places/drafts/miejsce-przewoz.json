@@ -1,0 +1,12 @@
+{"id": "miejsce-przewoz", "name": "Przewóz", "kind": "dawna_wies", "district": 13,
+ "text": "W drugiej połowie XVI w. wieś Przewozy była wsią duchowną należącą do opactwa cystersów w Mogile [1]. Przewóz leży około 9 km na wschód od centrum Krakowa, na brzegu Wisły przeciwnym do Nowej Huty, i od 1 stycznia 1973 r. należy do miasta [1]. Działa tu elektrownia na stopniu wodnym Przewóz, a w pobliżu znajduje się węzeł łączący wschodnią część Krakowa z drogą ekspresową S7 [1].",
+ "sources": [{"title": "Wikipedia: Przewóz (Kraków) (wersja 80991133)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Przew%C3%B3z_%28Krak%C3%B3w%29&oldid=80991133"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Przew%C3%B3z_%28Krak%C3%B3w%29",
+ "facts": [
+  "16th c.: \"Wieś duchowna Przewozy, własność Opactwa Cystersów w Mogile położona była w drugiej połowie XVI wieku w powiecie proszowskim\"",
+  "location / 1973: \"obszar Krakowa (od 1 stycznia 1973) ... Znajduje się ok. 9 km na wschód od centrum Krakowa i ok. 3 km na południe od Nowej Huty (na przeciwnym brzegu Wisły).\"",
+  "power plant / junction: \"elektrownia na stopniu wodnym Przewóz oraz węzeł drogowy, mylnie nazywany Rybitwy łączący wschód Krakowa (ulica T. Śliwiaka) z drogą ekspresową S7\"",
+  "note: the cached article is short; no earliest mention is given"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

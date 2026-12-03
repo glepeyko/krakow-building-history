@@ -1,0 +1,14 @@
+{"id": "miejsce-kazimierz", "name": "Kazimierz", "kind": "dawna_wies", "district": 1,
+ "text": "Kazimierz był samodzielnym miastem królewskim na dawnej wyspie między Wisłą a jej nieistniejącą odnogą; przywilej lokacyjny na prawie magdeburskim wydał mu Kazimierz Wielki 27 lutego 1335 roku [1]. W 1495 r. z decyzji Jana Olbrachta w jego północno-wschodniej części, na terenach dawnej wsi Bawół, powstało miasto żydowskie, które stało się ważnym ośrodkiem kultury żydowskiej [1]. Decyzję o włączeniu Kazimierza do Krakowa podjęto w czasie Sejmu Czteroletniego, ale ostatecznie miasto utraciło prawa miejskie i zostało przyłączone do Krakowa w 1800 roku [1]. Zachowało się tu siedem synagog, a także m.in. kościoły Bożego Ciała i św. Katarzyny oraz ratusz na placu Wolnica [1].",
+ "sources": [{"title": "Wikipedia: Kazimierz (Kraków) (wersja 80935999)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Kazimierz_%28Krak%C3%B3w%29&oldid=80935999"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Kazimierz_%28Krak%C3%B3w%29",
+ "facts": [
+  "town: \"Od powstania w XIV wieku do przełomu XVIII i XIX wieku był samodzielnym miastem, położonym na południe od Krakowa, oddzielonym od niego nieistniejącą już odnogą Wisły (był miastem królewskim Korony Królestwa Polskiego)\"",
+  "island: \"Obszar Kazimierza pierwotnie stanowił podmokłą rzeczną wyspę, położoną pomiędzy obecnym korytem Wisły a jej nieistniejącą dziś odnogą\"",
+  "charter: \"27 lutego 1335 roku ... Kazimierz III Wielki wydał przywilej lokacyjny dla Kazimierza na prawie magdeburskim.\"",
+  "1495: \"zlokalizowane w roku 1495 decyzją Jana Olbrachta na terenach dawnej wsi Bawół tzw. miasta żydowskiego (oppidum iudaeorum)\"; \"Od 1495 r. jego północno-wschodnią część zajmowała dzielnica żydowska\"; \"Kazimierz stał się istotnym ośrodkiem kultury żydowskiej w Polsce i na świecie\"",
+  "incorporation: \"W czasie trwania Sejmu Czteroletniego ... podjęto decyzję o włączeniu Kazimierza w struktury miejskie Krakowa\"; \"Chociaż decyzja z 1792 nie okazała się trwała, Kazimierz ostatecznie utracił samodzielne prawa miejskie i został przyłączony do Krakowa w 1800.\"",
+  "monuments: \"Powstawały liczne synagogi (z których 7 wciąż istnieje)\"; \"Wśród zabytków wyróżniają się kościoły Bożego Ciała i św. Katarzyny ... jak również ratusz na placu Wolnica\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

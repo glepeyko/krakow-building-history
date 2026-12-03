@@ -1,0 +1,13 @@
+{"id": "miejsce-grzegorzki", "name": "Grzegórzki", "kind": "dawna_wies", "district": 2,
+ "text": "Grzegórzki były wsią pod Krakowem, znaną już w 1388 r., gdy synowie stolnika sandomierskiego Jana Borka sprzedali ją miastu pod nazwą Grzegorzowice [1]. Jako własność miasta wieś była od XV w. dzierżawiona lub sprzedawana z prawem wykupu zamożnym mieszczanom i rajcom [1]. W 1871 r. zbudowano tu Miejską Rzeźnię, a na przełomie XIX i XX w. powstało wiele fabryk, m.in. zakłady Zieleniewskiego, fabryka czekolady „Suchard” i zakłady gumowe „Semperit” [1]. Grzegórzki włączono do Krakowa 1 kwietnia 1910 roku [1].",
+ "sources": [{"title": "Wikipedia: Grzegórzki (wersja 81253576)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Grzeg%C3%B3rzki&oldid=81253576"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Grzeg%C3%B3rzki",
+ "facts": [
+  "1388 sale: \"Nazwa tej podkrakowskiej wsi znana była już w 1388, kiedy synowie stolnika sandomierskiego Jana Borka sprzedali miastu wieś Grzegorzowice\"",
+  "leased: \"Począwszy od XV w. Grzegórzki z sąsiednim Dąbiem tworzyły całość gospodarczą, którą rada miasta Krakowa dzierżawiła albo sprzedawała z prawem wykupu zamożnym mieszczanom i rajcom krakowskim.\"",
+  "slaughterhouse: \"W 1871 wybudowano Miejską Rzeźnię\"",
+  "industry: \"Na przełomie XIX i XX w. nastąpił wzrost uprzemysłowienia na Grzegórzkach ... Edmund Zieleniewski przeniósł w 1906 część swojej fabryki ... Fabryka Czekolady „Suchard”, Polskie Zakłady Gumowe „Semperit”\"",
+  "incorporated: \"Grzegórzki zostały włączone w obszar miejski 1 kwietnia 1910.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

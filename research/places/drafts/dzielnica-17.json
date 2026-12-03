@@ -1,0 +1,20 @@
+{
+ "id": "dzielnica-17",
+ "name": "Wzgórza Krzesławickie",
+ "kind": "dzielnica",
+ "district": 17,
+ "text": "Dzielnica XVII Wzgórza Krzesławickie do 1990 r. wchodziła w skład dzielnicy Nowa Huta [1]. Do 24 maja 2006 r. nosiła nazwę Dzielnica XVII Grębałów [1]. Obejmuje Grębałów, Krzesławice, Kantorowice, Luboczę, Łuczanowice, Wadów, Węgrzynowice, Zesławice i Dłubnię oraz osiedla Na Stoku i Na Wzgórzach [1].",
+ "sources": [
+  {
+   "title": "Wikipedia: Dzielnica XVII Wzgórza Krzesławickie (wersja 80188155)",
+   "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_XVII_Wzg%C3%B3rza_Krzes%C5%82awickie&oldid=80188155"
+  }
+ ],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_XVII_Wzg%C3%B3rza_Krzes%C5%82awickie",
+ "facts": [
+  "\"Dzielnica XVII Wzgórza Krzesławickie (do 24 maja 2006 Dzielnica XVII Grębałów) ... Do 1990 r. wchodziła w skład dzielnicy Nowa Huta.\"",
+  "Units: \"Dłubnia, Grębałów, Kantorowice, Krzesławice, Lubocza, Łuczanowice, Osiedle Na Stoku, Osiedle Na Wzgórzach, Wadów, Węgrzynowice, Zesławice\""
+ ],
+ "status": "ai_draft_unverified",
+ "researched_at": "2026-12-03"
+}

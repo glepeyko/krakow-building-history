@@ -1,0 +1,10 @@
+{"id": "miejsce-leg", "name": "Łęg", "kind": "dawna_wies", "district": 14,
+ "text": "Łęg był wsią duchowną, w drugiej połowie XVI w. własnością opactwa cystersów w Mogile. [1] Do Krakowa przyłączono go w 1941 r. jako XLV dzielnicę katastralną. [1] Dziś znajdują się tu m.in. Elektrociepłownia Kraków, centrum targowo-kongresowe EXPO Kraków i Lasek Łęgowski, a Most Nowohucki łączy Łęg z drugim brzegiem Wisły. [1]",
+ "sources": [{"title": "Wikipedia: Łęg (Kraków) (wersja 79321772)", "url": "https://pl.wikipedia.org/w/index.php?title=%C5%81%C4%99g_%28Krak%C3%B3w%29&oldid=79321772"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/%C5%81%C4%99g_%28Krak%C3%B3w%29",
+ "facts": [
+  "church village, Cistercians: 'Wieś duchowna Łąg, własność Opactwa Cystersów w Mogile, położona była w drugiej połowie XVI wieku w powiecie proszowskim'",
+  "1941: 'Dawna wieś przyłączona do Krakowa w 1941 roku jako XLV dzielnica katastralna.'",
+  "today: 'W Łęgu znajduje się Elektrociepłownia Kraków, ... Międzynarodowe Centrum Targowo-Kongresowe EXPO Kraków, a także Lasek Łęgowski. Most Nowohucki łączy Łęg z przeciwległym brzegiem Wisły.'"
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

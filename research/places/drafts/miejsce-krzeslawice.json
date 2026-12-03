@@ -1,0 +1,16 @@
+{"id": "miejsce-krzeslawice", "name": "Krzesławice", "kind": "dawna_wies", "district": 17,
+ "text": "Krzesławice to dawna wieś na lewym brzegu Dłubni, zapisana w 1232 r. jako „Creslauiz”; w 1228 r. rycerz Budzisław z rodu Odrowążów przekazał ją bożogrobcom z Miechowa, którzy z przerwami władali nią do XVII wieku [1]. Od 1788 r. dobra należały do Hugona Kołłątaja, a w 1876 r. kupił je Jan Matejko, który tworzył tu m.in. portrety, szkice i cykl dziejów cywilizacji w Polsce [1]. W 1949 r. wieś weszła w skład Nowej Huty i razem z nią w 1951 r. została przyłączona do Krakowa [1]. Zachowały się dworek Matejki, drewniany XVII-wieczny kościół św. Jana Chrzciciela przeniesiony z Jawornika oraz fort 49 „Krzesławice” z lat 1881–1886 [1].",
+ "sources": [{"title": "Wikipedia: Krzesławice (Kraków) (wersja 79694156)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Krzes%C5%82awice_%28Krak%C3%B3w%29&oldid=79694156"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Krzes%C5%82awice_%28Krak%C3%B3w%29",
+ "facts": [
+  "bank: \"stara wieś, leżąca na lewym, wschodnim brzegu rzeki Dłubni\"",
+  "1232: \"Zapiski kronikarskie odnotowują w 1232 r. pierwotną nazwę Krzesławic jako „Creslauiz”.\"",
+  "1228: \"W 1228 roku wieś należała do rycerza Budzisława (Bugivoya, Bożywoja) z rodu Odrowążów, który przekazał ją do probostwa miechowskich bożogrobców, którzy posiadali – choć z przerwami – tę wieś do XVII wieku.\"",
+  "Kołłątaj: \"od 1788 roku dobra krzesławickie należały do Hugona Kołłątaja\"",
+  "Matejko: \"W 1876 roku Krzesławice zakupił Jan Matejko.\"; \"W Krzesławicach Jan Matejko stworzył wiele swoich dzieł, m.in. portrety i szkice, a także cykl dziejów cywilizacji w Polsce.\"",
+  "incorporation: \"W 1949 roku wieś Krzesławice została częścią Nowej Huty i wraz z nią została w 1951 przyłączona do Krakowa jako nowohuckie osiedle.\"",
+  "monuments: \"dworek Jana Matejki (z przełomu XVIII i XIX wieku) oraz kościół pw. św. Jana Chrzciciela (z XVII wieku), przeniesiony z Jawornika, koło Myślenic\"; caption \"Drewniany kościół św. Jana Chrzciciela w Krzesławicach\"",
+  "fort: \"W latach 1881–1886 w Krzesławicach wybudowano fort artyleryjski\"; \"Fort 49 \\\"Krzesławice\\\"\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

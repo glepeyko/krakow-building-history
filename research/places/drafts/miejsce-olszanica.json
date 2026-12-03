@@ -1,0 +1,12 @@
+{"id": "miejsce-olszanica", "name": "Olszanica", "kind": "dawna_wies", "district": 7,
+ "text": "Olszanica to dawna wieś pod Krakowem, przyłączona do miasta 1 stycznia 1973 r., dziś osiedle domów jednorodzinnych nad Potokiem Olszanickim [1]. Badania archeologiczne odsłoniły tu pozostałości dużej osady kultury ceramiki sznurowej, w tym 19 budynków oraz ceramikę i narzędzia kamienne, m.in. z obsydianu [1]. W latach 1884–1885 zbudowano tu fort pomocniczy piechoty 39 „Olszanica”, część Twierdzy Kraków [1].",
+ "sources": [{"title": "Wikipedia: Olszanica (Kraków) (wersja 78770172)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Olszanica_%28Krak%C3%B3w%29&oldid=78770172"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Olszanica_%28Krak%C3%B3w%29",
+ "facts": [
+  "1973: \"Dawna podkrakowska wieś, która 1 stycznia 1973 roku została przyłączona do Krakowa.\"",
+  "today: \"Jest to osiedle domków jednorodzinnych.\"; \"W pobliżu przepływa Potok Olszanicki.\"",
+  "archaeology: \"W Olszanicy w trakcie badań archeologicznych odsłonięto pozostałości dużej osady kultury ceramiki sznurowej datowanej na 4500–3800 lat p.n.e., w tym 19 budynków, a także ceramikę i narzędzia kamienne, m.in. z obsydianu\" (the dating is left out of the text: the article's '4500–3800 lat p.n.e.' looks garbled for the Corded Ware culture and was not repeated)",
+  "fort: \"Fort pomocniczy piechoty 39 „Olszanica”, który powstał w latach 1884–1885 jako część Twierdzy Kraków.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

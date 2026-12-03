@@ -1,0 +1,14 @@
+{"id": "miejsce-mydlniki", "name": "Mydlniki", "kind": "dawna_wies", "district": 6,
+ "text": "Mydlniki były dawniej wsią służebną; najstarsza wiadomość o niej pochodzi z 1226 r., gdy osadę zapisano jako de Midlnik, a nazwa prawdopodobnie wywodzi się od wytwórców mydła [1]. W latach 1954–1972 wieś była siedzibą władz gromady Mydlniki, a 1 stycznia 1973 r. przyłączono ją do Krakowa [1]. Wśród tutejszych zabytków wymienia się Młynówkę Królewską, sztuczny kanał zbudowany z rozkazu Władysława Łokietka, a w dawnej kuźni z 1870 r. przy ul. Balickiej 297 mieści się filia Biblioteki Kraków [1].",
+ "sources": [{"title": "Wikipedia: Mydlniki (wersja 79464317)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Mydlniki&oldid=79464317"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Mydlniki",
+ "facts": [
+  "service village / 1973: \"dawniej wieś służebna. Przyłączona do Krakowa 1 stycznia 1973\"",
+  "1226: \"Najstarsze informacje o wsi Mydlniki pochodzą z 1226 roku. Wtedy miejscowa osada została nazwana de Midlnik.\"",
+  "name: \"Prawdopodobnie nazwa pochodzi od ludzi zajmujących się wytwarzaniem mydła.\"",
+  "gromada: \"W latach 1954–1972 wieś należała i była siedzibą władz gromady Mydlniki.\"",
+  "Młynówka: listed under Zabytki: \"Młynówka Królewska – sztuczny kanał, zbudowany na rozkaz króla Władysława Łokietka\"",
+  "forge: \"stara kuźnia, z 1870 r. Obecnie w budynku mieści się Filia nr 23 Biblioteki Kraków (ul. Balicka 297)\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

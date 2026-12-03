@@ -1,0 +1,12 @@
+{"id": "dzielnica-01", "name": "Stare Miasto", "kind": "dzielnica", "district": 1,
+ "text": "Dzielnica I Stare Miasto to jednostka pomocnicza gminy Kraków, która do 1990 r. należała do dawnej dzielnicy Śródmieście [1]. Poza Starym Miastem z Rynkiem Głównym i Wawelem obejmuje m.in. Kazimierz, Stradom, Kleparz, Piasek, Nowy Świat i Okół [1]. Jej południową granicę wyznacza środek Wisły [1]. Urząd dzielnicy zajmuje część budynku Feniksa przy ul. Basztowej 15, od strony Rynku Kleparskiego [1].",
+ "sources": [{"title": "Wikipedia: Dzielnica I Stare Miasto (wersja 80188071)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Dzielnica_I_Stare_Miasto&oldid=80188071"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Dzielnica_I_Stare_Miasto",
+ "facts": [
+  "Until 1990 part of Śródmieście: \"Do 1990 roku wchodziła w skład dzielnicy Śródmieście.\"",
+  "Units: \"Osiedla i zwyczajowe jednostki urbanistyczne: Kazimierz, Kleparz, Nowe Miasto, Nowy Świat, Okół, Piasek, Stare Miasto z Rynkiem Głównym, Stradom, Warszawskie, Wawel\"",
+  "South border: \"– południową granicę stanowi środek rzeki Wisły.\"",
+  "Office: \"Budynek Feniksa przy ul. Basztowej 15 mieszczący w swojej części od strony Rynku Kleparskiego siedzibę urzędu Dzielnicy I Stare Miasto\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

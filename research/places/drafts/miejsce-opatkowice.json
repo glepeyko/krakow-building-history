@@ -1,0 +1,13 @@
+{"id": "miejsce-opatkowice", "name": "Opatkowice", "kind": "dawna_wies", "district": 10,
+ "text": "Opatkowice były wsią benedyktynów tynieckich, od których opactwa wzięły nazwę; pierwsza wzmianka o nich pochodzi z bulli papieża Grzegorza IX z 1229 roku [1]. W średniowieczu przebiegał tędy trakt solny z Wieliczki, a w 1352 r. wspomniano młyn, nad którym pieczę sprawowało opactwo tynieckie [1]. Opatkowice włączono do Krakowa 1 stycznia 1973 r., a 13 czerwca 2021 r. otwarto tu przystanek kolejowy Kraków Opatkowice [1].",
+ "sources": [{"title": "Wikipedia: Opatkowice (Kraków) (wersja 80932134)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Opatkowice_%28Krak%C3%B3w%29&oldid=80932134"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Opatkowice_%28Krak%C3%B3w%29",
+ "facts": [
+  "abbey village: \"Wieś opactwa benedyktynów tynieckich w powiecie szczyrzyckim województwa krakowskiego w końcu XVI wieku\"; \"Nazwa wywodzi się od Opactwa Tynieckiego, pod którego władaniem leżały niegdyś te ziemie.\"",
+  "1229: \"Pierwsza wzmiankę o Opatkowicach znajduje się w bulli papieża Grzegorza IX z 1229 roku.\"",
+  "salt road / mill: \"W średniowieczu przez Opatkowice przebiegał trakt solny z Wieliczki. Znajdują się tam również informacje o młynie znajdującym się pod opieką opactwa tynieckiego ... był to rok 1352\"",
+  "1973: \"od 1 stycznia 1973 w granicach Krakowa\"",
+  "station: \"13 czerwca 2021 roku otwarto przystanek kolejowy Kraków Opatkowice.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}

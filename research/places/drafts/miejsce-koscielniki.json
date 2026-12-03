@@ -1,0 +1,14 @@
+{"id": "miejsce-koscielniki", "name": "Kościelniki", "kind": "dawna_wies", "district": 18,
+ "text": "Kościelniki były wsią pod Krakowem w dolinie Potoku Kościelnickiego, około 20 km na wschód od centrum miasta; w 1369 r. należały do Goworka z Kościelnik [1]. Na przełomie XIX i XX w. przyłączono do nich wieś Stanisławice, a od 1973 r. Kościelniki leżą w granicach Krakowa [1]. Wśród zabytków wymienia się barokowy pałac budowany w latach 1697–1730, później przebudowany w stylu klasycystycznym, wraz z ogrodem geometrycznym z 1712 r. z tarasami i kanałami [1].",
+ "sources": [{"title": "Wikipedia: Kościelniki (Kraków) (wersja 78987332)",
+              "url": "https://pl.wikipedia.org/w/index.php?title=Ko%C5%9Bcielniki_%28Krak%C3%B3w%29&oldid=78987332"}],
+ "wikipedia": "https://pl.wikipedia.org/wiki/Ko%C5%9Bcielniki_%28Krak%C3%B3w%29",
+ "facts": [
+  "location: \"dawniej wieś podkrakowska, zlokalizowana w dolinie Potoku Kościelnickiego, około 20 km na wschód od centrum Krakowa\"",
+  "1369: \"Wzmiankowana w 1369 roku kiedy to stanowiła własność Goworka (Gwarka) z Kościelnik.\"",
+  "Stanisławice: \"Na przełomie XIX i XX w. do Kościelnik przyłączono wieś Stanisławice.\"",
+  "1973: \"Od roku 1973 w granicach Krakowa\"",
+  "palace: \"Pałac budowany w latach 1697–1730 w stylu barokowym, później przebudowany w stylu klasycystycznym.\"",
+  "garden: \"Ogród geometryczny z 1712 r. (przekomponowany w XVIII wieku) z terasami i kanałami.\""
+ ],
+ "status": "ai_draft_unverified", "researched_at": "2026-12-03"}
