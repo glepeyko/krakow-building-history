@@ -11,7 +11,7 @@
    "route": "polona",
    "polona_uuid": "50db8941-9445-4c8f-82a1-592381887c0f",
    "item_url": "https://polona.pl/item-view/50db8941-9445-4c8f-82a1-592381887c0f",
-   "page_url": "https://polona.pl/item-view/50db8941-9445-4c8f-82a1-592381887c0f?page={scan0}",
+   "page_url": "https://polona.pl/item-view/50db8941-9445-4c8f-82a1-592381887c0f?page={scan}",
    "covers": {
     "streets": [
      "Floriańska"
@@ -35,7 +35,7 @@
    "route": "polona",
    "polona_uuid": "31b7a477-c974-4ebb-ad41-c7b4640c9e5b",
    "item_url": "https://polona.pl/item-view/31b7a477-c974-4ebb-ad41-c7b4640c9e5b",
-   "page_url": "https://polona.pl/item-view/31b7a477-c974-4ebb-ad41-c7b4640c9e5b?page={scan0}",
+   "page_url": "https://polona.pl/item-view/31b7a477-c974-4ebb-ad41-c7b4640c9e5b?page={scan}",
    "covers": {
     "streets": [
      "Floriańska"
@@ -60,7 +60,7 @@
    "route": "polona",
    "polona_uuid": "52d1945f-f916-486f-8d0e-e67054d0286c",
    "item_url": "https://polona.pl/item-view/52d1945f-f916-486f-8d0e-e67054d0286c",
-   "page_url": "https://polona.pl/item-view/52d1945f-f916-486f-8d0e-e67054d0286c?page={scan0}",
+   "page_url": "https://polona.pl/item-view/52d1945f-f916-486f-8d0e-e67054d0286c?page={scan}",
    "covers": {
     "streets": [
      "Sławkowska"
@@ -84,7 +84,7 @@
    "route": "polona",
    "polona_uuid": "db15e53d-3db9-48cb-99b1-5d7d06bb6896",
    "item_url": "https://polona.pl/item-view/db15e53d-3db9-48cb-99b1-5d7d06bb6896",
-   "page_url": "https://polona.pl/item-view/db15e53d-3db9-48cb-99b1-5d7d06bb6896?page={scan0}",
+   "page_url": "https://polona.pl/item-view/db15e53d-3db9-48cb-99b1-5d7d06bb6896?page={scan}",
    "covers": {
     "streets": [
      "Sławkowska"
@@ -133,7 +133,7 @@
    "route": "polona",
    "polona_uuid": "9924bd5e-2f35-4865-af8b-4dbc598ceba0",
    "item_url": "https://polona.pl/item-view/9924bd5e-2f35-4865-af8b-4dbc598ceba0",
-   "page_url": "https://polona.pl/item-view/9924bd5e-2f35-4865-af8b-4dbc598ceba0?page={scan0}",
+   "page_url": "https://polona.pl/item-view/9924bd5e-2f35-4865-af8b-4dbc598ceba0?page={scan}",
    "covers": {
     "streets": [
      "Świętego Jana"
@@ -182,7 +182,7 @@
    "route": "polona",
    "polona_uuid": "25b3fe29-6555-4f5d-96f4-e48de63ec5b5",
    "item_url": "https://polona.pl/item-view/25b3fe29-6555-4f5d-96f4-e48de63ec5b5",
-   "page_url": "https://polona.pl/item-view/25b3fe29-6555-4f5d-96f4-e48de63ec5b5?page={scan0}",
+   "page_url": "https://polona.pl/item-view/25b3fe29-6555-4f5d-96f4-e48de63ec5b5?page={scan}",
    "covers": {
     "streets": [
      "Grodzka"
@@ -206,7 +206,7 @@
    "route": "polona",
    "polona_uuid": "c6178b08-8a4c-4a29-ae37-679e1dad6953",
    "item_url": "https://polona.pl/item-view/c6178b08-8a4c-4a29-ae37-679e1dad6953",
-   "page_url": "https://polona.pl/item-view/c6178b08-8a4c-4a29-ae37-679e1dad6953?page={scan0}",
+   "page_url": "https://polona.pl/item-view/c6178b08-8a4c-4a29-ae37-679e1dad6953?page={scan}",
    "covers": {
     "streets": [
      "Grodzka"
@@ -230,7 +230,7 @@
    "route": "polona",
    "polona_uuid": "1543c6ff-7fbc-4d5a-a4b9-d50b3e6e702d",
    "item_url": "https://polona.pl/item-view/1543c6ff-7fbc-4d5a-a4b9-d50b3e6e702d",
-   "page_url": "https://polona.pl/item-view/1543c6ff-7fbc-4d5a-a4b9-d50b3e6e702d?page={scan0}",
+   "page_url": "https://polona.pl/item-view/1543c6ff-7fbc-4d5a-a4b9-d50b3e6e702d?page={scan}",
    "covers": {
     "area": "whole city"
    },
@@ -251,7 +251,7 @@
    "route": "polona",
    "polona_uuid": "d01c8711-8acb-4c77-9fce-d7225282250d",
    "item_url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d",
-   "page_url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page={scan0}",
+   "page_url": "https://polona.pl/item-view/d01c8711-8acb-4c77-9fce-d7225282250d?page={scan}",
    "covers": {
     "area": "whole city + Podgórze"
    },
@@ -272,7 +272,7 @@
    "route": "polona",
    "polona_uuid": "9ee2b213-1bd9-4b66-87bb-c489c0a987d4",
    "item_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4",
-   "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page={scan0}",
+   "page_url": "https://polona.pl/item-view/9ee2b213-1bd9-4b66-87bb-c489c0a987d4?page={scan}",
    "covers": {
     "area": "whole city + suburbs"
    },
@@ -293,7 +293,7 @@
    "route": "polona",
    "polona_uuid": "199fcdeb-c01d-4c30-8874-a5296572674b",
    "item_url": "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b",
-   "page_url": "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page={scan0}",
+   "page_url": "https://polona.pl/item-view/199fcdeb-c01d-4c30-8874-a5296572674b?page={scan}",
    "covers": {
     "area": "Old Town and inner suburbs"
    },
@@ -314,7 +314,7 @@
    "route": "polona",
    "polona_uuid": "50e2db2c-a4c8-4bd8-b1af-05b381186fcb",
    "item_url": "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb",
-   "page_url": "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page={scan0}",
+   "page_url": "https://polona.pl/item-view/50e2db2c-a4c8-4bd8-b1af-05b381186fcb?page={scan}",
    "covers": {
     "area": "Kazimierz"
    },
@@ -335,7 +335,7 @@
    "route": "polona",
    "polona_uuid": "4f595d2a-1107-4c4f-a829-a572c4e44e51",
    "item_url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51",
-   "page_url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page={scan0}",
+   "page_url": "https://polona.pl/item-view/4f595d2a-1107-4c4f-a829-a572c4e44e51?page={scan}",
    "covers": {
     "area": "Kazimierz"
    },
@@ -356,7 +356,7 @@
    "route": "polona",
    "polona_uuid": "285d55bc-70d2-4a60-b8ab-1eaa56d49951",
    "item_url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951",
-   "page_url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page={scan0}",
+   "page_url": "https://polona.pl/item-view/285d55bc-70d2-4a60-b8ab-1eaa56d49951?page={scan}",
    "covers": {
     "area": "whole city"
    },

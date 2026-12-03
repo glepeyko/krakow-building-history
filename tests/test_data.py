@@ -152,3 +152,28 @@ class CorrectionsFileTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PolonaLinkTests(unittest.TestCase):
+    """Polona's viewer ?page= is the 0-based tile index, which is also our scan
+    number (the full-text ZIP's page0000 = tile 0; checked 2026-12-02). A
+    citation titled "skan N" must link to ?page=N, not N-1."""
+
+    FILES = ["ai_drafts.json", "street_history.json", "old_numbers.json"]
+
+    def test_scan_matches_page_param(self):
+        pat = re.compile(r'"title": "[^"]*skan (\d+)[^"]*", "url": "https://polona\.pl/item-view/[0-9a-f-]+\?page=(\d+)"')
+        for name in self.FILES:
+            p = ROOT / "data" / "research" / name
+            if not p.exists():
+                continue
+            text = p.read_text(encoding="utf-8")
+            for m in pat.finditer(text):
+                with self.subTest(file=name, scan=m.group(1)):
+                    self.assertEqual(m.group(1), m.group(2))
+
+    def test_library_patterns(self):
+        lib = json.loads((ROOT / "data" / "research" / "library.json").read_text(encoding="utf-8"))
+        for s in lib["sources"] if isinstance(lib, dict) else lib:
+            if s["route"] == "polona":
+                self.assertIn("?page={scan}", s["page_url"], s["id"])

@@ -1,0 +1,1365 @@
+{
+ "stats": {
+  "scans_compared": 2,
+  "pairs": 49,
+  "agree": 49,
+  "disagree": 0,
+  "only_one_read": 0,
+  "doubt": 0,
+  "agreement_rate": 1.0,
+  "missing_A": [
+   26,
+   34,
+   42,
+   50,
+   58,
+   59
+  ],
+  "missing_B": [
+   30,
+   31,
+   38,
+   46,
+   47,
+   54,
+   55,
+   62,
+   63
+  ]
+ },
+ "rows": [
+  {
+   "scan": 22,
+   "pos": 0,
+   "A": {
+    "text": "Abel Chaja, ul. Kupa 10 (140).",
+    "owner": "Abel Chaja",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "10",
+      "old_number": "140"
+     }
+    ]
+   },
+   "B": {
+    "text": "Abel Chaja, ul. Kupa 10 (140).",
+    "owner": "Abel Chaja",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "10",
+      "old_number": "140"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 1,
+   "A": {
+    "text": "Abramowicz Joanna, ul. Garncarska 7 (24a).",
+    "owner": "Abramowicz Joanna",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "7",
+      "old_number": "24a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Abramowicz Joanna, ul. Garncarska 7 (24a).",
+    "owner": "Abramowicz Joanna",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "7",
+      "old_number": "24a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 2,
+   "A": {
+    "text": "Adamski Michał ul. św. Filipa (191).",
+    "owner": "Adamski Michał",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "",
+      "old_number": "191"
+     }
+    ]
+   },
+   "B": {
+    "text": "Adamski Michał ul. św. Filipa (191).",
+    "owner": "Adamski Michał",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "",
+      "old_number": "191"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 3,
+   "A": {
+    "text": "Adamski Piotr i Maryanna, ul. Koletek 13 (32).",
+    "owner": "Adamski Piotr i Maryanna",
+    "houses": [
+     {
+      "street": "Koletek",
+      "number": "13",
+      "old_number": "32"
+     }
+    ]
+   },
+   "B": {
+    "text": "Adamski Piotr i Maryanna, ul. Koletek 13 (32).",
+    "owner": "Adamski Piotr i Maryanna",
+    "houses": [
+     {
+      "street": "Koletek",
+      "number": "13",
+      "old_number": "32"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 4,
+   "A": {
+    "text": "Adamski Walenty, Ludwika, Rynek Kleparski 10 (85).",
+    "owner": "Adamski Walenty, Ludwika",
+    "houses": [
+     {
+      "street": "Rynek Kleparski",
+      "number": "10",
+      "old_number": "85"
+     }
+    ]
+   },
+   "B": {
+    "text": "Adamski Walenty, Ludwika, Rynek Kleparski 10 (85).",
+    "owner": "Adamski Walenty, Ludwika",
+    "houses": [
+     {
+      "street": "Rynek Kleparski",
+      "number": "10",
+      "old_number": "85"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 5,
+   "A": {
+    "text": "Adelung Rachla, ul. Augustyańska 17 (45).",
+    "owner": "Adelung Rachla",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "17",
+      "old_number": "45"
+     }
+    ]
+   },
+   "B": {
+    "text": "Adelung Rachla, ul. Augustyańska 17 (45).",
+    "owner": "Adelung Rachla",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "17",
+      "old_number": "45"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 6,
+   "A": {
+    "text": "Adnerbach Berisch, ul. Szeroka 8 (227).",
+    "owner": "Adnerbach Berisch",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "8",
+      "old_number": "227"
+     }
+    ]
+   },
+   "B": {
+    "text": "Adnerbach Berisch, ul. Szeroka 8 (227).",
+    "owner": "Adnerbach Berisch",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "8",
+      "old_number": "227"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 7,
+   "A": {
+    "text": "Affe Sara, ul. Gazowa 6 (325).",
+    "owner": "Affe Sara",
+    "houses": [
+     {
+      "street": "Gazowa",
+      "number": "6",
+      "old_number": "325"
+     }
+    ]
+   },
+   "B": {
+    "text": "Affe Sara, ul. Gazowa 6 (325).",
+    "owner": "Affe Sara",
+    "houses": [
+     {
+      "street": "Gazowa",
+      "number": "6",
+      "old_number": "325"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 8,
+   "A": {
+    "text": "Akademja krakowska, ul. św. Anny 6 (193). „Collegium fisicum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "6",
+      "old_number": "193"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. św. Anny 6 (193). „Collegium fisicum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "6",
+      "old_number": "193"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 9,
+   "A": {
+    "text": "Akademja krakowska, ul. św. Anny 8 (194) i 10 (195). „Biblioteka Jagiellońska.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "8",
+      "old_number": "194"
+     },
+     {
+      "street": "św. Anny",
+      "number": "10",
+      "old_number": "195"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. św. Anny 8 (194) i 10 (195). „Biblioteka Jagiellońska.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "8",
+      "old_number": "194"
+     },
+     {
+      "street": "św. Anny",
+      "number": "10",
+      "old_number": "195"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 22,
+   "pos": 10,
+   "A": {
+    "text": "Akademja krakowska, ul. św. Anny 12 (196). „Gimnazyum św. Anny.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "12",
+      "old_number": "196"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. św. Anny 12 (196). „Gimnazyum św. Anny.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "12",
+      "old_number": "196"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 0,
+   "A": {
+    "text": "Akademja krakowska, ul. Gołębia 11 (190). „Collegium minus.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "11",
+      "old_number": "190"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Gołębia 11 (190). „Collegium minus.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "11",
+      "old_number": "190"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 1,
+   "A": {
+    "text": "Akademja krakowska, ul. Gołębia 20 (185). „Akademja Techn. przem.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "20",
+      "old_number": "185"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Gołębia 20 (185). „Akademja Techn. przem.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "20",
+      "old_number": "185"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 2,
+   "A": {
+    "text": "Akademja krakowska, ul. Gołębia 22 (186/7). „Collegium novum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "22",
+      "old_number": "186/7"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Gołębia 22 (186/7). „Collegium novum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "22",
+      "old_number": "186/7"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 3,
+   "A": {
+    "text": "Akademja krakowska, ul. Grodzka 53 (106). „Collegium Juridicum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "53",
+      "old_number": "106"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Grodzka 53 (106). „Collegium Juridicum.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "53",
+      "old_number": "106"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 4,
+   "A": {
+    "text": "Akademja krakowska, ul. Jagiellońska 22 (181).",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Jagiellońska",
+      "number": "22",
+      "old_number": "181"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Jagiellońska 22 (181).",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Jagiellońska",
+      "number": "22",
+      "old_number": "181"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 5,
+   "A": {
+    "text": "Akademja krakowska, ul. Kopernika 5 (45). „Klinika,“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "5",
+      "old_number": "45"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Kopernika 5 (45). „Klinika,“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "5",
+      "old_number": "45"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 6,
+   "A": {
+    "text": "Akademja krakowska, ul. Kopernika 25 (52). „Obserwatoryum astronom. i Ogród botaniczny.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "25",
+      "old_number": "52"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja krakowska, ul. Kopernika 25 (52). „Obserwatoryum astronom. i Ogród botaniczny.“",
+    "owner": "Akademja krakowska",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "25",
+      "old_number": "52"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 7,
+   "A": {
+    "text": "Akademja Umiejętności, ul. Sławkowska 17 (282).",
+    "owner": "Akademja Umiejętności",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "17",
+      "old_number": "282"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja Umiejętności, ul. Sławkowska 17 (282).",
+    "owner": "Akademja Umiejętności",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "17",
+      "old_number": "282"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 8,
+   "A": {
+    "text": "Akademja Umiejętności, ul. Sławkowska 19 (283).",
+    "owner": "Akademja Umiejętności",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "19",
+      "old_number": "283"
+     }
+    ]
+   },
+   "B": {
+    "text": "Akademja Umiejętności, ul. Sławkowska 19 (283).",
+    "owner": "Akademja Umiejętności",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "19",
+      "old_number": "283"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 9,
+   "A": {
+    "text": "Aleksandrowicz Manases i t. d., ul. Kupa 26 (151).",
+    "owner": "Aleksandrowicz Manases i t. d.",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "26",
+      "old_number": "151"
+     }
+    ]
+   },
+   "B": {
+    "text": "Aleksandrowicz Manases i t. d., ul. Kupa 26 (151).",
+    "owner": "Aleksandrowicz Manases i t. d.",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "26",
+      "old_number": "151"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 10,
+   "A": {
+    "text": "Alter Mann, ul. Szeroka 40 (215).",
+    "owner": "Alter Mann",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "40",
+      "old_number": "215"
+     }
+    ]
+   },
+   "B": {
+    "text": "Alter Mann, ul. Szeroka 40 (215).",
+    "owner": "Alter Mann",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "40",
+      "old_number": "215"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 11,
+   "A": {
+    "text": "Anisfeld Rafał Jonasz, ul. Warszawska 11 (142).",
+    "owner": "Anisfeld Rafał Jonasz",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "11",
+      "old_number": "142"
+     }
+    ]
+   },
+   "B": {
+    "text": "Anisfeld Rafał Jonasz, ul. Warszawska 11 (142).",
+    "owner": "Anisfeld Rafał Jonasz",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "11",
+      "old_number": "142"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 12,
+   "A": {
+    "text": "Anisfeld Rafał i t. d., ul. Stradomska 19 (22).",
+    "owner": "Anisfeld Rafał i t. d.",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "19",
+      "old_number": "22"
+     }
+    ]
+   },
+   "B": {
+    "text": "Anisfeld Rafał i t. d., ul. Stradomska 19 (22).",
+    "owner": "Anisfeld Rafał i t. d.",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "19",
+      "old_number": "22"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 13,
+   "A": {
+    "text": "Antoniewicz Jakób, Marya, ul. Krupnicza 25 (135a).",
+    "owner": "Antoniewicz Jakób, Marya",
+    "houses": [
+     {
+      "street": "Krupnicza",
+      "number": "25",
+      "old_number": "135a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Antoniewicz Jakób, Marya, ul. Krupnicza 25 (135a).",
+    "owner": "Antoniewicz Jakób, Marya",
+    "houses": [
+     {
+      "street": "Krupnicza",
+      "number": "25",
+      "old_number": "135a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 14,
+   "A": {
+    "text": "Antoniewicz Bołoz Jakób, ul. Garncarska (135a)",
+    "owner": "Antoniewicz Bołoz Jakób",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "",
+      "old_number": "135a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Antoniewicz Bołoz Jakób, ul. Garncarska (135a)",
+    "owner": "Antoniewicz Bołoz Jakób",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "",
+      "old_number": "135a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 15,
+   "A": {
+    "text": "Arber Nachmann, ul. Ciemna 3 (210).",
+    "owner": "Arber Nachmann",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "3",
+      "old_number": "210"
+     }
+    ]
+   },
+   "B": {
+    "text": "Arber Nachmann, ul. Ciemna 3 (210).",
+    "owner": "Arber Nachmann",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "3",
+      "old_number": "210"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 16,
+   "A": {
+    "text": "Arcybractwo Miłosierdzia i Banku pobożnego, ul. Sienna 5 (466).",
+    "owner": "Arcybractwo Miłosierdzia i Banku pobożnego",
+    "houses": [
+     {
+      "street": "Sienna",
+      "number": "5",
+      "old_number": "466"
+     }
+    ]
+   },
+   "B": {
+    "text": "Arcybractwo Miłosierdzia i Banku pobożnego, ul. Sienna 5 (466).",
+    "owner": "Arcybractwo Miłosierdzia i Banku pobożnego",
+    "houses": [
+     {
+      "street": "Sienna",
+      "number": "5",
+      "old_number": "466"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 17,
+   "A": {
+    "text": "Arenstein Rachla Laja, ul. Floryańska 25 (355).",
+    "owner": "Arenstein Rachla Laja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "25",
+      "old_number": "355"
+     }
+    ]
+   },
+   "B": {
+    "text": "Arenstein Rachla Laja, ul. Floryańska 25 (355).",
+    "owner": "Arenstein Rachla Laja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "25",
+      "old_number": "355"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 18,
+   "A": {
+    "text": "Armatowicz Feliks, Wiktorya, ul. Batorego 1 (92/3).",
+    "owner": "Armatowicz Feliks, Wiktorya",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "1",
+      "old_number": "92/3"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armatowicz Feliks, Wiktorya, ul. Batorego 1 (92/3).",
+    "owner": "Armatowicz Feliks, Wiktorya",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "1",
+      "old_number": "92/3"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 19,
+   "A": {
+    "text": "Armatowicz Feliks, Wiktorya, ul. Karmelicka 57 (143a).",
+    "owner": "Armatowicz Feliks, Wiktorya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "57",
+      "old_number": "143a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armatowicz Feliks, Wiktorya, ul. Karmelicka 57 (143a).",
+    "owner": "Armatowicz Feliks, Wiktorya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "57",
+      "old_number": "143a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 20,
+   "A": {
+    "text": "Armatowicz Wiktorya, ul. Grodzka 16 (61).",
+    "owner": "Armatowicz Wiktorya",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "16",
+      "old_number": "61"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armatowicz Wiktorya, ul. Grodzka 16 (61).",
+    "owner": "Armatowicz Wiktorya",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "16",
+      "old_number": "61"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 21,
+   "A": {
+    "text": "Armatys Marya, ul. Grodzka 5 (84).",
+    "owner": "Armatys Marya",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "5",
+      "old_number": "84"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armatys Marya, ul. Grodzka 5 (84).",
+    "owner": "Armatys Marya",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "5",
+      "old_number": "84"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 22,
+   "A": {
+    "text": "Armółowicz Józefa, ul. Grodzka 23 (92).",
+    "owner": "Armółowicz Józefa",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "23",
+      "old_number": "92"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armółowicz Józefa, ul. Grodzka 23 (92).",
+    "owner": "Armółowicz Józefa",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "23",
+      "old_number": "92"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 23,
+   "A": {
+    "text": "Armółowicz Stanisław, ul. Kolejowa 20 i 21 (65).",
+    "owner": "Armółowicz Stanisław",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "20 i 21",
+      "old_number": "65"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armółowicz Stanisław, ul. Kolejowa 20 i 21 (65).",
+    "owner": "Armółowicz Stanisław",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "20 i 21",
+      "old_number": "65"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 24,
+   "A": {
+    "text": "Armółowicz Stanisław, ul. Szczepańska 7 (236).",
+    "owner": "Armółowicz Stanisław",
+    "houses": [
+     {
+      "street": "Szczepańska",
+      "number": "7",
+      "old_number": "236"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armółowicz Stanisław, ul. Szczepańska 7 (236).",
+    "owner": "Armółowicz Stanisław",
+    "houses": [
+     {
+      "street": "Szczepańska",
+      "number": "7",
+      "old_number": "236"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 25,
+   "A": {
+    "text": "Armółowicz Wiktor, ul. Wielopole 12 (89).",
+    "owner": "Armółowicz Wiktor",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "12",
+      "old_number": "89"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armółowicz Wiktor, ul. Wielopole 12 (89).",
+    "owner": "Armółowicz Wiktor",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "12",
+      "old_number": "89"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 26,
+   "A": {
+    "text": "Armółowicz Wiktor i Paulina, ul. Floryańska 51 (368).",
+    "owner": "Armółowicz Wiktor i Paulina",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "51",
+      "old_number": "368"
+     }
+    ]
+   },
+   "B": {
+    "text": "Armółowicz Wiktor i Paulina, ul. Floryańska 51 (368).",
+    "owner": "Armółowicz Wiktor i Paulina",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "51",
+      "old_number": "368"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 27,
+   "A": {
+    "text": "Asnyk Adam, ul. Łobzowska 7 (99a).",
+    "owner": "Asnyk Adam",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "7",
+      "old_number": "99a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Asnyk Adam, ul. Łobzowska 7 (99a).",
+    "owner": "Asnyk Adam",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "7",
+      "old_number": "99a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 28,
+   "A": {
+    "text": "Attesländer Pinkus, Plac Matejki 1 (117).",
+    "owner": "Attesländer Pinkus",
+    "houses": [
+     {
+      "street": "Plac Matejki",
+      "number": "1",
+      "old_number": "117"
+     }
+    ]
+   },
+   "B": {
+    "text": "Attesländer Pinkus, Plac Matejki 1 (117).",
+    "owner": "Attesländer Pinkus",
+    "houses": [
+     {
+      "street": "Plac Matejki",
+      "number": "1",
+      "old_number": "117"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 29,
+   "A": {
+    "text": "Bader Mojżesz, ul. Szeroka 15 (234).",
+    "owner": "Bader Mojżesz",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "15",
+      "old_number": "234"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bader Mojżesz, ul. Szeroka 15 (234).",
+    "owner": "Bader Mojżesz",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "15",
+      "old_number": "234"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 30,
+   "A": {
+    "text": "Bakałowicz Aleksander, ul. Długa 13 (38).",
+    "owner": "Bakałowicz Aleksander",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "13",
+      "old_number": "38"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bakałowicz Aleksander, ul. Długa 13 (38).",
+    "owner": "Bakałowicz Aleksander",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "13",
+      "old_number": "38"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 31,
+   "A": {
+    "text": "Bakałowicz Aleksander, ul. Mikołajska 2 (433).",
+    "owner": "Bakałowicz Aleksander",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "2",
+      "old_number": "433"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bakałowicz Aleksander, ul. Mikołajska 2 (433).",
+    "owner": "Bakałowicz Aleksander",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "2",
+      "old_number": "433"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 32,
+   "A": {
+    "text": "Balicer Mojżesz i Sara, ul. Krakowska 34 (84).",
+    "owner": "Balicer Mojżesz i Sara",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "34",
+      "old_number": "84"
+     }
+    ]
+   },
+   "B": {
+    "text": "Balicer Mojżesz i Sara, ul. Krakowska 34 (84).",
+    "owner": "Balicer Mojżesz i Sara",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "34",
+      "old_number": "84"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 33,
+   "A": {
+    "text": "Balicka Władysława, ul. św. Tomasza 31 (416).",
+    "owner": "Balicka Władysława",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "31",
+      "old_number": "416"
+     }
+    ]
+   },
+   "B": {
+    "text": "Balicka Władysława, ul. św. Tomasza 31 (416).",
+    "owner": "Balicka Władysława",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "31",
+      "old_number": "416"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 34,
+   "A": {
+    "text": "Bałaban Jakób, Aniela, ul. Wielopole 7 (67).",
+    "owner": "Bałaban Jakób, Aniela",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "7",
+      "old_number": "67"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bałaban Jakób, Aniela, ul. Wielopole 7 (67).",
+    "owner": "Bałaban Jakób, Aniela",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "7",
+      "old_number": "67"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 35,
+   "A": {
+    "text": "Banaciński Kasper, Tekla, ul. Biskupia 8 (115).",
+    "owner": "Banaciński Kasper, Tekla",
+    "houses": [
+     {
+      "street": "Biskupia",
+      "number": "8",
+      "old_number": "115"
+     }
+    ]
+   },
+   "B": {
+    "text": "Banaciński Kasper, Tekla, ul. Biskupia 8 (115).",
+    "owner": "Banaciński Kasper, Tekla",
+    "houses": [
+     {
+      "street": "Biskupia",
+      "number": "8",
+      "old_number": "115"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 36,
+   "A": {
+    "text": "Banaszkiewicz Jan, ul. Floryańska 29 (357).",
+    "owner": "Banaszkiewicz Jan",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "29",
+      "old_number": "357"
+     }
+    ]
+   },
+   "B": {
+    "text": "Banaszkiewicz Jan, ul. Floryańska 29 (357).",
+    "owner": "Banaszkiewicz Jan",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "29",
+      "old_number": "357"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 23,
+   "pos": 37,
+   "A": {
+    "text": "Bannet Józef, ul. Krakowska 29 (69).",
+    "owner": "Bannet Józef",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "29",
+      "old_number": "69"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bannet Józef, ul. Krakowska 29 (69).",
+    "owner": "Bannet Józef",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "29",
+      "old_number": "69"
+     }
+    ]
+   },
+   "status": "agree"
+  }
+ ]
+}

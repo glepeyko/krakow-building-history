@@ -58,7 +58,8 @@ work on a branch and let the owner merge.
       (author, title, year, licence, route polona|ia|pdf|djvu, `page_url`
       with `{scan}`/`{scan0}`, `covers`, `fetch.status`). Texts are cached
       one file per scanned page in git-ignored `source-data/raw/library/<id>/p0001.txt`.
-      Polona: `?page=` is the 0-based scan index (`{scan0}`); DBC has no page
+      Polona: `?page=` is the 0-based tile index = our scan number (`{scan}`;
+      until iteration 5 the links used `{scan0}` and opened the page before); DBC has no page
       links, so its citation names the scan.
     - `data/research/old_numbers.json` — Nowolecki 1884 owner list parsed:
       `{street, street_1884, number, old_number (lc.), owner, year, source,
