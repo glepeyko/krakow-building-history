@@ -1,22 +1,14 @@
 {
  "stats": {
-  "scans_compared": 38,
-  "pairs": 1499,
-  "agree": 1475,
-  "disagree": 7,
+  "scans_compared": 48,
+  "pairs": 1813,
+  "agree": 1806,
+  "disagree": 1,
   "only_one_read": 0,
-  "doubt": 17,
-  "agreement_rate": 0.984,
-  "missing_A": [
-   45,
-   60,
-   61,
-   64,
-   166
-  ],
-  "missing_B": [
-   38
-  ]
+  "doubt": 6,
+  "agreement_rate": 0.9961,
+  "missing_A": [],
+  "missing_B": []
  },
  "rows": [
   {
@@ -11132,7 +11124,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 32,
@@ -11159,7 +11152,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 32,
@@ -11186,7 +11180,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 32,
@@ -17080,6 +17075,1143 @@
    "status": "agree"
   },
   {
+   "scan": 38,
+   "pos": 0,
+   "A": {
+    "text": "Janik Teodor, ul. Kopernika 26 (34/5).",
+    "owner": "Janik Teodor",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34/5"
+     }
+    ]
+   },
+   "B": {
+    "text": "Janik Teodor, ul. Kopernika 26 (34/5).",
+    "owner": "Janik Teodor",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34/5"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 1,
+   "A": {
+    "text": "Janikowska Stanisława, ul. Basztowa 4 (122).",
+    "owner": "Janikowska Stanisława",
+    "houses": [
+     {
+      "street": "Basztowa",
+      "number": "4",
+      "old_number": "122"
+     }
+    ]
+   },
+   "B": {
+    "text": "Janikowska Stanisława, ul. Basztowa 4 (122).",
+    "owner": "Janikowska Stanisława",
+    "houses": [
+     {
+      "street": "Basztowa",
+      "number": "4",
+      "old_number": "122"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 2,
+   "A": {
+    "text": "Jankoś Jakób, Maryanna, ul. Zwierzyniecka 17 (41).",
+    "owner": "Jankoś Jakób, Maryanna",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "17",
+      "old_number": "41"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jankoś Jakób, Maryanna, ul. Zwierzyniecka 17 (41).",
+    "owner": "Jankoś Jakób, Maryanna",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "17",
+      "old_number": "41"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 3,
+   "A": {
+    "text": "Jankowska Olimpia, ul. Szczepańska 11 (238).",
+    "owner": "Jankowska Olimpia",
+    "houses": [
+     {
+      "street": "Szczepańska",
+      "number": "11",
+      "old_number": "238"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jankowska Olimpia, ul. Szczepańska 11 (238).",
+    "owner": "Jankowska Olimpia",
+    "houses": [
+     {
+      "street": "Szczepańska",
+      "number": "11",
+      "old_number": "238"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 4,
+   "A": {
+    "text": "Janowska Józefa, ul. Szewska 19 (227).",
+    "owner": "Janowska Józefa",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "19",
+      "old_number": "227"
+     }
+    ]
+   },
+   "B": {
+    "text": "Janowska Józefa, ul. Szewska 19 (227).",
+    "owner": "Janowska Józefa",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "19",
+      "old_number": "227"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 5,
+   "A": {
+    "text": "Janowska Marya, ul. Kolejowa 16 (63).",
+    "owner": "Janowska Marya",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "16",
+      "old_number": "63"
+     }
+    ]
+   },
+   "B": {
+    "text": "Janowska Marya, ul. Kolejowa 16 (63).",
+    "owner": "Janowska Marya",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "16",
+      "old_number": "63"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 6,
+   "A": {
+    "text": "Januar Markus i Zlate, ul. Stradomska 17 (21).",
+    "owner": "Januar Markus i Zlate",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "17",
+      "old_number": "21"
+     }
+    ]
+   },
+   "B": {
+    "text": "Januar Markus i Zlate, ul. Stradomska 17 (21).",
+    "owner": "Januar Markus i Zlate",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "17",
+      "old_number": "21"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 7,
+   "A": {
+    "text": "Januszkiewicz Teodora, ul. Karmelicka 41 (65).",
+    "owner": "Januszkiewicz Teodora",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "41",
+      "old_number": "65"
+     }
+    ]
+   },
+   "B": {
+    "text": "Januszkiewicz Teodora, ul. Karmelicka 41 (65).",
+    "owner": "Januszkiewicz Teodora",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "41",
+      "old_number": "65"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 8,
+   "A": {
+    "text": "Jarek Błażej i Julja, ul. Dietlowska 26 (105).",
+    "owner": "Jarek Błażej i Julja",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "26",
+      "old_number": "105"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jarck Błażej i Julja, ul. Dietlowska 26 (105).",
+    "owner": "Jarck Błażej i Julja",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "26",
+      "old_number": "105"
+     }
+    ]
+   },
+   "status": "disagree"
+  },
+  {
+   "scan": 38,
+   "pos": 9,
+   "A": {
+    "text": "Jarosz Stanisława, ul. Starowiślna 18 i 20 (78).",
+    "owner": "Jarosz Stanisława",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "18 i 20",
+      "old_number": "78"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jarosz Stanisława, ul. Starowiślna 18 i 20 (78).",
+    "owner": "Jarosz Stanisława",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "18 i 20",
+      "old_number": "78"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 10,
+   "A": {
+    "text": "Jaroszyński Józef, ul. Pawia 1 (1).",
+    "owner": "Jaroszyński Józef",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "1",
+      "old_number": "1"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jaroszyński Józef, ul. Pawia 1 (1).",
+    "owner": "Jaroszyński Józef",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "1",
+      "old_number": "1"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 11,
+   "A": {
+    "text": "Jarynkiewicz Jakób, Józefa, ul. Łobzowska 35 (107).",
+    "owner": "Jarynkiewicz Jakób, Józefa",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "35",
+      "old_number": "107"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jarynkiewicz Jakób, Józefa, ul. Łobzowska 35 (107).",
+    "owner": "Jarynkiewicz Jakób, Józefa",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "35",
+      "old_number": "107"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 12,
+   "A": {
+    "text": "Jarynkiewicz Józefa, ul. Szewska 5 (220).",
+    "owner": "Jarynkiewicz Józefa",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "5",
+      "old_number": "220"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jarynkiewicz Józefa, ul. Szewska 5 (220).",
+    "owner": "Jarynkiewicz Józefa",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "5",
+      "old_number": "220"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 13,
+   "A": {
+    "text": "Jasiński Błażej i Agnieszka, ul. Poselska 19 (497).",
+    "owner": "Jasiński Błażej i Agnieszka",
+    "houses": [
+     {
+      "street": "Poselska",
+      "number": "19",
+      "old_number": "497"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jasiński Błażej i Agnieszka, ul. Poselska 19 (497).",
+    "owner": "Jasiński Błażej i Agnieszka",
+    "houses": [
+     {
+      "street": "Poselska",
+      "number": "19",
+      "old_number": "497"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 14,
+   "A": {
+    "text": "Jasiński Józef, Maryanna i t. d., ul. Krakowska 63 (34) 65 (35).",
+    "owner": "Jasiński Józef, Maryanna i t. d.",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "63",
+      "old_number": "34"
+     },
+     {
+      "street": "Krakowska",
+      "number": "65",
+      "old_number": "35"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jasiński Józef, Maryanna i t. d., ul. Krakowska 63 (34) 65 (35).",
+    "owner": "Jasiński Józef, Maryanna i t. d.",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "63",
+      "old_number": "34"
+     },
+     {
+      "street": "Krakowska",
+      "number": "65",
+      "old_number": "35"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 15,
+   "A": {
+    "text": "Jaszczurowski Józef, ul. Jagiellońska 9 (205).",
+    "owner": "Jaszczurowski Józef",
+    "houses": [
+     {
+      "street": "Jagiellońska",
+      "number": "9",
+      "old_number": "205"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jaszczurowski Józef, ul. Jagiellońska 9 (205).",
+    "owner": "Jaszczurowski Józef",
+    "houses": [
+     {
+      "street": "Jagiellońska",
+      "number": "9",
+      "old_number": "205"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 16,
+   "A": {
+    "text": "Jaworska Paulina, Rynek główny 23 (17).",
+    "owner": "Jaworska Paulina",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "23",
+      "old_number": "17"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jaworska Paulina, Rynek główny 23 (17).",
+    "owner": "Jaworska Paulina",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "23",
+      "old_number": "17"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 17,
+   "A": {
+    "text": "Jaworska Wanda, ul. Pawia 13 (143).",
+    "owner": "Jaworska Wanda",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "13",
+      "old_number": "143"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jaworska Wanda, ul. Pawia 13 (143).",
+    "owner": "Jaworska Wanda",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "13",
+      "old_number": "143"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 18,
+   "A": {
+    "text": "Jendel Helena, ul. Garncarska 6 (20).",
+    "owner": "Jendel Helena",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "6",
+      "old_number": "20"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jendel Helena, ul. Garncarska 6 (20).",
+    "owner": "Jendel Helena",
+    "houses": [
+     {
+      "street": "Garncarska",
+      "number": "6",
+      "old_number": "20"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 19,
+   "A": {
+    "text": "Jezierski Antoni i Karolina, ul. Szpitalna 9 (399).",
+    "owner": "Jezierski Antoni i Karolina",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "9",
+      "old_number": "399"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jezierski Antoni i Karolina, ul. Szpitalna 9 (399).",
+    "owner": "Jezierski Antoni i Karolina",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "9",
+      "old_number": "399"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 20,
+   "A": {
+    "text": "Jędrzejek Florentyna, ul Łobzowska 29 (106).",
+    "owner": "Jędrzejek Florentyna",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "29",
+      "old_number": "106"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jędrzejek Florentyna, ul Łobzowska 29 (106).",
+    "owner": "Jędrzejek Florentyna",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "29",
+      "old_number": "106"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 21,
+   "A": {
+    "text": "John August Alfred, ul. Lubicz 15 (9/10).",
+    "owner": "John August Alfred",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "15",
+      "old_number": "9/10"
+     }
+    ]
+   },
+   "B": {
+    "text": "John August Alfred, ul. Lubicz 15 (9/10).",
+    "owner": "John August Alfred",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "15",
+      "old_number": "9/10"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 22,
+   "A": {
+    "text": "John Juliusz August i Matylda, ul. Stolarska 13 (480).",
+    "owner": "John Juliusz August i Matylda",
+    "houses": [
+     {
+      "street": "Stolarska",
+      "number": "13",
+      "old_number": "480"
+     }
+    ]
+   },
+   "B": {
+    "text": "John Juliusz August i Matylda, ul. Stolarska 13 (480).",
+    "owner": "John Juliusz August i Matylda",
+    "houses": [
+     {
+      "street": "Stolarska",
+      "number": "13",
+      "old_number": "480"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 23,
+   "A": {
+    "text": "John Juljusz August, ul. Krakowska 18 (91).",
+    "owner": "John Juljusz August",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "18",
+      "old_number": "91"
+     }
+    ]
+   },
+   "B": {
+    "text": "John Juljusz August, ul. Krakowska 18 (91).",
+    "owner": "John Juljusz August",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "18",
+      "old_number": "91"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 24,
+   "A": {
+    "text": "Josephsthal Lebel, ul. Estery 14 (122).",
+    "owner": "Josephsthal Lebel",
+    "houses": [
+     {
+      "street": "Estery",
+      "number": "14",
+      "old_number": "122"
+     }
+    ]
+   },
+   "B": {
+    "text": "Josephsthal Lebel, ul. Estery 14 (122).",
+    "owner": "Josephsthal Lebel",
+    "houses": [
+     {
+      "street": "Estery",
+      "number": "14",
+      "old_number": "122"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 25,
+   "A": {
+    "text": "Judkiewicz Juda, ul. Mostowa 10 (330b) 12 (330a).",
+    "owner": "Judkiewicz Juda",
+    "houses": [
+     {
+      "street": "Mostowa",
+      "number": "10",
+      "old_number": "330b"
+     },
+     {
+      "street": "Mostowa",
+      "number": "12",
+      "old_number": "330a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Judkiewicz Juda, ul. Mostowa 10 (330b) 12 (330a).",
+    "owner": "Judkiewicz Juda",
+    "houses": [
+     {
+      "street": "Mostowa",
+      "number": "10",
+      "old_number": "330b"
+     },
+     {
+      "street": "Mostowa",
+      "number": "12",
+      "old_number": "330a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 26,
+   "A": {
+    "text": "Jugendfein Adolf, ul. Szlak 29 (176).",
+    "owner": "Jugendfein Adolf",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "29",
+      "old_number": "176"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jugendfein Adolf, ul. Szlak 29 (176).",
+    "owner": "Jugendfein Adolf",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "29",
+      "old_number": "176"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 27,
+   "A": {
+    "text": "Jurkiewicz Hinde, ul. Podbrzezie 22 (104c).",
+    "owner": "Jurkiewicz Hinde",
+    "houses": [
+     {
+      "street": "Podbrzezie",
+      "number": "22",
+      "old_number": "104c"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jurkiewicz Hinde, ul. Podbrzezie 22 (104c).",
+    "owner": "Jurkiewicz Hinde",
+    "houses": [
+     {
+      "street": "Podbrzezie",
+      "number": "22",
+      "old_number": "104c"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 28,
+   "A": {
+    "text": "Jurkiewicz Hinde, przedtem Dębice Teresa, ul. Podbrzezie (368).",
+    "owner": "Jurkiewicz Hinde, przedtem Dębice Teresa",
+    "houses": [
+     {
+      "street": "Podbrzezie",
+      "number": "",
+      "old_number": "368"
+     }
+    ]
+   },
+   "B": {
+    "text": "Jurkiewicz Hinde, przedtem Dębice Teresa, ul. Podbrzezie (368).",
+    "owner": "Jurkiewicz Hinde, przedtem Dębice Teresa",
+    "houses": [
+     {
+      "street": "Podbrzezie",
+      "number": "",
+      "old_number": "368"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 29,
+   "A": {
+    "text": "Kabat Marya, ul. Straszewskiego 17 (9).",
+    "owner": "Kabat Marya",
+    "houses": [
+     {
+      "street": "Straszewskiego",
+      "number": "17",
+      "old_number": "9"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kabat Marya, ul. Straszewskiego 17 (9).",
+    "owner": "Kabat Marya",
+    "houses": [
+     {
+      "street": "Straszewskiego",
+      "number": "17",
+      "old_number": "9"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 30,
+   "A": {
+    "text": "Kacerz Władysław, Karolina, ul. Warszawska 11 (142).",
+    "owner": "Kacerz Władysław, Karolina",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "11",
+      "old_number": "142"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kacerz Władysław, Karolina, ul. Warszawska 11 (142).",
+    "owner": "Kacerz Władysław, Karolina",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "11",
+      "old_number": "142"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 31,
+   "A": {
+    "text": "Kachane Perla, Plac Nowy 5 (114).",
+    "owner": "Kachane Perla",
+    "houses": [
+     {
+      "street": "Plac Nowy",
+      "number": "5",
+      "old_number": "114"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kachane Perla, Plac Nowy 5 (114).",
+    "owner": "Kachane Perla",
+    "houses": [
+     {
+      "street": "Plac Nowy",
+      "number": "5",
+      "old_number": "114"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 32,
+   "A": {
+    "text": "Kachane Perla, ul. Józefa 12 (252).",
+    "owner": "Kachane Perla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "12",
+      "old_number": "252"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kachane Perla, ul. Józefa 12 (252).",
+    "owner": "Kachane Perla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "12",
+      "old_number": "252"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 33,
+   "A": {
+    "text": "Kachane Race, ul. Krakowska 4 (98) 8 (96).",
+    "owner": "Kachane Race",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "4",
+      "old_number": "98"
+     },
+     {
+      "street": "Krakowska",
+      "number": "8",
+      "old_number": "96"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kachane Race, ul. Krakowska 4 (98) 8 (96).",
+    "owner": "Kachane Race",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "4",
+      "old_number": "98"
+     },
+     {
+      "street": "Krakowska",
+      "number": "8",
+      "old_number": "96"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 34,
+   "A": {
+    "text": "Kaczmarski Jan Kanty, ul. św. Marka 6 (257).",
+    "owner": "Kaczmarski Jan Kanty",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "6",
+      "old_number": "257"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kaczmarski Jan Kanty, ul. św. Marka 6 (257).",
+    "owner": "Kaczmarski Jan Kanty",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "6",
+      "old_number": "257"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 35,
+   "A": {
+    "text": "Kaczmarski Jan Kanty, ul. Grodzka 32 (67).",
+    "owner": "Kaczmarski Jan Kanty",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "32",
+      "old_number": "67"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kaczmarski Jan Kanty, ul. Grodzka 32 (67).",
+    "owner": "Kaczmarski Jan Kanty",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "32",
+      "old_number": "67"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 36,
+   "A": {
+    "text": "Kaczorowski Karol, ul. Kopernika 26 (34/5).",
+    "owner": "Kaczorowski Karol",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34/5"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kaczorowski Karol, ul. Kopernika 26 (34/5).",
+    "owner": "Kaczorowski Karol",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34/5"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 37,
+   "A": {
+    "text": "Kaden Gustaw, ul. Karmelicka 46 (50).",
+    "owner": "Kaden Gustaw",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "46",
+      "old_number": "50"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kaden Gustaw, ul. Karmelicka 46 (50).",
+    "owner": "Kaden Gustaw",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "46",
+      "old_number": "50"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 38,
+   "A": {
+    "text": "Kałuski Mikołaj, Małgorzata, ul Blichowa 1 (62).",
+    "owner": "Kałuski Mikołaj, Małgorzata",
+    "houses": [
+     {
+      "street": "Blichowa",
+      "number": "1",
+      "old_number": "62"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kałuski Mikołaj, Małgorzata, ul Blichowa 1 (62).",
+    "owner": "Kałuski Mikołaj, Małgorzata",
+    "houses": [
+     {
+      "street": "Blichowa",
+      "number": "1",
+      "old_number": "62"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 39,
+   "A": {
+    "text": "Kałużyński Jan, Piotr, Juljan, ul. Pędzichów 16 (95).",
+    "owner": "Kałużyński Jan, Piotr, Juljan",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "16",
+      "old_number": "95"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kałużyński Jan, Piotr, Juljan, ul. Pędzichów 16 (95).",
+    "owner": "Kałużyński Jan, Piotr, Juljan",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "16",
+      "old_number": "95"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 38,
+   "pos": 40,
+   "A": {
+    "text": "Kamińska Józefa, Plac Matejki 3 (119).",
+    "owner": "Kamińska Józefa",
+    "houses": [
+     {
+      "street": "Plac Matejki",
+      "number": "3",
+      "old_number": "119"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kamińska Józefa, Plac Matejki 3 (119).",
+    "owner": "Kamińska Józefa",
+    "houses": [
+     {
+      "street": "Plac Matejki",
+      "number": "3",
+      "old_number": "119"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
    "scan": 39,
    "pos": 0,
    "A": {
@@ -17650,7 +18782,8 @@
     ],
     "doubt": "surname printed 'Kaufmnnn' (misprint kept as printed)"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 39,
@@ -18845,7 +19978,8 @@
     ],
     "doubt": "bracket punctuation printed irregularly ('18b), 18c), 18d'); the letter of '18c' is slightly damaged but reads c"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 40,
@@ -19376,7 +20510,8 @@
     ],
     "doubt": "first letter of the first name looks like 'P' (possibly a misprint for 'F')"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 40,
@@ -19538,7 +20673,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 41,
@@ -19565,7 +20701,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 41,
@@ -19889,7 +21026,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 41,
@@ -20040,7 +21178,8 @@
     "houses": [],
     "doubt": "no street printed, only '(Piasek przedm.)'"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 41,
@@ -22079,7 +23218,8 @@
     ],
     "doubt": "first name printed 'Maryauna' (misprint for Maryanna), kept as printed"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 43,
@@ -23708,6 +24848,1153 @@
    "status": "agree"
   },
   {
+   "scan": 45,
+   "pos": 0,
+   "A": {
+    "text": "Loebenstein Otton i Emilja, ul. Floryańska 53 (369).",
+    "owner": "Loebenstein Otton i Emilja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "53",
+      "old_number": "369"
+     }
+    ]
+   },
+   "B": {
+    "text": "Loebenstein Otton i Emilja, ul. Floryańska 53 (369).",
+    "owner": "Loebenstein Otton i Emilja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "53",
+      "old_number": "369"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 1,
+   "A": {
+    "text": "Löwy Markus, ul. św. Agnieszki 7 (63).",
+    "owner": "Löwy Markus",
+    "houses": [
+     {
+      "street": "św. Agnieszki",
+      "number": "7",
+      "old_number": "63"
+     }
+    ]
+   },
+   "B": {
+    "text": "Löwy Markus, ul. św. Agnieszki 7 (63).",
+    "owner": "Löwy Markus",
+    "houses": [
+     {
+      "street": "św. Agnieszki",
+      "number": "7",
+      "old_number": "63"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 2,
+   "A": {
+    "text": "Lubliner Jakób, Róża, ul. św. Gertrudy 15 (99).",
+    "owner": "Lubliner Jakób, Róża",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "15",
+      "old_number": "99"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lubliner Jakób, Róża, ul. św. Gertrudy 15 (99).",
+    "owner": "Lubliner Jakób, Róża",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "15",
+      "old_number": "99"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 3,
+   "A": {
+    "text": "Lubliner Jakób, Róża, ul. Krakowska 49 (27).",
+    "owner": "Lubliner Jakób, Róża",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "49",
+      "old_number": "27"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lubliner Jakób, Róża, ul. Krakowska 49 (27).",
+    "owner": "Lubliner Jakób, Róża",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "49",
+      "old_number": "27"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 4,
+   "A": {
+    "text": "Lubomirska Cecylia księżna, ul. św. Jana 15 (310) 18 (297).",
+    "owner": "Lubomirska Cecylia księżna",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "15",
+      "old_number": "310"
+     },
+     {
+      "street": "św. Jana",
+      "number": "18",
+      "old_number": "297"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lubomirska Cecylia księżna, ul. św. Jana 15 (310) 18 (297).",
+    "owner": "Lubomirska Cecylia księżna",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "15",
+      "old_number": "310"
+     },
+     {
+      "street": "św. Jana",
+      "number": "18",
+      "old_number": "297"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 5,
+   "A": {
+    "text": "Lubomirska Cecylia księżna, Rynek główny 34 (28).",
+    "owner": "Lubomirska Cecylia księżna",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "34",
+      "old_number": "28"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lubomirska Cecylia księżna, Rynek główny 34 (28).",
+    "owner": "Lubomirska Cecylia księżna",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "34",
+      "old_number": "28"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 6,
+   "A": {
+    "text": "Lubomirska Marya księżna, ul. Floryańska 28 (334).",
+    "owner": "Lubomirska Marya księżna",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "28",
+      "old_number": "334"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lubomirska Marya księżna, ul. Floryańska 28 (334).",
+    "owner": "Lubomirska Marya księżna",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "28",
+      "old_number": "334"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 7,
+   "A": {
+    "text": "Lust Chana i t. d., ul. Szeroka 26 (246).",
+    "owner": "Lust Chana i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "26",
+      "old_number": "246"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lust Chana i t. d., ul. Szeroka 26 (246).",
+    "owner": "Lust Chana i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "26",
+      "old_number": "246"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 8,
+   "A": {
+    "text": "Łabusiewiczowa Joanna, ul. Krzywa 7 (88).",
+    "owner": "Łabusiewiczowa Joanna",
+    "houses": [
+     {
+      "street": "Krzywa",
+      "number": "7",
+      "old_number": "88"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łabusiewiczowa Joanna, ul. Krzywa 7 (88).",
+    "owner": "Łabusiewiczowa Joanna",
+    "houses": [
+     {
+      "street": "Krzywa",
+      "number": "7",
+      "old_number": "88"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 9,
+   "A": {
+    "text": "Łabusiewicz Michał, ul. Długa 28 (14).",
+    "owner": "Łabusiewicz Michał",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "28",
+      "old_number": "14"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łabusiewicz Michał, ul. Długa 28 (14).",
+    "owner": "Łabusiewicz Michał",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "28",
+      "old_number": "14"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 10,
+   "A": {
+    "text": "Łapiński Jan, ul. Lubicz 3 (6).",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "3",
+      "old_number": "6"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łapiński Jan, ul. Lubicz 3 (6).",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "3",
+      "old_number": "6"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 11,
+   "A": {
+    "text": "Łapiński Jan, ul. Wiślna 4 (172).",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Wiślna",
+      "number": "4",
+      "old_number": "172"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łapiński Jan, ul. Wiślna 4 (172).",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Wiślna",
+      "number": "4",
+      "old_number": "172"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 12,
+   "A": {
+    "text": "Łatkiewicz Emilja, ul. Karmelicka 5 (55) 7 (56).",
+    "owner": "Łatkiewicz Emilja",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "5",
+      "old_number": "55"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "7",
+      "old_number": "56"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łatkiewicz Emilja, ul. Karmelicka 5 (55) 7 (56).",
+    "owner": "Łatkiewicz Emilja",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "5",
+      "old_number": "55"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "7",
+      "old_number": "56"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 13,
+   "A": {
+    "text": "Łączkowski Antoni, ul. Szewska 17 (226).",
+    "owner": "Łączkowski Antoni",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "17",
+      "old_number": "226"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łączkowski Antoni, ul. Szewska 17 (226).",
+    "owner": "Łączkowski Antoni",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "17",
+      "old_number": "226"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 14,
+   "A": {
+    "text": "Łepkowska Stanisława, ul. Straszewskiego 26 (14) 27 (15).",
+    "owner": "Łepkowska Stanisława",
+    "houses": [
+     {
+      "street": "Straszewskiego",
+      "number": "26",
+      "old_number": "14"
+     },
+     {
+      "street": "Straszewskiego",
+      "number": "27",
+      "old_number": "15"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łepkowska Stanisława, ul. Straszewskiego 26 (14) 27 (15).",
+    "owner": "Łepkowska Stanisława",
+    "houses": [
+     {
+      "street": "Straszewskiego",
+      "number": "26",
+      "old_number": "14"
+     },
+     {
+      "street": "Straszewskiego",
+      "number": "27",
+      "old_number": "15"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 15,
+   "A": {
+    "text": "Łopatkiewicz Wincenty, ul. Garbarska 20 (74).",
+    "owner": "Łopatkiewicz Wincenty",
+    "houses": [
+     {
+      "street": "Garbarska",
+      "number": "20",
+      "old_number": "74"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łopatkiewicz Wincenty, ul. Garbarska 20 (74).",
+    "owner": "Łopatkiewicz Wincenty",
+    "houses": [
+     {
+      "street": "Garbarska",
+      "number": "20",
+      "old_number": "74"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 16,
+   "A": {
+    "text": "Łoś Adam hr., ul. Lubicz 25 (15).",
+    "owner": "Łoś Adam hr.",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "25",
+      "old_number": "15"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łoś Adam hr., ul. Lubicz 25 (15).",
+    "owner": "Łoś Adam hr.",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "25",
+      "old_number": "15"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 17,
+   "A": {
+    "text": "Łuniewska Jadwiga, ul. Wolska 15 (100).",
+    "owner": "Łuniewska Jadwiga",
+    "houses": [
+     {
+      "street": "Wolska",
+      "number": "15",
+      "old_number": "100"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łuniewska Jadwiga, ul. Wolska 15 (100).",
+    "owner": "Łuniewska Jadwiga",
+    "houses": [
+     {
+      "street": "Wolska",
+      "number": "15",
+      "old_number": "100"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 18,
+   "A": {
+    "text": "Łuszczkiewicz Antoni, Zofia, ul. Kopernika 30 (37).",
+    "owner": "Łuszczkiewicz Antoni, Zofia",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "30",
+      "old_number": "37"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łuszczkiewicz Antoni, Zofia, ul. Kopernika 30 (37).",
+    "owner": "Łuszczkiewicz Antoni, Zofia",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "30",
+      "old_number": "37"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 19,
+   "A": {
+    "text": "Łuszczkiewicz Antoni, ul. Szewska 16 (213).",
+    "owner": "Łuszczkiewicz Antoni",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "16",
+      "old_number": "213"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łuszczkiewicz Antoni, ul. Szewska 16 (213).",
+    "owner": "Łuszczkiewicz Antoni",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "16",
+      "old_number": "213"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 20,
+   "A": {
+    "text": "Łysakowski Wojciech, ul. Basztowa 12 (81).",
+    "owner": "Łysakowski Wojciech",
+    "houses": [
+     {
+      "street": "Basztowa",
+      "number": "12",
+      "old_number": "81"
+     }
+    ]
+   },
+   "B": {
+    "text": "Łysakowski Wojciech, ul. Basztowa 12 (81).",
+    "owner": "Łysakowski Wojciech",
+    "houses": [
+     {
+      "street": "Basztowa",
+      "number": "12",
+      "old_number": "81"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 21,
+   "A": {
+    "text": "Machalski Józef i Zofia, ul. Sławkowska 16 (266).",
+    "owner": "Machalski Józef i Zofia",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "16",
+      "old_number": "266"
+     }
+    ]
+   },
+   "B": {
+    "text": "Machalski Józef i Zofia, ul. Sławkowska 16 (266).",
+    "owner": "Machalski Józef i Zofia",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "16",
+      "old_number": "266"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 22,
+   "A": {
+    "text": "Machauf Leon, Laura, ul. Lubicz 13 (8).",
+    "owner": "Machauf Leon, Laura",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "13",
+      "old_number": "8"
+     }
+    ]
+   },
+   "B": {
+    "text": "Machauf Leon, Laura, ul. Lubicz 13 (8).",
+    "owner": "Machauf Leon, Laura",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "13",
+      "old_number": "8"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 23,
+   "A": {
+    "text": "Maciołowska Marya, ul. Karmelicka 5 (55) 7 (56).",
+    "owner": "Maciołowska Marya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "5",
+      "old_number": "55"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "7",
+      "old_number": "56"
+     }
+    ]
+   },
+   "B": {
+    "text": "Maciołowska Marya, ul. Karmelicka 5 (55) 7 (56).",
+    "owner": "Maciołowska Marya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "5",
+      "old_number": "55"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "7",
+      "old_number": "56"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 24,
+   "A": {
+    "text": "Maizel Karolina, ul. Stradomska 27 (26).",
+    "owner": "Maizel Karolina",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "27",
+      "old_number": "26"
+     }
+    ]
+   },
+   "B": {
+    "text": "Maizel Karolina, ul. Stradomska 27 (26).",
+    "owner": "Maizel Karolina",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "27",
+      "old_number": "26"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 25,
+   "A": {
+    "text": "Majer Amalja, ul. Dajwór 2 (347).",
+    "owner": "Majer Amalja",
+    "houses": [
+     {
+      "street": "Dajwór",
+      "number": "2",
+      "old_number": "347"
+     }
+    ]
+   },
+   "B": {
+    "text": "Majer Amalja, ul. Dajwór 2 (347).",
+    "owner": "Majer Amalja",
+    "houses": [
+     {
+      "street": "Dajwór",
+      "number": "2",
+      "old_number": "347"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 26,
+   "A": {
+    "text": "Majer Karolina, ul. Dajwór 4, 6, 8, place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Dajwór",
+      "number": "4, 6, 8",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Majer Karolina, ul. Dajwór 4, 6, 8, place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Dajwór",
+      "number": "4, 6, 8",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 27,
+   "A": {
+    "text": "Majer Karolina, ul. św. Gertrudy 9, 16, 17 (94) place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "9, 16, 17",
+      "old_number": "94"
+     }
+    ]
+   },
+   "B": {
+    "text": "Majer Karolina, ul. św. Gertrudy 9, 16, 17 (94) place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "9, 16, 17",
+      "old_number": "94"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 28,
+   "A": {
+    "text": "Majer Karolina, ul. Sebastyana 4, 6—10, 12 i 14 place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "4, 6—10, 12 i 14",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Majer Karolina, ul. Sebastyana 4, 6—10, 12 i 14 place puste.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "4, 6—10, 12 i 14",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 29,
+   "A": {
+    "text": "Majer Karolina, ul. Starowiślna 24.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "24",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Majer Karolina, ul. Starowiślna 24.",
+    "owner": "Majer Karolina",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "24",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 30,
+   "A": {
+    "text": "Majewska Ludwika, ul. Szewska 14 (212).",
+    "owner": "Majewska Ludwika",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "14",
+      "old_number": "212"
+     }
+    ]
+   },
+   "B": {
+    "text": "Majewska Ludwika, ul. Szewska 14 (212).",
+    "owner": "Majewska Ludwika",
+    "houses": [
+     {
+      "street": "Szewska",
+      "number": "14",
+      "old_number": "212"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 31,
+   "A": {
+    "text": "Majewski Józef i Stanisław, ul. Szpitalna 3 (396).",
+    "owner": "Majewski Józef i Stanisław",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "3",
+      "old_number": "396"
+     }
+    ]
+   },
+   "B": {
+    "text": "Majewski Józef i Stanisław, ul. Szpitalna 3 (396).",
+    "owner": "Majewski Józef i Stanisław",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "3",
+      "old_number": "396"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 32,
+   "A": {
+    "text": "Major Wilhelm i Helena, ul. Rakowicka 15 i 17 place puste.",
+    "owner": "Major Wilhelm i Helena",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "15 i 17",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Major Wilhelm i Helena, ul. Rakowicka 15 i 17 place puste.",
+    "owner": "Major Wilhelm i Helena",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "15 i 17",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 33,
+   "A": {
+    "text": "Małachowski Edward, ul. Kolejowa 7 (23).",
+    "owner": "Małachowski Edward",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "7",
+      "old_number": "23"
+     }
+    ]
+   },
+   "B": {
+    "text": "Małachowski Edward, ul. Kolejowa 7 (23).",
+    "owner": "Małachowski Edward",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "7",
+      "old_number": "23"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 34,
+   "A": {
+    "text": "Małachowski Meliton, ul. Kopernika 8 (27).",
+    "owner": "Małachowski Meliton",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "8",
+      "old_number": "27"
+     }
+    ]
+   },
+   "B": {
+    "text": "Małachowski Meliton, ul. Kopernika 8 (27).",
+    "owner": "Małachowski Meliton",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "8",
+      "old_number": "27"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 35,
+   "A": {
+    "text": "Małodobra Agnieszka, ul. Krupnicza 34 (136).",
+    "owner": "Małodobra Agnieszka",
+    "houses": [
+     {
+      "street": "Krupnicza",
+      "number": "34",
+      "old_number": "136"
+     }
+    ]
+   },
+   "B": {
+    "text": "Małodobra Agnieszka, ul. Krupnicza 34 (136).",
+    "owner": "Małodobra Agnieszka",
+    "houses": [
+     {
+      "street": "Krupnicza",
+      "number": "34",
+      "old_number": "136"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 36,
+   "A": {
+    "text": "Mandelbaum Hendel, ul. Stradomska 15 (20).",
+    "owner": "Mandelbaum Hendel",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "15",
+      "old_number": "20"
+     }
+    ]
+   },
+   "B": {
+    "text": "Mandelbaum Hendel, ul. Stradomska 15 (20).",
+    "owner": "Mandelbaum Hendel",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "15",
+      "old_number": "20"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 37,
+   "A": {
+    "text": "Mann Chaja, ul. Krakowska 39 (5).",
+    "owner": "Mann Chaja",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "39",
+      "old_number": "5"
+     }
+    ]
+   },
+   "B": {
+    "text": "Mann Chaja, ul. Krakowska 39 (5).",
+    "owner": "Mann Chaja",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "39",
+      "old_number": "5"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 38,
+   "A": {
+    "text": "Mansyonarze kościoła katedralnego, Wawel 3.",
+    "owner": "Mansyonarze kościoła katedralnego",
+    "houses": [
+     {
+      "street": "Wawel",
+      "number": "3",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Mansyonarze kościoła katedralnego, Wawel 3.",
+    "owner": "Mansyonarze kościoła katedralnego",
+    "houses": [
+     {
+      "street": "Wawel",
+      "number": "3",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 39,
+   "A": {
+    "text": "Mappe Nacha, ul. Szeroka 26 (246).",
+    "owner": "Mappe Nacha",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "26",
+      "old_number": "246"
+     }
+    ]
+   },
+   "B": {
+    "text": "Mappe Nacha, ul. Szeroka 26 (246).",
+    "owner": "Mappe Nacha",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "26",
+      "old_number": "246"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 45,
+   "pos": 40,
+   "A": {
+    "text": "Marfiewicz Antoni, ul. Podwale 16 i 17 (87).",
+    "owner": "Marfiewicz Antoni",
+    "houses": [
+     {
+      "street": "Podwale",
+      "number": "16 i 17",
+      "old_number": "87"
+     }
+    ]
+   },
+   "B": {
+    "text": "Marfiewicz Antoni, ul. Podwale 16 i 17 (87).",
+    "owner": "Marfiewicz Antoni",
+    "houses": [
+     {
+      "street": "Podwale",
+      "number": "16 i 17",
+      "old_number": "87"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
    "scan": 46,
    "pos": 0,
    "A": {
@@ -24691,7 +26978,8 @@
     ],
     "doubt": "the 'ę' of the surname is damaged; reads as Męcki"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 46,
@@ -26388,7 +28676,8 @@
      }
     ]
    },
-   "status": "disagree"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 48,
@@ -30561,7 +32850,8 @@
     ],
     "doubt": "street printed 'Kanonna' as far as legible (kept as printed)"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 51,
@@ -31898,7 +34188,8 @@
     ],
     "doubt": "opening bracket missing in print ('5 336)'); 336 taken as the lc. number"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 53,
@@ -33398,7 +35689,8 @@
      }
     ]
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 54,
@@ -34674,7 +36966,8 @@
      }
     ]
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 55,
@@ -39725,6 +42018,2304 @@
    "status": "agree"
   },
   {
+   "scan": 60,
+   "pos": 0,
+   "A": {
+    "text": "Vogelstrauch Teofil, ul. św. Tomasza 29 (415).",
+    "owner": "Vogelstrauch Teofil",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "29",
+      "old_number": "415"
+     }
+    ]
+   },
+   "B": {
+    "text": "Vogelstrauch Teofil, ul. św. Tomasza 29 (415).",
+    "owner": "Vogelstrauch Teofil",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "29",
+      "old_number": "415"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 1,
+   "A": {
+    "text": "Voigt Leonard, ul. Grodzka 34 (68).",
+    "owner": "Voigt Leonard",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "34",
+      "old_number": "68"
+     }
+    ]
+   },
+   "B": {
+    "text": "Voigt Leonard, ul. Grodzka 34 (68).",
+    "owner": "Voigt Leonard",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "34",
+      "old_number": "68"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 2,
+   "A": {
+    "text": "Wabiński Józef i Agnieszka, ul. Szpitalna 5 (397).",
+    "owner": "Wabiński Józef i Agnieszka",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "5",
+      "old_number": "397"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wabiński Józef i Agnieszka, ul. Szpitalna 5 (397).",
+    "owner": "Wabiński Józef i Agnieszka",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "5",
+      "old_number": "397"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 3,
+   "A": {
+    "text": "Wachsmann Estera, ul. św. Katarzyny 4 (66).",
+    "owner": "Wachsmann Estera",
+    "houses": [
+     {
+      "street": "św. Katarzyny",
+      "number": "4",
+      "old_number": "66"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wachsmann Estera, ul. św. Katarzyny 4 (66).",
+    "owner": "Wachsmann Estera",
+    "houses": [
+     {
+      "street": "św. Katarzyny",
+      "number": "4",
+      "old_number": "66"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 4,
+   "A": {
+    "text": "Wachtel Rebeka, ul. Grodzka 4 (54/5).",
+    "owner": "Wachtel Rebeka",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "4",
+      "old_number": "54/5"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wachtel Rebeka, ul. Grodzka 4 (54/5).",
+    "owner": "Wachtel Rebeka",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "4",
+      "old_number": "54/5"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 5,
+   "A": {
+    "text": "Wachtel Szymon Hirsch, ul. św. Tomasza 3 (246).",
+    "owner": "Wachtel Szymon Hirsch",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "3",
+      "old_number": "246"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wachtel Szymon Hirsch, ul. św. Tomasza 3 (246).",
+    "owner": "Wachtel Szymon Hirsch",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "3",
+      "old_number": "246"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 6,
+   "A": {
+    "text": "Wachtel Szymon Hirsch, Plac Szczepański 9 (245).",
+    "owner": "Wachtel Szymon Hirsch",
+    "houses": [
+     {
+      "street": "Plac Szczepański",
+      "number": "9",
+      "old_number": "245"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wachtel Szymon Hirsch, Plac Szczepański 9 (245).",
+    "owner": "Wachtel Szymon Hirsch",
+    "houses": [
+     {
+      "street": "Plac Szczepański",
+      "number": "9",
+      "old_number": "245"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 7,
+   "A": {
+    "text": "Waischam Pesla, ul. Szeroka 4 (221).",
+    "owner": "Waischam Pesla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "4",
+      "old_number": "221"
+     }
+    ]
+   },
+   "B": {
+    "text": "Waischam Pesla, ul. Szeroka 4 (221).",
+    "owner": "Waischam Pesla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "4",
+      "old_number": "221"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 8,
+   "A": {
+    "text": "Wajda Wojciech i Juljanna, ul. św. Tomasza 6 (251).",
+    "owner": "Wajda Wojciech i Juljanna",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "6",
+      "old_number": "251"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wajda Wojciech i Juljanna, ul. św. Tomasza 6 (251).",
+    "owner": "Wajda Wojciech i Juljanna",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "6",
+      "old_number": "251"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 9,
+   "A": {
+    "text": "Walczakiewicz Antoni, ul. Zwierzyniecka 29 (45).",
+    "owner": "Walczakiewicz Antoni",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "29",
+      "old_number": "45"
+     }
+    ]
+   },
+   "B": {
+    "text": "Walczakiewicz Antoni, ul. Zwierzyniecka 29 (45).",
+    "owner": "Walczakiewicz Antoni",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "29",
+      "old_number": "45"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 10,
+   "A": {
+    "text": "Walczakiewicz Kazimierz, Maryanna, ul. Długa 16 (8).",
+    "owner": "Walczakiewicz Kazimierz, Maryanna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "16",
+      "old_number": "8"
+     }
+    ]
+   },
+   "B": {
+    "text": "Walczakiewicz Kazimierz, Maryanna, ul. Długa 16 (8).",
+    "owner": "Walczakiewicz Kazimierz, Maryanna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "16",
+      "old_number": "8"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 11,
+   "A": {
+    "text": "Waligórska Anna, ul. Miodowa 12 i 20 (113).",
+    "owner": "Waligórska Anna",
+    "houses": [
+     {
+      "street": "Miodowa",
+      "number": "12 i 20",
+      "old_number": "113"
+     }
+    ]
+   },
+   "B": {
+    "text": "Waligórska Anna, ul. Miodowa 12 i 20 (113).",
+    "owner": "Waligórska Anna",
+    "houses": [
+     {
+      "street": "Miodowa",
+      "number": "12 i 20",
+      "old_number": "113"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 12,
+   "A": {
+    "text": "Walter Bronisław Jan, Rynek główny 35 (29).",
+    "owner": "Walter Bronisław Jan",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "35",
+      "old_number": "29"
+     }
+    ]
+   },
+   "B": {
+    "text": "Walter Bronisław Jan, Rynek główny 35 (29).",
+    "owner": "Walter Bronisław Jan",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "35",
+      "old_number": "29"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 13,
+   "A": {
+    "text": "Wałecka Marya, ul. Mikołajska 11 (453).",
+    "owner": "Wałecka Marya",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "11",
+      "old_number": "453"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wałecka Marya, ul. Mikołajska 11 (453).",
+    "owner": "Wałecka Marya",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "11",
+      "old_number": "453"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 14,
+   "A": {
+    "text": "Wałkowiński Karol, ul. Długa 19 (40).",
+    "owner": "Wałkowiński Karol",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "19",
+      "old_number": "40"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wałkowiński Karol, ul. Długa 19 (40).",
+    "owner": "Wałkowiński Karol",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "19",
+      "old_number": "40"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 15,
+   "A": {
+    "text": "Wander Lieba, ul. Szeroka 7 (226).",
+    "owner": "Wander Lieba",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "7",
+      "old_number": "226"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wander Lieba, ul. Szeroka 7 (226).",
+    "owner": "Wander Lieba",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "7",
+      "old_number": "226"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 16,
+   "A": {
+    "text": "Wanicki Franciszek, ul. św. Jana 26 (301).",
+    "owner": "Wanicki Franciszek",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "26",
+      "old_number": "301"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wanicki Franciszek, ul. św. Jana 26 (301).",
+    "owner": "Wanicki Franciszek",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "26",
+      "old_number": "301"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 17,
+   "A": {
+    "text": "Waniewicz Ewa, Teofil i Ludwik, ul. św. Jana 16 (296).",
+    "owner": "Waniewicz Ewa, Teofil i Ludwik",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "16",
+      "old_number": "296"
+     }
+    ]
+   },
+   "B": {
+    "text": "Waniewicz Ewa, Teofil i Ludwik, ul. św. Jana 16 (296).",
+    "owner": "Waniewicz Ewa, Teofil i Ludwik",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "16",
+      "old_number": "296"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 18,
+   "A": {
+    "text": "Warschauer Jonatan, ul. Wiślna 10 (175).",
+    "owner": "Warschauer Jonatan",
+    "houses": [
+     {
+      "street": "Wiślna",
+      "number": "10",
+      "old_number": "175"
+     }
+    ]
+   },
+   "B": {
+    "text": "Warschauer Jonatan, ul. Wiślna 10 (175).",
+    "owner": "Warschauer Jonatan",
+    "houses": [
+     {
+      "street": "Wiślna",
+      "number": "10",
+      "old_number": "175"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 19,
+   "A": {
+    "text": "Wartalska Izabella, ul. św. Gertrudy 25 (505) 26 (504).",
+    "owner": "Wartalska Izabella",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "25",
+      "old_number": "505"
+     },
+     {
+      "street": "św. Gertrudy",
+      "number": "26",
+      "old_number": "504"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wartalska Izabella, ul. św. Gertrudy 25 (505) 26 (504).",
+    "owner": "Wartalska Izabella",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "25",
+      "old_number": "505"
+     },
+     {
+      "street": "św. Gertrudy",
+      "number": "26",
+      "old_number": "504"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 20,
+   "A": {
+    "text": "Wasserberg Salomon, ul św. Tomasza 29 (415).",
+    "owner": "Wasserberg Salomon",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "29",
+      "old_number": "415"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wasserberg Salomon, ul św. Tomasza 29 (415).",
+    "owner": "Wasserberg Salomon",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "29",
+      "old_number": "415"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 21,
+   "A": {
+    "text": "Wasserberg Joachim, ul. Ciemna 13 (193).",
+    "owner": "Wasserberg Joachim",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "13",
+      "old_number": "193"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wasserberg Joachim, ul. Ciemna 13 (193).",
+    "owner": "Wasserberg Joachim",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "13",
+      "old_number": "193"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 22,
+   "A": {
+    "text": "Wasserberger Rachla, ul. Szeroka 4 (221).",
+    "owner": "Wasserberger Rachla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "4",
+      "old_number": "221"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wasserberger Rachla, ul. Szeroka 4 (221).",
+    "owner": "Wasserberger Rachla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "4",
+      "old_number": "221"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 23,
+   "A": {
+    "text": "Wasserberger Salomon i Hinda, ul. Józefa 16 (254).",
+    "owner": "Wasserberger Salomon i Hinda",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "16",
+      "old_number": "254"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wasserberger Salomon i Hinda, ul. Józefa 16 (254).",
+    "owner": "Wasserberger Salomon i Hinda",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "16",
+      "old_number": "254"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 24,
+   "A": {
+    "text": "Wasserberger Salomon i Dorota, ul. Krakowska 14 (93).",
+    "owner": "Wasserberger Salomon i Dorota",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "14",
+      "old_number": "93"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wasserberger Salomon i Dorota, ul. Krakowska 14 (93).",
+    "owner": "Wasserberger Salomon i Dorota",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "14",
+      "old_number": "93"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 25,
+   "A": {
+    "text": "Waszkiewicz Marya, ul. Sławkowska 16 (266).",
+    "owner": "Waszkiewicz Marya",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "16",
+      "old_number": "266"
+     }
+    ]
+   },
+   "B": {
+    "text": "Waszkiewicz Marya, ul. Sławkowska 16 (266).",
+    "owner": "Waszkiewicz Marya",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "16",
+      "old_number": "266"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 26,
+   "A": {
+    "text": "Waszko Szymon, ul. Polna 23 (56).",
+    "owner": "Waszko Szymon",
+    "houses": [
+     {
+      "street": "Polna",
+      "number": "23",
+      "old_number": "56"
+     }
+    ]
+   },
+   "B": {
+    "text": "Waszko Szymon, ul. Polna 23 (56).",
+    "owner": "Waszko Szymon",
+    "houses": [
+     {
+      "street": "Polna",
+      "number": "23",
+      "old_number": "56"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 27,
+   "A": {
+    "text": "Wayda Wincenty i Honorata, ul. Poselska 15 (495).",
+    "owner": "Wayda Wincenty i Honorata",
+    "houses": [
+     {
+      "street": "Poselska",
+      "number": "15",
+      "old_number": "495"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wayda Wincenty i Honorata, ul. Poselska 15 (495).",
+    "owner": "Wayda Wincenty i Honorata",
+    "houses": [
+     {
+      "street": "Poselska",
+      "number": "15",
+      "old_number": "495"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 28,
+   "A": {
+    "text": "Wąsikiewicz Antoni i t. d., ul. Pawia 26 (164).",
+    "owner": "Wąsikiewicz Antoni i t. d.",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "26",
+      "old_number": "164"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wąsikiewicz Antoni i t. d., ul. Pawia 26 (164).",
+    "owner": "Wąsikiewicz Antoni i t. d.",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "26",
+      "old_number": "164"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 29,
+   "A": {
+    "text": "Wąsikiewicz Wincenty, ul. Szlak 30 (166).",
+    "owner": "Wąsikiewicz Wincenty",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "30",
+      "old_number": "166"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wąsikiewicz Wincenty, ul. Szlak 30 (166).",
+    "owner": "Wąsikiewicz Wincenty",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "30",
+      "old_number": "166"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 30,
+   "A": {
+    "text": "Wątorski Jan, ul. Grodzka 33 (97).",
+    "owner": "Wątorski Jan",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "33",
+      "old_number": "97"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wątorski Jan, ul. Grodzka 33 (97).",
+    "owner": "Wątorski Jan",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "33",
+      "old_number": "97"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 31,
+   "A": {
+    "text": "Wątorski Jan, ul. Mikołajska 3 (449).",
+    "owner": "Wątorski Jan",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "3",
+      "old_number": "449"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wątorski Jan, ul. Mikołajska 3 (449).",
+    "owner": "Wątorski Jan",
+    "houses": [
+     {
+      "street": "Mikołajska",
+      "number": "3",
+      "old_number": "449"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 32,
+   "A": {
+    "text": "Wątorski Jan i Kornelja, Mały Rynek 1 (424).",
+    "owner": "Wątorski Jan i Kornelja",
+    "houses": [
+     {
+      "street": "Mały Rynek",
+      "number": "1",
+      "old_number": "424"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wątorski Jan i Kornelja, Mały Rynek 1 (424).",
+    "owner": "Wątorski Jan i Kornelja",
+    "houses": [
+     {
+      "street": "Mały Rynek",
+      "number": "1",
+      "old_number": "424"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 33,
+   "A": {
+    "text": "Weber Dawid i Perla, ul. Augustyańska 17 (45).",
+    "owner": "Weber Dawid i Perla",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "17",
+      "old_number": "45"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weber Dawid i Perla, ul. Augustyańska 17 (45).",
+    "owner": "Weber Dawid i Perla",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "17",
+      "old_number": "45"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 34,
+   "A": {
+    "text": "Wechsler Adolf, ul. Gołębia 16 (183).",
+    "owner": "Wechsler Adolf",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "16",
+      "old_number": "183"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wechsler Adolf, ul. Gołębia 16 (183).",
+    "owner": "Wechsler Adolf",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "16",
+      "old_number": "183"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 35,
+   "A": {
+    "text": "Wechsler Adolf, ul. Grodzka 47 (103).",
+    "owner": "Wechsler Adolf",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "47",
+      "old_number": "103"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wechsler Adolf, ul. Grodzka 47 (103).",
+    "owner": "Wechsler Adolf",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "47",
+      "old_number": "103"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 36,
+   "A": {
+    "text": "Wechsler Cype, ul. Szeroka 20 (239).",
+    "owner": "Wechsler Cype",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "20",
+      "old_number": "239"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wechsler Cype, ul. Szeroka 20 (239).",
+    "owner": "Wechsler Cype",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "20",
+      "old_number": "239"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 37,
+   "A": {
+    "text": "Wechsler Maurycy, ul. św. Jana 19 (312).",
+    "owner": "Wechsler Maurycy",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "19",
+      "old_number": "312"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wechsler Maurycy, ul. św. Jana 19 (312).",
+    "owner": "Wechsler Maurycy",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "19",
+      "old_number": "312"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 38,
+   "A": {
+    "text": "Weder Małka, ul. Ciemna 16 (196).",
+    "owner": "Weder Małka",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "16",
+      "old_number": "196"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weder Małka, ul. Ciemna 16 (196).",
+    "owner": "Weder Małka",
+    "houses": [
+     {
+      "street": "Ciemna",
+      "number": "16",
+      "old_number": "196"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 39,
+   "A": {
+    "text": "Weinblum Nachem, ul. Jakuba 17 (187).",
+    "owner": "Weinblum Nachem",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "17",
+      "old_number": "187"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weinblum Nachem, ul. Jakuba 17 (187).",
+    "owner": "Weinblum Nachem",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "17",
+      "old_number": "187"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 40,
+   "A": {
+    "text": "Weislitz Jakób i t. d., ul. Wązka 7 (307).",
+    "owner": "Weislitz Jakób i t. d.",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "7",
+      "old_number": "307"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weislitz Jakób i t. d., ul. Wązka 7 (307).",
+    "owner": "Weislitz Jakób i t. d.",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "7",
+      "old_number": "307"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 60,
+   "pos": 41,
+   "A": {
+    "text": "Wejrosta Józef i Rozalja, ul. św. Anny 9 (200).",
+    "owner": "Wejrosta Józef i Rozalja",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "9",
+      "old_number": "200"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wejrosta Józef i Rozalja, ul. św. Anny 9 (200).",
+    "owner": "Wejrosta Józef i Rozalja",
+    "houses": [
+     {
+      "street": "św. Anny",
+      "number": "9",
+      "old_number": "200"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 0,
+   "A": {
+    "text": "Weksner Lipmann i t. d., ul. Szeroka 21 (240).",
+    "owner": "Weksner Lipmann i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "21",
+      "old_number": "240"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weksner Lipmann i t. d., ul. Szeroka 21 (240).",
+    "owner": "Weksner Lipmann i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "21",
+      "old_number": "240"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 1,
+   "A": {
+    "text": "Welczowski Apolinary, ul. Pędzichów 9 (65).",
+    "owner": "Welczowski Apolinary",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "9",
+      "old_number": "65"
+     }
+    ]
+   },
+   "B": {
+    "text": "Welczowski Apolinary, ul. Pędzichów 9 (65).",
+    "owner": "Welczowski Apolinary",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "9",
+      "old_number": "65"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 2,
+   "A": {
+    "text": "Wendum Gabryel, Karpel i t. d., ul. Szeroka 38 (213).",
+    "owner": "Wendum Gabryel, Karpel i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wendum Gabryel, Karpel i t. d., ul. Szeroka 38 (213).",
+    "owner": "Wendum Gabryel, Karpel i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 3,
+   "A": {
+    "text": "Wendum Salomon i t. d., ul. Jakuba 27 (191).",
+    "owner": "Wendum Salomon i t. d.",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "27",
+      "old_number": "191"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wendum Salomon i t. d., ul. Jakuba 27 (191).",
+    "owner": "Wendum Salomon i t. d.",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "27",
+      "old_number": "191"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 4,
+   "A": {
+    "text": "Wenke Jan, Anna, ul. Długa 27 i 29 (44).",
+    "owner": "Wenke Jan, Anna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "27 i 29",
+      "old_number": "44"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wenke Jan, Anna, ul. Długa 27 i 29 (44).",
+    "owner": "Wenke Jan, Anna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "27 i 29",
+      "old_number": "44"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 5,
+   "A": {
+    "text": "Wentzel Konrad, Rynek główny 19 (13).",
+    "owner": "Wentzel Konrad",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "19",
+      "old_number": "13"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wentzel Konrad, Rynek główny 19 (13).",
+    "owner": "Wentzel Konrad",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "19",
+      "old_number": "13"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 6,
+   "A": {
+    "text": "Wentzel Konrad, ul. Łobzowska 24 (94).",
+    "owner": "Wentzel Konrad",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "24",
+      "old_number": "94"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wentzel Konrad, ul. Łobzowska 24 (94).",
+    "owner": "Wentzel Konrad",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "24",
+      "old_number": "94"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 7,
+   "A": {
+    "text": "Wermuth Izrael, ul. Józefa 6 (249).",
+    "owner": "Wermuth Izrael",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "6",
+      "old_number": "249"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wermuth Izrael, ul. Józefa 6 (249).",
+    "owner": "Wermuth Izrael",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "6",
+      "old_number": "249"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 8,
+   "A": {
+    "text": "Werner Gabryel i Estera, ul. Bożego Ciała 9 (320).",
+    "owner": "Werner Gabryel i Estera",
+    "houses": [
+     {
+      "street": "Bożego Ciała",
+      "number": "9",
+      "old_number": "320"
+     }
+    ]
+   },
+   "B": {
+    "text": "Werner Gabryel i Estera, ul. Bożego Ciała 9 (320).",
+    "owner": "Werner Gabryel i Estera",
+    "houses": [
+     {
+      "street": "Bożego Ciała",
+      "number": "9",
+      "old_number": "320"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 9,
+   "A": {
+    "text": "Werner Gabryel i Estera, ul. Krakowska 28 (87).",
+    "owner": "Werner Gabryel i Estera",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "28",
+      "old_number": "87"
+     }
+    ]
+   },
+   "B": {
+    "text": "Werner Gabryel i Estera, ul. Krakowska 28 (87).",
+    "owner": "Werner Gabryel i Estera",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "28",
+      "old_number": "87"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 10,
+   "A": {
+    "text": "Wesołowska Józefa, ul. Szpitalna 8 (380).",
+    "owner": "Wesołowska Józefa",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "8",
+      "old_number": "380"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wesołowska Józefa, ul. Szpitalna 8 (380).",
+    "owner": "Wesołowska Józefa",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "8",
+      "old_number": "380"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 11,
+   "A": {
+    "text": "Wetstein Gitla i t. d., ul. Skawińska 9 (41).",
+    "owner": "Wetstein Gitla i t. d.",
+    "houses": [
+     {
+      "street": "Skawińska",
+      "number": "9",
+      "old_number": "41"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wetstein Gitla i t. d., ul. Skawińska 9 (41).",
+    "owner": "Wetstein Gitla i t. d.",
+    "houses": [
+     {
+      "street": "Skawińska",
+      "number": "9",
+      "old_number": "41"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 12,
+   "A": {
+    "text": "Wetstein Marya, ul. Łobzowska 34 i 36 (96).",
+    "owner": "Wetstein Marya",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "34 i 36",
+      "old_number": "96"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wetstein Marya, ul. Łobzowska 34 i 36 (96).",
+    "owner": "Wetstein Marya",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "34 i 36",
+      "old_number": "96"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 13,
+   "A": {
+    "text": "Wetzler Michał, Chaja, ul. Kupa 30 (153).",
+    "owner": "Wetzler Michał, Chaja",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "30",
+      "old_number": "153"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wetzler Michał, Chaja, ul. Kupa 30 (153).",
+    "owner": "Wetzler Michał, Chaja",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "30",
+      "old_number": "153"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 14,
+   "A": {
+    "text": "Wetzler Michał, ul. Józefa 26 (264) 28 i 38 (265).",
+    "owner": "Wetzler Michał",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "26",
+      "old_number": "264"
+     },
+     {
+      "street": "Józefa",
+      "number": "28 i 38",
+      "old_number": "265"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wetzler Michał, ul. Józefa 26 (264) 28 i 38 (265).",
+    "owner": "Wetzler Michał",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "26",
+      "old_number": "264"
+     },
+     {
+      "street": "Józefa",
+      "number": "28 i 38",
+      "old_number": "265"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 15,
+   "A": {
+    "text": "Weyrosta Józef, Rozalia, ul. Blichowa 20 (83).",
+    "owner": "Weyrosta Józef, Rozalia",
+    "houses": [
+     {
+      "street": "Blichowa",
+      "number": "20",
+      "old_number": "83"
+     }
+    ]
+   },
+   "B": {
+    "text": "Weyrosta Józef, Rozalia, ul. Blichowa 20 (83).",
+    "owner": "Weyrosta Józef, Rozalia",
+    "houses": [
+     {
+      "street": "Blichowa",
+      "number": "20",
+      "old_number": "83"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 16,
+   "A": {
+    "text": "Węgłowska Urszula, ul. nad Rudawą 8 (56).",
+    "owner": "Węgłowska Urszula",
+    "houses": [
+     {
+      "street": "nad Rudawą",
+      "number": "8",
+      "old_number": "56"
+     }
+    ]
+   },
+   "B": {
+    "text": "Węgłowska Urszula, ul. nad Rudawą 8 (56).",
+    "owner": "Węgłowska Urszula",
+    "houses": [
+     {
+      "street": "nad Rudawą",
+      "number": "8",
+      "old_number": "56"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 17,
+   "A": {
+    "text": "Węgłowski Ludwik, Urszula, ul. Długa 21 (41).",
+    "owner": "Węgłowski Ludwik, Urszula",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "21",
+      "old_number": "41"
+     }
+    ]
+   },
+   "B": {
+    "text": "Węgłowski Ludwik, Urszula, ul. Długa 21 (41).",
+    "owner": "Węgłowski Ludwik, Urszula",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "21",
+      "old_number": "41"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 18,
+   "A": {
+    "text": "Węgłowski Ludwik, ul. Wielopole 11 (69).",
+    "owner": "Węgłowski Ludwik",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "11",
+      "old_number": "69"
+     }
+    ]
+   },
+   "B": {
+    "text": "Węgłowski Ludwik, ul. Wielopole 11 (69).",
+    "owner": "Węgłowski Ludwik",
+    "houses": [
+     {
+      "street": "Wielopole",
+      "number": "11",
+      "old_number": "69"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 19,
+   "A": {
+    "text": "Wężyk Leonard, ul. Sławkowska 31 (289).",
+    "owner": "Wężyk Leonard",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "31",
+      "old_number": "289"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wężyk Leonard, ul. Sławkowska 31 (289).",
+    "owner": "Wężyk Leonard",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "31",
+      "old_number": "289"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 20,
+   "A": {
+    "text": "Wężyk Teofil, ul. św. Krzyża 1 (462).",
+    "owner": "Wężyk Teofil",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "1",
+      "old_number": "462"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wężyk Teofil, ul. św. Krzyża 1 (462).",
+    "owner": "Wężyk Teofil",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "1",
+      "old_number": "462"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 21,
+   "A": {
+    "text": "Wężyk Teofil, ul. Starowiślna 3 (79).",
+    "owner": "Wężyk Teofil",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "3",
+      "old_number": "79"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wężyk Teofil, ul. Starowiślna 3 (79).",
+    "owner": "Wężyk Teofil",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "3",
+      "old_number": "79"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 22,
+   "A": {
+    "text": "Wiadrowski Wincenty, Agnieszka, ul. Smoleńsk 19 (64).",
+    "owner": "Wiadrowski Wincenty, Agnieszka",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "19",
+      "old_number": "64"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wiadrowski Wincenty, Agnieszka, ul. Smoleńsk 19 (64).",
+    "owner": "Wiadrowski Wincenty, Agnieszka",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "19",
+      "old_number": "64"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 23,
+   "A": {
+    "text": "Wiązownicki Stanisław, ul. Grodzka 21 (91).",
+    "owner": "Wiązownicki Stanisław",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "21",
+      "old_number": "91"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wiązownicki Stanisław, ul. Grodzka 21 (91).",
+    "owner": "Wiązownicki Stanisław",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "21",
+      "old_number": "91"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 24,
+   "A": {
+    "text": "Wieder Eiber i Scheindla, ul. Szeroka 21 (240).",
+    "owner": "Wieder Eiber i Scheindla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "21",
+      "old_number": "240"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wieder Eiber i Scheindla, ul. Szeroka 21 (240).",
+    "owner": "Wieder Eiber i Scheindla",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "21",
+      "old_number": "240"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 25,
+   "A": {
+    "text": "Wiener Mozes i Scheindla, ul. Józefa 21 (276).",
+    "owner": "Wiener Mozes i Scheindla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "21",
+      "old_number": "276"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wiener Mozes i Scheindla, ul. Józefa 21 (276).",
+    "owner": "Wiener Mozes i Scheindla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "21",
+      "old_number": "276"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 26,
+   "A": {
+    "text": "Wtesenberg, ul. Sebastyana 13 i 15 place puste.",
+    "owner": "Wtesenberg",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "13 i 15",
+      "old_number": ""
+     }
+    ],
+    "doubt": "name printed as 'Wtesenberg' (second letter looks like t; probably Wiesenberg with a damaged i)"
+   },
+   "B": {
+    "text": "Wtesenberg, ul. Sebastyana 13 i 15 place puste.",
+    "owner": "Wtesenberg",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "13 i 15",
+      "old_number": ""
+     }
+    ],
+    "note": "name printed 'Wtesenberg' (as printed; likely a misprint); 'place puste' = empty lots"
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 61,
+   "pos": 27,
+   "A": {
+    "text": "Wierzbicki Leon i t. d., ul. Lubicz 24 (102).",
+    "owner": "Wierzbicki Leon i t. d.",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "24",
+      "old_number": "102"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wierzbicki Leon i t. d., ul. Lubicz 24 (102).",
+    "owner": "Wierzbicki Leon i t. d.",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "24",
+      "old_number": "102"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 28,
+   "A": {
+    "text": "Wikaryusze kościoła katedralnego (patrz probostwo).",
+    "owner": "Wikaryusze kościoła katedralnego",
+    "houses": [],
+    "see": "probostwo"
+   },
+   "B": {
+    "text": "Wikaryusze kościoła katedralnego (patrz probostwo).",
+    "owner": "Wikaryusze kościoła katedralnego",
+    "houses": [],
+    "see": "probostwo"
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 29,
+   "A": {
+    "text": "Wikaryat kościoła św. Anny (patrz probostwo).",
+    "owner": "Wikaryat kościoła św. Anny",
+    "houses": [],
+    "see": "probostwo"
+   },
+   "B": {
+    "text": "Wikaryat kościoła św. Anny (patrz probostwo).",
+    "owner": "Wikaryat kościoła św. Anny",
+    "houses": [],
+    "see": "probostwo"
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 30,
+   "A": {
+    "text": "Wiktor Stanisław, ul. Wygoda 8 (96).",
+    "owner": "Wiktor Stanisław",
+    "houses": [
+     {
+      "street": "Wygoda",
+      "number": "8",
+      "old_number": "96"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wiktor Stanisław, ul. Wygoda 8 (96).",
+    "owner": "Wiktor Stanisław",
+    "houses": [
+     {
+      "street": "Wygoda",
+      "number": "8",
+      "old_number": "96"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 31,
+   "A": {
+    "text": "Wilczyński Mateusz, Józefa, ul. Długa 14 (7).",
+    "owner": "Wilczyński Mateusz, Józefa",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "14",
+      "old_number": "7"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wilczyński Mateusz, Józefa, ul. Długa 14 (7).",
+    "owner": "Wilczyński Mateusz, Józefa",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "14",
+      "old_number": "7"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 32,
+   "A": {
+    "text": "Wildner Leib, ul. św. Wawrzyńca 11 (322).",
+    "owner": "Wildner Leib",
+    "houses": [
+     {
+      "street": "św. Wawrzyńca",
+      "number": "11",
+      "old_number": "322"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wildner Leib, ul. św. Wawrzyńca 11 (322).",
+    "owner": "Wildner Leib",
+    "houses": [
+     {
+      "street": "św. Wawrzyńca",
+      "number": "11",
+      "old_number": "322"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 33,
+   "A": {
+    "text": "Wildt Juljusz i Karolina, ul. Grodzka 36 (69).",
+    "owner": "Wildt Juljusz i Karolina",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "36",
+      "old_number": "69"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wildt Juljusz i Karolina, ul. Grodzka 36 (69).",
+    "owner": "Wildt Juljusz i Karolina",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "36",
+      "old_number": "69"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 34,
+   "A": {
+    "text": "Winiarski Mateusz, Maryanna, ul. Długa 28 (14).",
+    "owner": "Winiarski Mateusz, Maryanna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "28",
+      "old_number": "14"
+     }
+    ]
+   },
+   "B": {
+    "text": "Winiarski Mateusz, Maryanna, ul. Długa 28 (14).",
+    "owner": "Winiarski Mateusz, Maryanna",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "28",
+      "old_number": "14"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 35,
+   "A": {
+    "text": "Winkler Ferdynand, ul. Krakowska 61 (33).",
+    "owner": "Winkler Ferdynand",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "61",
+      "old_number": "33"
+     }
+    ]
+   },
+   "B": {
+    "text": "Winkler Ferdynand, ul. Krakowska 61 (33).",
+    "owner": "Winkler Ferdynand",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "61",
+      "old_number": "33"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 36,
+   "A": {
+    "text": "Winkler Samuel, ul. Jakuba 7 (180/1).",
+    "owner": "Winkler Samuel",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "7",
+      "old_number": "180/1"
+     }
+    ]
+   },
+   "B": {
+    "text": "Winkler Samuel, ul. Jakuba 7 (180/1).",
+    "owner": "Winkler Samuel",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "7",
+      "old_number": "180/1"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 37,
+   "A": {
+    "text": "Winter Ferdynand i Fryderyka, ul. Grodzka 50 (76).",
+    "owner": "Winter Ferdynand i Fryderyka",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "50",
+      "old_number": "76"
+     }
+    ]
+   },
+   "B": {
+    "text": "Winter Ferdynand i Fryderyka, ul. Grodzka 50 (76).",
+    "owner": "Winter Ferdynand i Fryderyka",
+    "houses": [
+     {
+      "street": "Grodzka",
+      "number": "50",
+      "old_number": "76"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 38,
+   "A": {
+    "text": "Wintgen Teodor, Matylda, ul. Warszawska 9 (137).",
+    "owner": "Wintgen Teodor, Matylda",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "9",
+      "old_number": "137"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wintgen Teodor, Matylda, ul. Warszawska 9 (137).",
+    "owner": "Wintgen Teodor, Matylda",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "9",
+      "old_number": "137"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 39,
+   "A": {
+    "text": "Wiśniowska B., ul. Sławkowska 8 (262).",
+    "owner": "Wiśniowska B.",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "8",
+      "old_number": "262"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wiśniowska B., ul. Sławkowska 8 (262).",
+    "owner": "Wiśniowska B.",
+    "houses": [
+     {
+      "street": "Sławkowska",
+      "number": "8",
+      "old_number": "262"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 40,
+   "A": {
+    "text": "Witas Kazimierz, Maryanna, ul. Smoleńsk 8 (57).",
+    "owner": "Witas Kazimierz, Maryanna",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "8",
+      "old_number": "57"
+     }
+    ]
+   },
+   "B": {
+    "text": "Witas Kazimierz, Maryanna, ul. Smoleńsk 8 (57).",
+    "owner": "Witas Kazimierz, Maryanna",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "8",
+      "old_number": "57"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 41,
+   "A": {
+    "text": "Włodarski Józef, ul. św. Tomasza 2 (249).",
+    "owner": "Włodarski Józef",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "2",
+      "old_number": "249"
+     }
+    ]
+   },
+   "B": {
+    "text": "Włodarski Józef, ul. św. Tomasza 2 (249).",
+    "owner": "Włodarski Józef",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "2",
+      "old_number": "249"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 61,
+   "pos": 42,
+   "A": {
+    "text": "Włodarski Józef i Jadwiga, ul. św. Tomasza 4 (250).",
+    "owner": "Włodarski Józef i Jadwiga",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "4",
+      "old_number": "250"
+     }
+    ]
+   },
+   "B": {
+    "text": "Włodarski Józef i Jadwiga, ul. św. Tomasza 4 (250).",
+    "owner": "Włodarski Józef i Jadwiga",
+    "houses": [
+     {
+      "street": "św. Tomasza",
+      "number": "4",
+      "old_number": "250"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
    "scan": 62,
    "pos": 0,
    "A": {
@@ -40375,7 +44966,8 @@
     ],
     "note": "number printed clearly as '61 9' (two groups, no 'i'); possibly a misprint for '6 i 9'"
    },
-   "status": "doubt"
+   "status": "agree",
+   "agree_on": "text"
   },
   {
    "scan": 62,
@@ -41813,6 +46405,4207 @@
       "street": "Garbarska",
       "number": "11",
       "old_number": "69"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 0,
+   "A": {
+    "text": "Zgrom. XX. Karmelitów, ul. Karmelicka 19 i 21 (61) 23, 25 i 27 (62).",
+    "owner": "Zgrom. XX. Karmelitów",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "19 i 21",
+      "old_number": "61"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "23, 25 i 27",
+      "old_number": "62"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Karmelitów, ul. Karmelicka 19 i 21 (61) 23, 25 i 27 (62).",
+    "owner": "Zgrom. XX. Karmelitów",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "19 i 21",
+      "old_number": "61"
+     },
+     {
+      "street": "Karmelicka",
+      "number": "23, 25 i 27",
+      "old_number": "62"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 1,
+   "A": {
+    "text": "Zgrom. pp. Karmelitanek bosych, ul. Kopernika 44 (42).",
+    "owner": "Zgrom. pp. Karmelitanek bosych",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "44",
+      "old_number": "42"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pp. Karmelitanek bosych, ul. Kopernika 44 (42).",
+    "owner": "Zgrom. pp. Karmelitanek bosych",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "44",
+      "old_number": "42"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 2,
+   "A": {
+    "text": "Zgrom. XX. Mansyonarzy, ul. Sienna 6 (464).",
+    "owner": "Zgrom. XX. Mansyonarzy",
+    "houses": [
+     {
+      "street": "Sienna",
+      "number": "6",
+      "old_number": "464"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Mansyonarzy, ul. Sienna 6 (464).",
+    "owner": "Zgrom. XX. Mansyonarzy",
+    "houses": [
+     {
+      "street": "Sienna",
+      "number": "6",
+      "old_number": "464"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 3,
+   "A": {
+    "text": "Zgrom. Braci Miłosierdzia, ul. Krakowska 48 (19) 50 (20).",
+    "owner": "Zgrom. Braci Miłosierdzia",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "48",
+      "old_number": "19"
+     },
+     {
+      "street": "Krakowska",
+      "number": "50",
+      "old_number": "20"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. Braci Miłosierdzia, ul. Krakowska 48 (19) 50 (20).",
+    "owner": "Zgrom. Braci Miłosierdzia",
+    "houses": [
+     {
+      "street": "Krakowska",
+      "number": "48",
+      "old_number": "19"
+     },
+     {
+      "street": "Krakowska",
+      "number": "50",
+      "old_number": "20"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 4,
+   "A": {
+    "text": "Zgrom. Sióstr Miłosierdzia, ul. Piekarska 4 i 6 (46) 10 (47a).",
+    "owner": "Zgrom. Sióstr Miłosierdzia",
+    "houses": [
+     {
+      "street": "Piekarska",
+      "number": "4 i 6",
+      "old_number": "46"
+     },
+     {
+      "street": "Piekarska",
+      "number": "10",
+      "old_number": "47a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. Sióstr Miłosierdzia, ul. Piekarska 4 i 6 (46) 10 (47a).",
+    "owner": "Zgrom. Sióstr Miłosierdzia",
+    "houses": [
+     {
+      "street": "Piekarska",
+      "number": "4 i 6",
+      "old_number": "46"
+     },
+     {
+      "street": "Piekarska",
+      "number": "10",
+      "old_number": "47a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 5,
+   "A": {
+    "text": "Zgrom. Sióstr Miłosierdzia w Krakowie, ul. Warszawska 6 (124/5) 8 (126) 10 (127).",
+    "owner": "Zgrom. Sióstr Miłosierdzia w Krakowie",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "6",
+      "old_number": "124/5"
+     },
+     {
+      "street": "Warszawska",
+      "number": "8",
+      "old_number": "126"
+     },
+     {
+      "street": "Warszawska",
+      "number": "10",
+      "old_number": "127"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. Sióstr Miłosierdzia w Krakowie, ul. Warszawska 6 (124/5) 8 (126) 10 (127).",
+    "owner": "Zgrom. Sióstr Miłosierdzia w Krakowie",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "6",
+      "old_number": "124/5"
+     },
+     {
+      "street": "Warszawska",
+      "number": "8",
+      "old_number": "126"
+     },
+     {
+      "street": "Warszawska",
+      "number": "10",
+      "old_number": "127"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 6,
+   "A": {
+    "text": "Zgrom. Sióstr Miłosierdzia w Krakowie, ul. św. Filipa 13 (75) 19 (77).",
+    "owner": "Zgrom. Sióstr Miłosierdzia w Krakowie",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "13",
+      "old_number": "75"
+     },
+     {
+      "street": "św. Filipa",
+      "number": "19",
+      "old_number": "77"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. Sióstr Miłosierdzia w Krakowie, ul. św. Filipa 13 (75) 19 (77).",
+    "owner": "Zgrom. Sióstr Miłosierdzia w Krakowie",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "13",
+      "old_number": "75"
+     },
+     {
+      "street": "św. Filipa",
+      "number": "19",
+      "old_number": "77"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 7,
+   "A": {
+    "text": "Zgrom. XX. Misyonarzy, ul. św. Gertrudy 24 (5).",
+    "owner": "Zgrom. XX. Misyonarzy",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "24",
+      "old_number": "5"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Misyonarzy, ul. św. Gertrudy 24 (5).",
+    "owner": "Zgrom. XX. Misyonarzy",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "24",
+      "old_number": "5"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 8,
+   "A": {
+    "text": "Zgrom. XX. Misyonarzy, ul. Stradomska 2 (4) 4 (5) 6 (6) 8 (7).",
+    "owner": "Zgrom. XX. Misyonarzy",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "2",
+      "old_number": "4"
+     },
+     {
+      "street": "Stradomska",
+      "number": "4",
+      "old_number": "5"
+     },
+     {
+      "street": "Stradomska",
+      "number": "6",
+      "old_number": "6"
+     },
+     {
+      "street": "Stradomska",
+      "number": "8",
+      "old_number": "7"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Misyonarzy, ul. Stradomska 2 (4) 4 (5) 6 (6) 8 (7).",
+    "owner": "Zgrom. XX. Misyonarzy",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "2",
+      "old_number": "4"
+     },
+     {
+      "street": "Stradomska",
+      "number": "4",
+      "old_number": "5"
+     },
+     {
+      "street": "Stradomska",
+      "number": "6",
+      "old_number": "6"
+     },
+     {
+      "street": "Stradomska",
+      "number": "8",
+      "old_number": "7"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 9,
+   "A": {
+    "text": "Zgrom. pogrzebowe izraelitów, ul. Jakóba 19 (188).",
+    "owner": "Zgrom. pogrzebowe izraelitów",
+    "houses": [
+     {
+      "street": "Jakóba",
+      "number": "19",
+      "old_number": "188"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pogrzebowe izraelitów, ul. Jakóba 19 (188).",
+    "owner": "Zgrom. pogrzebowe izraelitów",
+    "houses": [
+     {
+      "street": "Jakóba",
+      "number": "19",
+      "old_number": "188"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 10,
+   "A": {
+    "text": "Zgrom. pp. Prezentek przy kościele św. Jana, ul. św. Jana 7 (306).",
+    "owner": "Zgrom. pp. Prezentek przy kościele św. Jana",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "7",
+      "old_number": "306"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pp. Prezentek przy kościele św. Jana, ul. św. Jana 7 (306).",
+    "owner": "Zgrom. pp. Prezentek przy kościele św. Jana",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "7",
+      "old_number": "306"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 11,
+   "A": {
+    "text": "Zgrom. pp. Prezentek przy kościele św. Jana, ul. Szpitalna 18 (385).",
+    "owner": "Zgrom. pp. Prezentek przy kościele św. Jana",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "18",
+      "old_number": "385"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pp. Prezentek przy kościele św. Jana, ul. Szpitalna 18 (385).",
+    "owner": "Zgrom. pp. Prezentek przy kościele św. Jana",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "18",
+      "old_number": "385"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 12,
+   "A": {
+    "text": "Zgrom. XX. Paulinów, ul. Skałeczna 9 (64).",
+    "owner": "Zgrom. XX. Paulinów",
+    "houses": [
+     {
+      "street": "Skałeczna",
+      "number": "9",
+      "old_number": "64"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Paulinów, ul. Skałeczna 9 (64).",
+    "owner": "Zgrom. XX. Paulinów",
+    "houses": [
+     {
+      "street": "Skałeczna",
+      "number": "9",
+      "old_number": "64"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 13,
+   "A": {
+    "text": "Zgrom. XX. Pijarów, ul. Pijarska 2 i 4 (314).",
+    "owner": "Zgrom. XX. Pijarów",
+    "houses": [
+     {
+      "street": "Pijarska",
+      "number": "2 i 4",
+      "old_number": "314"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Pijarów, ul. Pijarska 2 i 4 (314).",
+    "owner": "Zgrom. XX. Pijarów",
+    "houses": [
+     {
+      "street": "Pijarska",
+      "number": "2 i 4",
+      "old_number": "314"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 14,
+   "A": {
+    "text": "Zgrom. XX. Reformatów, ul. Reformacka 4 i 6 (253).",
+    "owner": "Zgrom. XX. Reformatów",
+    "houses": [
+     {
+      "street": "Reformacka",
+      "number": "4 i 6",
+      "old_number": "253"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. XX. Reformatów, ul. Reformacka 4 i 6 (253).",
+    "owner": "Zgrom. XX. Reformatów",
+    "houses": [
+     {
+      "street": "Reformacka",
+      "number": "4 i 6",
+      "old_number": "253"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 15,
+   "A": {
+    "text": "Zgrom. Sióstr Urszulanek, ul. Starowiślna 7 (118).",
+    "owner": "Zgrom. Sióstr Urszulanek",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "7",
+      "old_number": "118"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. Sióstr Urszulanek, ul. Starowiślna 7 (118).",
+    "owner": "Zgrom. Sióstr Urszulanek",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "7",
+      "old_number": "118"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 16,
+   "A": {
+    "text": "Zgrom. pp. Wizytek, ul. Krowoderska 16, 22 i 30 (120/7).",
+    "owner": "Zgrom. pp. Wizytek",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "16, 22 i 30",
+      "old_number": "120/7"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pp. Wizytek, ul. Krowoderska 16, 22 i 30 (120/7).",
+    "owner": "Zgrom. pp. Wizytek",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "16, 22 i 30",
+      "old_number": "120/7"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 17,
+   "A": {
+    "text": "Zgrom. pp. Wizytek, ul. Biskupia 24 (120).",
+    "owner": "Zgrom. pp. Wizytek",
+    "houses": [
+     {
+      "street": "Biskupia",
+      "number": "24",
+      "old_number": "120"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. pp. Wizytek, ul. Biskupia 24 (120).",
+    "owner": "Zgrom. pp. Wizytek",
+    "houses": [
+     {
+      "street": "Biskupia",
+      "number": "24",
+      "old_number": "120"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 18,
+   "A": {
+    "text": "Zieleniewski Ludwik i Anna, ul. św. Marka 31 (410).",
+    "owner": "Zieleniewski Ludwik i Anna",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "31",
+      "old_number": "410"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieleniewski Ludwik i Anna, ul. św. Marka 31 (410).",
+    "owner": "Zieleniewski Ludwik i Anna",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "31",
+      "old_number": "410"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 19,
+   "A": {
+    "text": "Zieleniewski Ludwik i Anna, ul. św. Krzyża 16 (410).",
+    "owner": "Zieleniewski Ludwik i Anna",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "16",
+      "old_number": "410"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieleniewski Ludwik i Anna, ul. św. Krzyża 16 (410).",
+    "owner": "Zieleniewski Ludwik i Anna",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "16",
+      "old_number": "410"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 20,
+   "A": {
+    "text": "Zieleniewski Ludwik, ul. Krowoderska 65 (167).",
+    "owner": "Zieleniewski Ludwik",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "65",
+      "old_number": "167"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieleniewski Ludwik, ul. Krowoderska 65 (167).",
+    "owner": "Zieleniewski Ludwik",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "65",
+      "old_number": "167"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 21,
+   "A": {
+    "text": "Zieliński Kazimierz, Elżbieta, ul. Bernardyńska 17 (39).",
+    "owner": "Zieliński Kazimierz, Elżbieta",
+    "houses": [
+     {
+      "street": "Bernardyńska",
+      "number": "17",
+      "old_number": "39"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieliński Kazimierz, Elżbieta, ul. Bernardyńska 17 (39).",
+    "owner": "Zieliński Kazimierz, Elżbieta",
+    "houses": [
+     {
+      "street": "Bernardyńska",
+      "number": "17",
+      "old_number": "39"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 22,
+   "A": {
+    "text": "Zieliński Kazimierz i t. d., ul. Rybaki 4 (34).",
+    "owner": "Zieliński Kazimierz i t. d.",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "4",
+      "old_number": "34"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieliński Kazimierz i t. d., ul. Rybaki 4 (34).",
+    "owner": "Zieliński Kazimierz i t. d.",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "4",
+      "old_number": "34"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 23,
+   "A": {
+    "text": "Zieliński Michał, ul. Rakowicka 21 (116) i ul. Rybaki 39.",
+    "owner": "Zieliński Michał",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "21",
+      "old_number": "116"
+     },
+     {
+      "street": "Rybaki",
+      "number": "39",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieliński Michał, ul. Rakowicka 21 (116) i ul. Rybaki 39.",
+    "owner": "Zieliński Michał",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "21",
+      "old_number": "116"
+     },
+     {
+      "street": "Rybaki",
+      "number": "39",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 24,
+   "A": {
+    "text": "Zieliński Zygmunt, ul. Karmelicka 1 i 3 (54).",
+    "owner": "Zieliński Zygmunt",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "1 i 3",
+      "old_number": "54"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zieliński Zygmunt, ul. Karmelicka 1 i 3 (54).",
+    "owner": "Zieliński Zygmunt",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "1 i 3",
+      "old_number": "54"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 25,
+   "A": {
+    "text": "Ziembiński Jan, Lesław, Antoni, Rynek główny 47 (42).",
+    "owner": "Ziembiński Jan, Lesław, Antoni",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "47",
+      "old_number": "42"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ziembiński Jan, Lesław, Antoni, Rynek główny 47 (42).",
+    "owner": "Ziembiński Jan, Lesław, Antoni",
+    "houses": [
+     {
+      "street": "Rynek główny",
+      "number": "47",
+      "old_number": "42"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 26,
+   "A": {
+    "text": "Ziembowski Aleksander i Julja, ul. Floryańska 47 (366).",
+    "owner": "Ziembowski Aleksander i Julja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "47",
+      "old_number": "366"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ziembowski Aleksander i Julja, ul. Floryańska 47 (366).",
+    "owner": "Ziembowski Aleksander i Julja",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "47",
+      "old_number": "366"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 27,
+   "A": {
+    "text": "Zierer Bina Ryfka, ul. Jakuba 27 (191).",
+    "owner": "Zierer Bina Ryfka",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "27",
+      "old_number": "191"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zierer Bina Ryfka, ul. Jakuba 27 (191).",
+    "owner": "Zierer Bina Ryfka",
+    "houses": [
+     {
+      "street": "Jakuba",
+      "number": "27",
+      "old_number": "191"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 28,
+   "A": {
+    "text": "Zierer Bina i t. d., ul. Szeroka 38 (213).",
+    "owner": "Zierer Bina i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zierer Bina i t. d., ul. Szeroka 38 (213).",
+    "owner": "Zierer Bina i t. d.",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 29,
+   "A": {
+    "text": "Zinklust Salomon, ul. Wązka 11 (309).",
+    "owner": "Zinklust Salomon",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "11",
+      "old_number": "309"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zinklust Salomon, ul. Wązka 11 (309).",
+    "owner": "Zinklust Salomon",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "11",
+      "old_number": "309"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 30,
+   "A": {
+    "text": "Zins Gitla, ul. Józefa 23 (277).",
+    "owner": "Zins Gitla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "23",
+      "old_number": "277"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zins Gitla, ul. Józefa 23 (277).",
+    "owner": "Zins Gitla",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "23",
+      "old_number": "277"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 31,
+   "A": {
+    "text": "Zubrzycka Antonina, ul. Gołębia 18 (184).",
+    "owner": "Zubrzycka Antonina",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "18",
+      "old_number": "184"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zubrzycka Antonina, ul. Gołębia 18 (184).",
+    "owner": "Zubrzycka Antonina",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "18",
+      "old_number": "184"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 32,
+   "A": {
+    "text": "Zubrzycki Kornel, ul. Karmelicka 39 (64).",
+    "owner": "Zubrzycki Kornel",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "39",
+      "old_number": "64"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zubrzycki Kornel, ul. Karmelicka 39 (64).",
+    "owner": "Zubrzycki Kornel",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "39",
+      "old_number": "64"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 33,
+   "A": {
+    "text": "Zweig Józef, Ryfka, ul. św. Gertrudy 11 (134).",
+    "owner": "Zweig Józef, Ryfka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "11",
+      "old_number": "134"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Józef, Ryfka, ul. św. Gertrudy 11 (134).",
+    "owner": "Zweig Józef, Ryfka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "11",
+      "old_number": "134"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 34,
+   "A": {
+    "text": "Zweig Józef, ul. Sebastyana 16 (124).",
+    "owner": "Zweig Józef",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "16",
+      "old_number": "124"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Józef, ul. Sebastyana 16 (124).",
+    "owner": "Zweig Józef",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "16",
+      "old_number": "124"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 64,
+   "pos": 35,
+   "A": {
+    "text": "Zwoliński Karol, Rynek kleparski 17 (92).",
+    "owner": "Zwoliński Karol",
+    "houses": [
+     {
+      "street": "Rynek kleparski",
+      "number": "17",
+      "old_number": "92"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zwoliński Karol, Rynek kleparski 17 (92).",
+    "owner": "Zwoliński Karol",
+    "houses": [
+     {
+      "street": "Rynek kleparski",
+      "number": "17",
+      "old_number": "92"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 0,
+   "A": {
+    "text": "Bank gal. dla handlu i przemysłu, w Krakowie, ulica Łobzowska 6 i 8 (89).",
+    "owner": "Bank gal. dla handlu i przemysłu, w Krakowie",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "6 i 8",
+      "old_number": "89"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bank gal. dla handlu i przemysłu, w Krakowie, ulica Łobzowska 6 i 8 (89).",
+    "owner": "Bank gal. dla handlu i przemysłu, w Krakowie",
+    "houses": [
+     {
+      "street": "Łobzowska",
+      "number": "6 i 8",
+      "old_number": "89"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 1,
+   "A": {
+    "text": "Birkner Dawid, ulica Szeroka 38 (213).",
+    "owner": "Birkner Dawid",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "B": {
+    "text": "Birkner Dawid, ulica Szeroka 38 (213).",
+    "owner": "Birkner Dawid",
+    "houses": [
+     {
+      "street": "Szeroka",
+      "number": "38",
+      "old_number": "213"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 2,
+   "A": {
+    "text": "Bogusz Konstanty, ulica Batorego, grunt.",
+    "owner": "Bogusz Konstanty",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Bogusz Konstanty, ulica Batorego, grunt.",
+    "owner": "Bogusz Konstanty",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 3,
+   "A": {
+    "text": "Bóbr Michał, ulica Szlak 18 (172).",
+    "owner": "Bóbr Michał",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "18",
+      "old_number": "172"
+     }
+    ]
+   },
+   "B": {
+    "text": "Bóbr Michał, ulica Szlak 18 (172).",
+    "owner": "Bóbr Michał",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "18",
+      "old_number": "172"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 4,
+   "A": {
+    "text": "Chmurski Roman, ulica Smoleńsk 25 (66).",
+    "owner": "Chmurski Roman",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "25",
+      "old_number": "66"
+     }
+    ]
+   },
+   "B": {
+    "text": "Chmurski Roman, ulica Smoleńsk 25 (66).",
+    "owner": "Chmurski Roman",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "25",
+      "old_number": "66"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 5,
+   "A": {
+    "text": "Chranicki Augustyn i Wanda, ulica Batorego, grunt.",
+    "owner": "Chranicki Augustyn i Wanda",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Chranicki Augustyn i Wanda, ulica Batorego, grunt.",
+    "owner": "Chranicki Augustyn i Wanda",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 6,
+   "A": {
+    "text": "Dallet Selig Berisz, ulica Stradomska 11 (18).",
+    "owner": "Dallet Selig Berisz",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "11",
+      "old_number": "18"
+     }
+    ]
+   },
+   "B": {
+    "text": "Dallet Selig Berisz, ulica Stradomska 11 (18).",
+    "owner": "Dallet Selig Berisz",
+    "houses": [
+     {
+      "street": "Stradomska",
+      "number": "11",
+      "old_number": "18"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 7,
+   "A": {
+    "text": "Dębicki hr. Ludwik Zygmunt i Honorata, ulica Wolska, Wenecya (139).",
+    "owner": "Dębicki hr. Ludwik Zygmunt i Honorata",
+    "houses": [
+     {
+      "street": "Wolska, Wenecya",
+      "number": "",
+      "old_number": "139"
+     }
+    ]
+   },
+   "B": {
+    "text": "Dębicki hr. Ludwik Zygmunt i Honorata, ulica Wolska, Wenecya (139).",
+    "owner": "Dębicki hr. Ludwik Zygmunt i Honorata",
+    "houses": [
+     {
+      "street": "Wolska",
+      "number": "",
+      "old_number": "139",
+      "note": "property named 'Wenecya'"
+     }
+    ]
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 166,
+   "pos": 8,
+   "A": {
+    "text": "Deiches Salomon, ulica Kopernika 18 (32).",
+    "owner": "Deiches Salomon",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "18",
+      "old_number": "32"
+     }
+    ]
+   },
+   "B": {
+    "text": "Deiches Salomon, ulica Kopernika 18 (32).",
+    "owner": "Deiches Salomon",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "18",
+      "old_number": "32"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 9,
+   "A": {
+    "text": "Dembitzer Dawid, ulica Sebastyana (74) i (75).",
+    "owner": "Dembitzer Dawid",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "",
+      "old_number": "74"
+     },
+     {
+      "street": "Sebastyana",
+      "number": "",
+      "old_number": "75"
+     }
+    ]
+   },
+   "B": {
+    "text": "Dembitzer Dawid, ulica Sebastyana (74) i (75).",
+    "owner": "Dembitzer Dawid",
+    "houses": [
+     {
+      "street": "Sebastyana",
+      "number": "",
+      "old_number": "74"
+     },
+     {
+      "street": "Sebastyana",
+      "number": "",
+      "old_number": "75"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 10,
+   "A": {
+    "text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica św. Marka 5 (514).",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "5",
+      "old_number": "514"
+     }
+    ]
+   },
+   "B": {
+    "text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica św. Marka 5 (514).",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "5",
+      "old_number": "514"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 11,
+   "A": {
+    "text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica Polna 25 (55).",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "houses": [
+     {
+      "street": "Polna",
+      "number": "25",
+      "old_number": "55"
+     }
+    ]
+   },
+   "B": {
+    "text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica Polna 25 (55).",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "houses": [
+     {
+      "street": "Polna",
+      "number": "25",
+      "old_number": "55"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 12,
+   "A": {
+    "text": "Drozdowska Marya, ulica Pędzichów 17 (69).",
+    "owner": "Drozdowska Marya",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "17",
+      "old_number": "69"
+     }
+    ]
+   },
+   "B": {
+    "text": "Drozdowska Marya, ulica Pędzichów 17 (69).",
+    "owner": "Drozdowska Marya",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "17",
+      "old_number": "69"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 13,
+   "A": {
+    "text": "Eber Leib i Jetti, ulica Augustyańska, grunt.",
+    "owner": "Eber Leib i Jetti",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Eber Leib i Jetti, ulica Augustyańska, grunt.",
+    "owner": "Eber Leib i Jetti",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 166,
+   "pos": 14,
+   "A": {
+    "text": "Eber Leib i Jetti, ulica Podgórska (373).",
+    "owner": "Eber Leib i Jetti",
+    "houses": [
+     {
+      "street": "Podgórska",
+      "number": "",
+      "old_number": "373"
+     }
+    ]
+   },
+   "B": {
+    "text": "Eber Leib i Jetti, ulica Podgórska (373).",
+    "owner": "Eber Leib i Jetti",
+    "houses": [
+     {
+      "street": "Podgórska",
+      "number": "",
+      "old_number": "373"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 0,
+   "A": {
+    "text": "Fraenkel Amalia, ulica Kopernika 8 (27a).",
+    "owner": "Fraenkel Amalia",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "8",
+      "old_number": "27a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Fraenkel Amalia, ulica Kopernika 8 (27a).",
+    "owner": "Fraenkel Amalia",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "8",
+      "old_number": "27a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 1,
+   "A": {
+    "text": "Fraenkel Mendel, ul. Pawia 30 (177).",
+    "owner": "Fraenkel Mendel",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "30",
+      "old_number": "177"
+     }
+    ]
+   },
+   "B": {
+    "text": "Fraenkel Mendel, ul. Pawia 30 (177).",
+    "owner": "Fraenkel Mendel",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "30",
+      "old_number": "177"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 2,
+   "A": {
+    "text": "Fundusz kościoła i szpitala Bożego Miłosierdzia, ul. Nad Rudawą 2 (54).",
+    "owner": "Fundusz kościoła i szpitala Bożego Miłosierdzia",
+    "houses": [
+     {
+      "street": "Nad Rudawą",
+      "number": "2",
+      "old_number": "54"
+     }
+    ]
+   },
+   "B": {
+    "text": "Fundusz kościoła i szpitala Bożego Miłosierdzia, ul. Nad Rudawą 2 (54).",
+    "owner": "Fundusz kościoła i szpitala Bożego Miłosierdzia",
+    "houses": [
+     {
+      "street": "Nad Rudawą",
+      "number": "2",
+      "old_number": "54"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 3,
+   "A": {
+    "text": "Fundusz probostwa św. Floryana, ul. Warszawska 1 (130, 131).",
+    "owner": "Fundusz probostwa św. Floryana",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "1",
+      "old_number": "130"
+     },
+     {
+      "street": "Warszawska",
+      "number": "1",
+      "old_number": "131"
+     }
+    ],
+    "doubt": "one street number with two lc. numbers '(130, 131)'; written as two houses"
+   },
+   "B": {
+    "text": "Fundusz probostwa św. Floryana, ul. Warszawska 1 (130, 131).",
+    "owner": "Fundusz probostwa św. Floryana",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "1",
+      "old_number": "130"
+     },
+     {
+      "street": "Warszawska",
+      "number": "1",
+      "old_number": "131"
+     }
+    ]
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 167,
+   "pos": 4,
+   "A": {
+    "text": "Gmina miasta Krakowa, błonie.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "błonie",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, błonie.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [],
+    "note": "błonie (common meadow), no street"
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 167,
+   "pos": 5,
+   "A": {
+    "text": "Gmina miasta Krakowa, ulica Rakowicka, grunt.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, ulica Rakowicka, grunt.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 6,
+   "A": {
+    "text": "Gmina miasta Krakowa, „Rogatka“, ulica Warszawska (128).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "",
+      "old_number": "128"
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, „Rogatka“, ulica Warszawska (128).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Warszawska",
+      "number": "",
+      "old_number": "128",
+      "note": "„Rogatka“ (toll house)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 7,
+   "A": {
+    "text": "Gmina miasta Krakowa, ulica Starowiślna, grunt.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, ulica Starowiślna, grunt.",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 8,
+   "A": {
+    "text": "Gmina miasta Krakowa, „dawna rogatka“, ul. Mostową (334).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Mostową",
+      "number": "",
+      "old_number": "334"
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, „dawna rogatka“, ul. Mostową (334).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Mostowa",
+      "number": "",
+      "old_number": "334",
+      "note": "„dawna rogatka“; printed 'Mostową'"
+     }
+    ]
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 167,
+   "pos": 9,
+   "A": {
+    "text": "Gmina miasta Krakowa, Cmentarz (Kierków).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [
+     {
+      "street": "Cmentarz (Kierków)",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina miasta Krakowa, Cmentarz (Kierków).",
+    "owner": "Gmina miasta Krakowa",
+    "houses": [],
+    "note": "Cmentarz (Kierków), no street"
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 167,
+   "pos": 10,
+   "A": {
+    "text": "Gmina starozakonnych, Cmentarz mały izraelicki.",
+    "owner": "Gmina starozakonnych",
+    "houses": [
+     {
+      "street": "Cmentarz mały izraelicki",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Gmina starozakonnych, Cmentarz mały izraelicki.",
+    "owner": "Gmina starozakonnych",
+    "houses": [],
+    "note": "Cmentarz mały izraelicki, no street"
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 167,
+   "pos": 11,
+   "A": {
+    "text": "Goebel Roman i Karol, ulica Zwierzyniecka 22 (36).",
+    "owner": "Goebel Roman i Karol",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "22",
+      "old_number": "36"
+     }
+    ]
+   },
+   "B": {
+    "text": "Goebel Roman i Karol, ulica Zwierzyniecka 22 (36).",
+    "owner": "Goebel Roman i Karol",
+    "houses": [
+     {
+      "street": "Zwierzyniecka",
+      "number": "22",
+      "old_number": "36"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 12,
+   "A": {
+    "text": "Goetz Albina, ulica św. Jana 5 (305).",
+    "owner": "Goetz Albina",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "5",
+      "old_number": "305"
+     }
+    ]
+   },
+   "B": {
+    "text": "Goetz Albina, ulica św. Jana 5 (305).",
+    "owner": "Goetz Albina",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "5",
+      "old_number": "305"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 13,
+   "A": {
+    "text": "Grajower Izaak i Małka, ulica św. Gertrudy, grunt.",
+    "owner": "Grajower Izaak i Małka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Grajower Izaak i Małka, ulica św. Gertrudy, grunt.",
+    "owner": "Grajower Izaak i Małka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 14,
+   "A": {
+    "text": "Guzek Zygmunt i Marya, ulica Krowoderska 47 (23).",
+    "owner": "Guzek Zygmunt i Marya",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "47",
+      "old_number": "23"
+     }
+    ]
+   },
+   "B": {
+    "text": "Guzek Zygmunt i Marya, ulica Krowoderska 47 (23).",
+    "owner": "Guzek Zygmunt i Marya",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "47",
+      "old_number": "23"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 15,
+   "A": {
+    "text": "Gwiazdomorski Dr. Jan, ulica Karmelicka 39 (64).",
+    "owner": "Gwiazdomorski Dr. Jan",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "39",
+      "old_number": "64"
+     }
+    ]
+   },
+   "B": {
+    "text": "Gwiazdomorski Dr. Jan, ulica Karmelicka 39 (64).",
+    "owner": "Gwiazdomorski Dr. Jan",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "39",
+      "old_number": "64"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 16,
+   "A": {
+    "text": "Heisek Piotr, ul. Krowoderska 65 (167).",
+    "owner": "Heisek Piotr",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "65",
+      "old_number": "167"
+     }
+    ]
+   },
+   "B": {
+    "text": "Heisek Piotr, ul. Krowoderska 65 (167).",
+    "owner": "Heisek Piotr",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "65",
+      "old_number": "167"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 17,
+   "A": {
+    "text": "Ichheiser Michał Dr., ulica Bracka 11 (161) i (162).",
+    "owner": "Ichheiser Michał Dr.",
+    "houses": [
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "161"
+     },
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "162"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ichheiser Michał Dr., ulica Bracka 11 (161) i (162).",
+    "owner": "Ichheiser Michał Dr.",
+    "houses": [
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "161"
+     },
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "162"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 18,
+   "A": {
+    "text": "Illg Jan, ulica Podgórska 2 (340).",
+    "owner": "Illg Jan",
+    "houses": [
+     {
+      "street": "Podgórska",
+      "number": "2",
+      "old_number": "340"
+     }
+    ]
+   },
+   "B": {
+    "text": "Illg Jan, ulica Podgórska 2 (340).",
+    "owner": "Illg Jan",
+    "houses": [
+     {
+      "street": "Podgórska",
+      "number": "2",
+      "old_number": "340"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 19,
+   "A": {
+    "text": "Kamler Abraham, ul. św. Gertrudy 18 (1a).",
+    "owner": "Kamler Abraham",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "18",
+      "old_number": "1a"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kamler Abraham, ul. św. Gertrudy 18 (1a).",
+    "owner": "Kamler Abraham",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "18",
+      "old_number": "1a"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 20,
+   "A": {
+    "text": "Karpel Wolf i Ryfka, ulica Kupa 26 (151).",
+    "owner": "Karpel Wolf i Ryfka",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "26",
+      "old_number": "151"
+     }
+    ]
+   },
+   "B": {
+    "text": "Karpel Wolf i Ryfka, ulica Kupa 26 (151).",
+    "owner": "Karpel Wolf i Ryfka",
+    "houses": [
+     {
+      "street": "Kupa",
+      "number": "26",
+      "old_number": "151"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 21,
+   "A": {
+    "text": "Klein Maurycy i Salomea, ulica Dietlowska, grunt.",
+    "owner": "Klein Maurycy i Salomea",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Klein Maurycy i Salomea, ulica Dietlowska, grunt.",
+    "owner": "Klein Maurycy i Salomea",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 22,
+   "A": {
+    "text": "Kosek Szymon i Katarzyna, ulica Augustyańska 24 (53).",
+    "owner": "Kosek Szymon i Katarzyna",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "24",
+      "old_number": "53"
+     }
+    ]
+   },
+   "B": {
+    "text": "Kosek Szymon i Katarzyna, ulica Augustyańska 24 (53).",
+    "owner": "Kosek Szymon i Katarzyna",
+    "houses": [
+     {
+      "street": "Augustyańska",
+      "number": "24",
+      "old_number": "53"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 23,
+   "A": {
+    "text": "Kolej żelazna Karola Ludwika, ulica Rakowicka, grunt.",
+    "owner": "Kolej żelazna Karola Ludwika",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Kolej żelazna Karola Ludwika, ulica Rakowicka, grunt.",
+    "owner": "Kolej żelazna Karola Ludwika",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 24,
+   "A": {
+    "text": "Kocipińska Helena, ulica Rakowicka. „Strzelnica“.",
+    "owner": "Kocipińska Helena",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Kocipińska Helena, ulica Rakowicka. „Strzelnica“.",
+    "owner": "Kocipińska Helena",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "„Strzelnica“"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 25,
+   "A": {
+    "text": "Kozubowski Ferdynand, ulica Batorego, grunt.",
+    "owner": "Kozubowski Ferdynand",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Kozubowski Ferdynand, ulica Batorego, grunt.",
+    "owner": "Kozubowski Ferdynand",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 26,
+   "A": {
+    "text": "Landau, ul. św. Gertrudy 9 (94).",
+    "owner": "Landau",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "9",
+      "old_number": "94"
+     }
+    ]
+   },
+   "B": {
+    "text": "Landau, ul. św. Gertrudy 9 (94).",
+    "owner": "Landau",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "9",
+      "old_number": "94"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 27,
+   "A": {
+    "text": "Lemberger Simon i Bluma, ul. św. Gertrudy 16 (76).",
+    "owner": "Lemberger Simon i Bluma",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "16",
+      "old_number": "76"
+     }
+    ]
+   },
+   "B": {
+    "text": "Lemberger Simon i Bluma, ul. św. Gertrudy 16 (76).",
+    "owner": "Lemberger Simon i Bluma",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "16",
+      "old_number": "76"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 28,
+   "A": {
+    "text": "Liebling Salomon, ulica Zielona, grunt.",
+    "owner": "Liebling Salomon",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Liebling Salomon, ulica Zielona, grunt.",
+    "owner": "Liebling Salomon",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 29,
+   "A": {
+    "text": "Łapiński Jan, ulica Lubicz, grunt.",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Łapiński Jan, ulica Lubicz, grunt.",
+    "owner": "Łapiński Jan",
+    "houses": [
+     {
+      "street": "Lubicz",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 30,
+   "A": {
+    "text": "Madejski Stanisław i Konstancya, ul. Batorego 24 (164).",
+    "owner": "Madejski Stanisław i Konstancya",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "24",
+      "old_number": "164"
+     }
+    ]
+   },
+   "B": {
+    "text": "Madejski Stanisław i Konstancya, ul. Batorego 24 (164).",
+    "owner": "Madejski Stanisław i Konstancya",
+    "houses": [
+     {
+      "street": "Batorego",
+      "number": "24",
+      "old_number": "164"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 31,
+   "A": {
+    "text": "Majeranowski Wincenty i Teofila, ulica Starowiślna, grunt.",
+    "owner": "Majeranowski Wincenty i Teofila",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Majeranowski Wincenty i Teofila, ulica Starowiślna, grunt.",
+    "owner": "Majeranowski Wincenty i Teofila",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 32,
+   "A": {
+    "text": "Major Bronisława, ulica Rakowicka. „Strzelnica“.",
+    "owner": "Major Bronisława",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Major Bronisława, ulica Rakowicka. „Strzelnica“.",
+    "owner": "Major Bronisława",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "„Strzelnica“"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 33,
+   "A": {
+    "text": "Mauritzio Paris, ul. św. Filipa 7 (73).",
+    "owner": "Mauritzio Paris",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "7",
+      "old_number": "73"
+     }
+    ]
+   },
+   "B": {
+    "text": "Mauritzio Paris, ul. św. Filipa 7 (73).",
+    "owner": "Mauritzio Paris",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "7",
+      "old_number": "73"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 34,
+   "A": {
+    "text": "Merz Leonora, ulica Zielona, grunt.",
+    "owner": "Merz Leonora",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Merz Leonora, ulica Zielona, grunt.",
+    "owner": "Merz Leonora",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 35,
+   "A": {
+    "text": "Mühl Antoni, ulica Kopernika 26 (34) i (35).",
+    "owner": "Mühl Antoni",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34"
+     },
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "35"
+     }
+    ]
+   },
+   "B": {
+    "text": "Mühl Antoni, ulica Kopernika 26 (34) i (35).",
+    "owner": "Mühl Antoni",
+    "houses": [
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "34"
+     },
+     {
+      "street": "Kopernika",
+      "number": "26",
+      "old_number": "35"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 36,
+   "A": {
+    "text": "Müller Bronisław i Helena, ulica Karmelicka, grunt.",
+    "owner": "Müller Bronisław i Helena",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Müller Bronisław i Helena, ulica Karmelicka, grunt.",
+    "owner": "Müller Bronisław i Helena",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 37,
+   "A": {
+    "text": "Myśliwiec Aleksander, ulica Starowiślna (361).",
+    "owner": "Myśliwiec Aleksander",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "361"
+     }
+    ]
+   },
+   "B": {
+    "text": "Myśliwiec Aleksander, ulica Starowiślna (361).",
+    "owner": "Myśliwiec Aleksander",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "361"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 38,
+   "A": {
+    "text": "Neufeld Rachla Marya, ulica Józefa 10 (251).",
+    "owner": "Neufeld Rachla Marya",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "10",
+      "old_number": "251"
+     }
+    ]
+   },
+   "B": {
+    "text": "Neufeld Rachla Marya, ulica Józefa 10 (251).",
+    "owner": "Neufeld Rachla Marya",
+    "houses": [
+     {
+      "street": "Józefa",
+      "number": "10",
+      "old_number": "251"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 39,
+   "A": {
+    "text": "Nowakowski Józef i Kunegunda, ulica Szlak, grunt.",
+    "owner": "Nowakowski Józef i Kunegunda",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Nowakowski Józef i Kunegunda, ulica Szlak, grunt.",
+    "owner": "Nowakowski Józef i Kunegunda",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 167,
+   "pos": 40,
+   "A": {
+    "text": "Obermajer Marya, ulica Krowoderska 34 i 36 (129 i 130).",
+    "owner": "Obermajer Marya",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "34",
+      "old_number": "129"
+     },
+     {
+      "street": "Krowoderska",
+      "number": "36",
+      "old_number": "130"
+     }
+    ]
+   },
+   "B": {
+    "text": "Obermajer Marya, ulica Krowoderska 34 i 36 (129 i 130).",
+    "owner": "Obermajer Marya",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "34",
+      "old_number": "129"
+     },
+     {
+      "street": "Krowoderska",
+      "number": "36",
+      "old_number": "130"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 0,
+   "A": {
+    "text": "Opid Adolf, ulica Rakowicka, grunt.",
+    "owner": "Opid Adolf",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Opid Adolf, ulica Rakowicka, grunt.",
+    "owner": "Opid Adolf",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 1,
+   "A": {
+    "text": "Opieński Józef, ulica Szlak 18 (172).",
+    "owner": "Opieński Józef",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "18",
+      "old_number": "172"
+     }
+    ]
+   },
+   "B": {
+    "text": "Opieński Józef, ulica Szlak 18 (172).",
+    "owner": "Opieński Józef",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "18",
+      "old_number": "172"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 2,
+   "A": {
+    "text": "Pakies Jan, ulica Szlak (181).",
+    "owner": "Pakies Jan",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": "181"
+     }
+    ]
+   },
+   "B": {
+    "text": "Pakies Jan, ulica Szlak (181).",
+    "owner": "Pakies Jan",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": "181"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 3,
+   "A": {
+    "text": "Piekarski August, ulica Wolska 10 (68).",
+    "owner": "Piekarski August",
+    "houses": [
+     {
+      "street": "Wolska",
+      "number": "10",
+      "old_number": "68"
+     }
+    ]
+   },
+   "B": {
+    "text": "Piekarski August, ulica Wolska 10 (68).",
+    "owner": "Piekarski August",
+    "houses": [
+     {
+      "street": "Wolska",
+      "number": "10",
+      "old_number": "68"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 4,
+   "A": {
+    "text": "Potulicki hr. Kazimierz Wojciech ul. Rybaki (38) i Bernadyńska 16 (38).",
+    "owner": "Potulicki hr. Kazimierz Wojciech",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "",
+      "old_number": "38"
+     },
+     {
+      "street": "Bernadyńska",
+      "number": "16",
+      "old_number": "38"
+     }
+    ]
+   },
+   "B": {
+    "text": "Potulicki hr. Kazimierz Wojciech ul. Rybaki (38) i Bernadyńska 16 (38).",
+    "owner": "Potulicki hr. Kazimierz Wojciech",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "",
+      "old_number": "38"
+     },
+     {
+      "street": "Bernadyńska",
+      "number": "16",
+      "old_number": "38"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 5,
+   "A": {
+    "text": "Probostwo św. Krzyża, ul. św. Krzyża 23 (419).",
+    "owner": "Probostwo św. Krzyża",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "23",
+      "old_number": "419"
+     }
+    ]
+   },
+   "B": {
+    "text": "Probostwo św. Krzyża, ul. św. Krzyża 23 (419).",
+    "owner": "Probostwo św. Krzyża",
+    "houses": [
+     {
+      "street": "św. Krzyża",
+      "number": "23",
+      "old_number": "419"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 6,
+   "A": {
+    "text": "Probostwo św. Szczepana, ul. Garbarska, grunt.",
+    "owner": "Probostwo św. Szczepana",
+    "houses": [
+     {
+      "street": "Garbarska",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Probostwo św. Szczepana, ul. Garbarska, grunt.",
+    "owner": "Probostwo św. Szczepana",
+    "houses": [
+     {
+      "street": "Garbarska",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 7,
+   "A": {
+    "text": "Rabinowicz Wolf i Chane, ul. Starowiślna, grunt.",
+    "owner": "Rabinowicz Wolf i Chane",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Rabinowicz Wolf i Chane, ul. Starowiślna, grunt.",
+    "owner": "Rabinowicz Wolf i Chane",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 8,
+   "A": {
+    "text": "Raczyński Władysław, ulica Kanonicza 16 (116).",
+    "owner": "Raczyński Władysław",
+    "houses": [
+     {
+      "street": "Kanonicza",
+      "number": "16",
+      "old_number": "116"
+     }
+    ]
+   },
+   "B": {
+    "text": "Raczyński Władysław, ulica Kanonicza 16 (116).",
+    "owner": "Raczyński Władysław",
+    "houses": [
+     {
+      "street": "Kanonicza",
+      "number": "16",
+      "old_number": "116"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 9,
+   "A": {
+    "text": "Rapaport Arnold Dr., ulica Starowiślna (362) i (363).",
+    "owner": "Rapaport Arnold Dr.",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "362"
+     },
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "363"
+     }
+    ]
+   },
+   "B": {
+    "text": "Rapaport Arnold Dr., ulica Starowiślna (362) i (363).",
+    "owner": "Rapaport Arnold Dr.",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "362"
+     },
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "363"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 10,
+   "A": {
+    "text": "Rapaport Arnold Dr., ulica Starowiślna, grunt.",
+    "owner": "Rapaport Arnold Dr.",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Rapaport Arnold Dr., ulica Starowiślna, grunt.",
+    "owner": "Rapaport Arnold Dr.",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 11,
+   "A": {
+    "text": "Reich Leopold, ulica Starowiślna (362) i (363).",
+    "owner": "Reich Leopold",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "362"
+     },
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "363"
+     }
+    ]
+   },
+   "B": {
+    "text": "Reich Leopold, ulica Starowiślna (362) i (363).",
+    "owner": "Reich Leopold",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "362"
+     },
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "363"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 12,
+   "A": {
+    "text": "Reich Leopold, ulica Starowiślna, grunt.",
+    "owner": "Reich Leopold",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Reich Leopold, ulica Starowiślna, grunt.",
+    "owner": "Reich Leopold",
+    "houses": [
+     {
+      "street": "Starowiślna",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 13,
+   "A": {
+    "text": "Reiner Teofil, ulica Wązka (302).",
+    "owner": "Reiner Teofil",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "",
+      "old_number": "302"
+     }
+    ]
+   },
+   "B": {
+    "text": "Reiner Teofil, ulica Wązka (302).",
+    "owner": "Reiner Teofil",
+    "houses": [
+     {
+      "street": "Wązka",
+      "number": "",
+      "old_number": "302"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 14,
+   "A": {
+    "text": "Retinger Helena, ulica Gołębia 8 (170).",
+    "owner": "Retinger Helena",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "8",
+      "old_number": "170"
+     }
+    ]
+   },
+   "B": {
+    "text": "Retinger Helena, ulica Gołębia 8 (170).",
+    "owner": "Retinger Helena",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "8",
+      "old_number": "170"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 15,
+   "A": {
+    "text": "Rosenblum Szaja i Hana, ulica św. Sebastyana, grunt.",
+    "owner": "Rosenblum Szaja i Hana",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Rosenblum Szaja i Hana, ulica św. Sebastyana, grunt.",
+    "owner": "Rosenblum Szaja i Hana",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 16,
+   "A": {
+    "text": "Rosenzweig Hirsch Jakób, ulica Szlak (190).",
+    "owner": "Rosenzweig Hirsch Jakób",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": "190"
+     }
+    ]
+   },
+   "B": {
+    "text": "Rosenzweig Hirsch Jakób, ulica Szlak (190).",
+    "owner": "Rosenzweig Hirsch Jakób",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": "190"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 17,
+   "A": {
+    "text": "Rudzińska Justyna, Marya i Stanisław, ul. Długa 11 (37b).",
+    "owner": "Rudzińska Justyna, Marya i Stanisław",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "11",
+      "old_number": "37b"
+     }
+    ]
+   },
+   "B": {
+    "text": "Rudzińska Justyna, Marya i Stanisław, ul. Długa 11 (37b).",
+    "owner": "Rudzińska Justyna, Marya i Stanisław",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "11",
+      "old_number": "37b"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 18,
+   "A": {
+    "text": "Sare Salomon, ulica Smoleńsk, grunt.",
+    "owner": "Sare Salomon",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Sare Salomon, ulica Smoleńsk, grunt.",
+    "owner": "Sare Salomon",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 19,
+   "A": {
+    "text": "Schoen Czesława, ulica Dolne Młyny, grunt.",
+    "owner": "Schoen Czesława",
+    "houses": [
+     {
+      "street": "Dolne Młyny",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Schoen Czesława, ulica Dolne Młyny, grunt.",
+    "owner": "Schoen Czesława",
+    "houses": [
+     {
+      "street": "Dolne Młyny",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 20,
+   "A": {
+    "text": "Siwek Katarzyna, ulica Dietlowska (366).",
+    "owner": "Siwek Katarzyna",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "",
+      "old_number": "366"
+     }
+    ]
+   },
+   "B": {
+    "text": "Siwek Katarzyna, ulica Dietlowska (366).",
+    "owner": "Siwek Katarzyna",
+    "houses": [
+     {
+      "street": "Dietlowska",
+      "number": "",
+      "old_number": "366"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 21,
+   "A": {
+    "text": "C. k. Skarb wojskowy na Wawelu (9).",
+    "owner": "C. k. Skarb wojskowy",
+    "houses": [
+     {
+      "street": "na Wawelu",
+      "number": "",
+      "old_number": "9"
+     }
+    ]
+   },
+   "B": {
+    "text": "C. k. Skarb wojskowy na Wawelu (9).",
+    "owner": "C. k. Skarb wojskowy",
+    "houses": [
+     {
+      "street": "Wawel",
+      "number": "",
+      "old_number": "9",
+      "note": "printed 'na Wawelu'"
+     }
+    ]
+   },
+   "status": "agree",
+   "agree_on": "text"
+  },
+  {
+   "scan": 168,
+   "pos": 22,
+   "A": {
+    "text": "Słomczyńska Agnieszka 1/2, ulica Długa 32 (16).",
+    "owner": "Słomczyńska Agnieszka 1/2",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "32",
+      "old_number": "16"
+     }
+    ]
+   },
+   "B": {
+    "text": "Słomczyńska Agnieszka 1/2, ulica Długa 32 (16).",
+    "owner": "Słomczyńska Agnieszka 1/2",
+    "houses": [
+     {
+      "street": "Długa",
+      "number": "32",
+      "old_number": "16"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 23,
+   "A": {
+    "text": "Starzeńska hr. Marya, ulica Karmelicka 42 (151).",
+    "owner": "Starzeńska hr. Marya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "42",
+      "old_number": "151"
+     }
+    ]
+   },
+   "B": {
+    "text": "Starzeńska hr. Marya, ulica Karmelicka 42 (151).",
+    "owner": "Starzeńska hr. Marya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "42",
+      "old_number": "151"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 24,
+   "A": {
+    "text": "Steinberg, ul. św. Gertrudy 17.",
+    "owner": "Steinberg",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "17",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Steinberg, ul. św. Gertrudy 17.",
+    "owner": "Steinberg",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "17",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 25,
+   "A": {
+    "text": "Steskal Anna, ulica św. Filipa (189).",
+    "owner": "Steskal Anna",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "",
+      "old_number": "189"
+     }
+    ]
+   },
+   "B": {
+    "text": "Steskal Anna, ulica św. Filipa (189).",
+    "owner": "Steskal Anna",
+    "houses": [
+     {
+      "street": "św. Filipa",
+      "number": "",
+      "old_number": "189"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 26,
+   "A": {
+    "text": "Stoeger Breindla, ulica Rybaki, grunt.",
+    "owner": "Stoeger Breindla",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Stoeger Breindla, ulica Rybaki, grunt.",
+    "owner": "Stoeger Breindla",
+    "houses": [
+     {
+      "street": "Rybaki",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 27,
+   "A": {
+    "text": "Struzik Tekla, ulica Wawrzeńca, grunt.",
+    "owner": "Struzik Tekla",
+    "houses": [
+     {
+      "street": "Wawrzeńca",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Struzik Tekla, ulica Wawrzeńca, grunt.",
+    "owner": "Struzik Tekla",
+    "houses": [
+     {
+      "street": "Wawrzeńca",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 28,
+   "A": {
+    "text": "Stypkowska Michalina, ulica Dolne Młyny 3 (72).",
+    "owner": "Stypkowska Michalina",
+    "houses": [
+     {
+      "street": "Dolne Młyny",
+      "number": "3",
+      "old_number": "72"
+     }
+    ]
+   },
+   "B": {
+    "text": "Stypkowska Michalina, ulica Dolne Młyny 3 (72).",
+    "owner": "Stypkowska Michalina",
+    "houses": [
+     {
+      "street": "Dolne Młyny",
+      "number": "3",
+      "old_number": "72"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 29,
+   "A": {
+    "text": "Szancer Zygmunt i Wiktorya, ulica Karmelicka, grunt.",
+    "owner": "Szancer Zygmunt i Wiktorya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Szancer Zygmunt i Wiktorya, ulica Karmelicka, grunt.",
+    "owner": "Szancer Zygmunt i Wiktorya",
+    "houses": [
+     {
+      "street": "Karmelicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 30,
+   "A": {
+    "text": "Terk Eleonora, ulica św. Gertrudy 3 (127).",
+    "owner": "Terk Eleonora",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "3",
+      "old_number": "127"
+     }
+    ]
+   },
+   "B": {
+    "text": "Terk Eleonora, ulica św. Gertrudy 3 (127).",
+    "owner": "Terk Eleonora",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "3",
+      "old_number": "127"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 31,
+   "A": {
+    "text": "Tęczyński Leon, ul. Pędzichów 23 (72).",
+    "owner": "Tęczyński Leon",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "23",
+      "old_number": "72"
+     }
+    ]
+   },
+   "B": {
+    "text": "Tęczyński Leon, ul. Pędzichów 23 (72).",
+    "owner": "Tęczyński Leon",
+    "houses": [
+     {
+      "street": "Pędzichów",
+      "number": "23",
+      "old_number": "72"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 32,
+   "A": {
+    "text": "Towarzystwo wzajemnych ubezpieczeń w Krakowie, ulica Krowoderska 2 (126).",
+    "owner": "Towarzystwo wzajemnych ubezpieczeń w Krakowie",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "2",
+      "old_number": "126"
+     }
+    ]
+   },
+   "B": {
+    "text": "Towarzystwo wzajemnych ubezpieczeń w Krakowie, ulica Krowoderska 2 (126).",
+    "owner": "Towarzystwo wzajemnych ubezpieczeń w Krakowie",
+    "houses": [
+     {
+      "street": "Krowoderska",
+      "number": "2",
+      "old_number": "126"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 33,
+   "A": {
+    "text": "Trembecki Adam, ulica Rakowicka, grunt.",
+    "owner": "Trembecki Adam",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Trembecki Adam, ulica Rakowicka, grunt.",
+    "owner": "Trembecki Adam",
+    "houses": [
+     {
+      "street": "Rakowicka",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 34,
+   "A": {
+    "text": "Tuchfeld Henryk i Elwina, ulica św. Gertrudy, grunt.",
+    "owner": "Tuchfeld Henryk i Elwina",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Tuchfeld Henryk i Elwina, ulica św. Gertrudy, grunt.",
+    "owner": "Tuchfeld Henryk i Elwina",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 35,
+   "A": {
+    "text": "Umińska Julia, ul. Kolejowa 16 (63).",
+    "owner": "Umińska Julia",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "16",
+      "old_number": "63"
+     }
+    ]
+   },
+   "B": {
+    "text": "Umińska Julia, ul. Kolejowa 16 (63).",
+    "owner": "Umińska Julia",
+    "houses": [
+     {
+      "street": "Kolejowa",
+      "number": "16",
+      "old_number": "63"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 36,
+   "A": {
+    "text": "Wabińska Agnieszka, ulica Szpitalna 5 (397).",
+    "owner": "Wabińska Agnieszka",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "5",
+      "old_number": "397"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wabińska Agnieszka, ulica Szpitalna 5 (397).",
+    "owner": "Wabińska Agnieszka",
+    "houses": [
+     {
+      "street": "Szpitalna",
+      "number": "5",
+      "old_number": "397"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 37,
+   "A": {
+    "text": "Węgłowska Urszula, ulica Smoleńsk (56).",
+    "owner": "Węgłowska Urszula",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "",
+      "old_number": "56"
+     }
+    ]
+   },
+   "B": {
+    "text": "Węgłowska Urszula, ulica Smoleńsk (56).",
+    "owner": "Węgłowska Urszula",
+    "houses": [
+     {
+      "street": "Smoleńsk",
+      "number": "",
+      "old_number": "56"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 38,
+   "A": {
+    "text": "Wolfgang Józef i Sara, ul. Agnieszki 1 (54).",
+    "owner": "Wolfgang Józef i Sara",
+    "houses": [
+     {
+      "street": "Agnieszki",
+      "number": "1",
+      "old_number": "54"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wolfgang Józef i Sara, ul. Agnieszki 1 (54).",
+    "owner": "Wolfgang Józef i Sara",
+    "houses": [
+     {
+      "street": "Agnieszki",
+      "number": "1",
+      "old_number": "54"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 168,
+   "pos": 39,
+   "A": {
+    "text": "Wołodkiewicz Władysław, ulica Pawia 1 (1).",
+    "owner": "Wołodkiewicz Władysław",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "1",
+      "old_number": "1"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wołodkiewicz Władysław, ulica Pawia 1 (1).",
+    "owner": "Wołodkiewicz Władysław",
+    "houses": [
+     {
+      "street": "Pawia",
+      "number": "1",
+      "old_number": "1"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 0,
+   "A": {
+    "text": "Wróbel Tomasz i Fr. ul. Floryańska 25 (355).",
+    "owner": "Wróbel Tomasz i Fr.",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "25",
+      "old_number": "355"
+     }
+    ]
+   },
+   "B": {
+    "text": "Wróbel Tomasz i Fr. ul. Floryańska 25 (355).",
+    "owner": "Wróbel Tomasz i Fr.",
+    "houses": [
+     {
+      "street": "Floryańska",
+      "number": "25",
+      "old_number": "355"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 1,
+   "A": {
+    "text": "Zgrom. PP. Augustyanek, ulica Piekarska (49).",
+    "owner": "Zgrom. PP. Augustyanek",
+    "houses": [
+     {
+      "street": "Piekarska",
+      "number": "",
+      "old_number": "49"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. PP. Augustyanek, ulica Piekarska (49).",
+    "owner": "Zgrom. PP. Augustyanek",
+    "houses": [
+     {
+      "street": "Piekarska",
+      "number": "",
+      "old_number": "49"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 2,
+   "A": {
+    "text": "Zgrom. PP. Prezentek klasztoru św. Jana, ulica Szlak.",
+    "owner": "Zgrom. PP. Prezentek klasztoru św. Jana",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Zgrom. PP. Prezentek klasztoru św. Jana, ulica Szlak.",
+    "owner": "Zgrom. PP. Prezentek klasztoru św. Jana",
+    "houses": [
+     {
+      "street": "Szlak",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 3,
+   "A": {
+    "text": "Zweig Bienem, ulica św. Sebastyana (124).",
+    "owner": "Zweig Bienem",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "124"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Bienem, ulica św. Sebastyana (124).",
+    "owner": "Zweig Bienem",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "124"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 4,
+   "A": {
+    "text": "Zweig Bienem i Breindla, ulica Zielona, grunt.",
+    "owner": "Zweig Bienem i Breindla",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Bienem i Breindla, ulica Zielona, grunt.",
+    "owner": "Zweig Bienem i Breindla",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 5,
+   "A": {
+    "text": "Zweig Breindla 1/2, ulica Zielona (124).",
+    "owner": "Zweig Breindla 1/2",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": "124"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Breindla 1/2, ulica Zielona (124).",
+    "owner": "Zweig Breindla 1/2",
+    "houses": [
+     {
+      "street": "Zielona",
+      "number": "",
+      "old_number": "124"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 6,
+   "A": {
+    "text": "Zweig Józef, ulica św. Sebastyana (125).",
+    "owner": "Zweig Józef",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "125"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Józef, ulica św. Sebastyana (125).",
+    "owner": "Zweig Józef",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "125"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 7,
+   "A": {
+    "text": "Zweig Józef i Ryfka, ul. św. Gertrudy, grunt.",
+    "owner": "Zweig Józef i Ryfka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": ""
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Józef i Ryfka, ul. św. Gertrudy, grunt.",
+    "owner": "Zweig Józef i Ryfka",
+    "houses": [
+     {
+      "street": "św. Gertrudy",
+      "number": "",
+      "old_number": "",
+      "note": "grunt (plot)"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 169,
+   "pos": 8,
+   "A": {
+    "text": "Zweig Józef i Ryfka, ulica św. Sebastyana (96).",
+    "owner": "Zweig Józef i Ryfka",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "96"
+     }
+    ]
+   },
+   "B": {
+    "text": "Zweig Józef i Ryfka, ulica św. Sebastyana (96).",
+    "owner": "Zweig Józef i Ryfka",
+    "houses": [
+     {
+      "street": "św. Sebastyana",
+      "number": "",
+      "old_number": "96"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 0,
+   "A": {
+    "text": "Ulica Kanonicza. Dz. I. | 16 | 116 | Raczyński Władysław daw. Raczyński August. | 110",
+    "owner": "Raczyński Władysław",
+    "previous_owner": "Raczyński August",
+    "wykaz": "110",
+    "houses": [
+     {
+      "street": "Kanonicza",
+      "number": "16",
+      "old_number": "116"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica Kanonicza. Dz. I. | 16 | 116 | Raczyński Władysław daw. Raczyński August. | 110",
+    "owner": "Raczyński Władysław",
+    "previous_owner": "Raczyński August",
+    "houses": [
+     {
+      "street": "Kanonicza",
+      "number": "16",
+      "old_number": "116",
+      "wykaz": "110"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 1,
+   "A": {
+    "text": "Ulica Bracka. Dz. I. | 11 | 161/2 | Ichheiser Dr. Michał daw. Pokutyńscy. | 153",
+    "owner": "Ichheiser Dr. Michał",
+    "previous_owner": "Pokutyńscy",
+    "wykaz": "153",
+    "houses": [
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "161/2"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica Bracka. Dz. I. | 11 | 161/2 | Ichheiser Dr. Michał daw. Pokutyńscy. | 153",
+    "owner": "Ichheiser Dr. Michał",
+    "previous_owner": "Pokutyńscy",
+    "houses": [
+     {
+      "street": "Bracka",
+      "number": "11",
+      "old_number": "161/2",
+      "wykaz": "153"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 2,
+   "A": {
+    "text": "Ulica Gołębia. Dz. I. | 8 | 170 | Retinger Helena daw. Darowscy. | 161",
+    "owner": "Retinger Helena",
+    "previous_owner": "Darowscy",
+    "wykaz": "161",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "8",
+      "old_number": "170"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica Gołębia. Dz. I. | 8 | 170 | Retinger Helena daw. Darowscy. | 161",
+    "owner": "Retinger Helena",
+    "previous_owner": "Darowscy",
+    "houses": [
+     {
+      "street": "Gołębia",
+      "number": "8",
+      "old_number": "170",
+      "wykaz": "161"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 3,
+   "A": {
+    "text": "Ulica św. Marka. Dz. I. | 32 | 517 | Gmina M. Krakowa. „Szkoła miejska żeńska.“ | 501",
+    "owner": "Gmina M. Krakowa",
+    "wykaz": "501",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "32",
+      "old_number": "517"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica św. Marka. Dz. I. | 32 | 517 | Gmina M. Krakowa. „Szkoła miejska żeńska.“ | 501",
+    "owner": "Gmina M. Krakowa",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "32",
+      "old_number": "517",
+      "wykaz": "501",
+      "note": "„Szkoła miejska żeńska.“"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 4,
+   "A": {
+    "text": "Ulica św. Marka. Dz. I. | 5 | 514 | Dom ubogich imienia Ludwika i Anny Helclów daw. Helcel Anna. | 498",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "previous_owner": "Helcel Anna",
+    "wykaz": "498",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "5",
+      "old_number": "514"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica św. Marka. Dz. I. | 5 | 514 | Dom ubogich imienia Ludwika i Anny Helclów daw. Helcel Anna. | 498",
+    "owner": "Dom ubogich imienia Ludwika i Anny Helclów",
+    "previous_owner": "Helcel Anna",
+    "houses": [
+     {
+      "street": "św. Marka",
+      "number": "5",
+      "old_number": "514",
+      "wykaz": "498"
+     }
+    ]
+   },
+   "status": "agree"
+  },
+  {
+   "scan": 170,
+   "pos": 5,
+   "A": {
+    "text": "Ulica św. Jana. Dz. I. | 5 | 305 | Goetz Albina daw. Chyba Fryderyk i Marya. | 292",
+    "owner": "Goetz Albina",
+    "previous_owner": "Chyba Fryderyk i Marya",
+    "wykaz": "292",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "5",
+      "old_number": "305"
+     }
+    ]
+   },
+   "B": {
+    "text": "Ulica św. Jana. Dz. I. | 5 | 305 | Goetz Albina daw. Chyba Fryderyk i Marya. | 292",
+    "owner": "Goetz Albina",
+    "previous_owner": "Chyba Fryderyk i Marya",
+    "houses": [
+     {
+      "street": "św. Jana",
+      "number": "5",
+      "old_number": "305",
+      "wykaz": "292"
      }
     ]
    },

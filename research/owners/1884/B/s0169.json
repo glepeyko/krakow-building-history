@@ -1,0 +1,12 @@
+{"scan": 169, "page_printed": "174", "reader": "B", "note": "Last page of the addendum (Dodatek). Running head prints '— 174 —' (not scan+1); page_printed follows the print. Nine entries, then a closing ornament; lower half blank (show-through from the facing page only).",
+ "rows": [
+  {"text": "Wróbel Tomasz i Fr. ul. Floryańska 25 (355).", "owner": "Wróbel Tomasz i Fr.", "houses": [{"street": "Floryańska", "number": "25", "old_number": "355"}]},
+  {"text": "Zgrom. PP. Augustyanek, ulica Piekarska (49).", "owner": "Zgrom. PP. Augustyanek", "houses": [{"street": "Piekarska", "number": "", "old_number": "49"}]},
+  {"text": "Zgrom. PP. Prezentek klasztoru św. Jana, ulica Szlak.", "owner": "Zgrom. PP. Prezentek klasztoru św. Jana", "houses": [{"street": "Szlak", "number": "", "old_number": ""}]},
+  {"text": "Zweig Bienem, ulica św. Sebastyana (124).", "owner": "Zweig Bienem", "houses": [{"street": "św. Sebastyana", "number": "", "old_number": "124"}]},
+  {"text": "Zweig Bienem i Breindla, ulica Zielona, grunt.", "owner": "Zweig Bienem i Breindla", "houses": [{"street": "Zielona", "number": "", "old_number": "", "note": "grunt (plot)"}]},
+  {"text": "Zweig Breindla 1/2, ulica Zielona (124).", "owner": "Zweig Breindla 1/2", "houses": [{"street": "Zielona", "number": "", "old_number": "124"}]},
+  {"text": "Zweig Józef, ulica św. Sebastyana (125).", "owner": "Zweig Józef", "houses": [{"street": "św. Sebastyana", "number": "", "old_number": "125"}]},
+  {"text": "Zweig Józef i Ryfka, ul. św. Gertrudy, grunt.", "owner": "Zweig Józef i Ryfka", "houses": [{"street": "św. Gertrudy", "number": "", "old_number": "", "note": "grunt (plot)"}]},
+  {"text": "Zweig Józef i Ryfka, ulica św. Sebastyana (96).", "owner": "Zweig Józef i Ryfka", "houses": [{"street": "św. Sebastyana", "number": "", "old_number": "96"}]}
+ ]}

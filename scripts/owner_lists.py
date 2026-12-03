@@ -179,6 +179,16 @@ def build():
                         "reads": r.get("reads", "A=B"),
                     })
                     st["written"] += 1
+        if book == "1884":
+            # The "Dodatek" (scans 166–170) lists owners omitted from the main list
+            # and ownership changes made while the book was printed: where a house
+            # is in the addendum, its main-list owner is outdated.
+            add = {(x["street"], x["number"]) for x in rows if x["batch"] == book and x["scan"] >= 166}
+            before = len(rows)
+            rows = [x for x in rows if not (x["batch"] == book and x["scan"] < 166
+                                            and (x["street"], x["number"]) in add)]
+            st["superseded_by_addendum"] = before - len(rows)
+            st["written"] -= st["superseded_by_addendum"]
         st["addresses"] = len({(x["street"], x["number"]) for x in rows if x["batch"] == book})
         prev = old.get("batches", {}).get(book, {})
         batches[book] = {

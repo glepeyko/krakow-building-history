@@ -1,0 +1,18 @@
+{"scan": 166, "page_printed": "171", "reader": "A", "note": "First page of the Dodatek (no printed page number on the scan; 171 inferred from 172 on scan 167; title 'DODATEK do alfabetycznego spisu właścicieli domów miasta Krakowa i przedmieść' and a note that it lists names omitted in the text, owners of newly built houses and ownership changes during printing).",
+ "rows": [
+  {"text": "Bank gal. dla handlu i przemysłu, w Krakowie, ulica Łobzowska 6 i 8 (89).", "owner": "Bank gal. dla handlu i przemysłu, w Krakowie", "houses": [{"street": "Łobzowska", "number": "6 i 8", "old_number": "89"}]},
+  {"text": "Birkner Dawid, ulica Szeroka 38 (213).", "owner": "Birkner Dawid", "houses": [{"street": "Szeroka", "number": "38", "old_number": "213"}]},
+  {"text": "Bogusz Konstanty, ulica Batorego, grunt.", "owner": "Bogusz Konstanty", "houses": [{"street": "Batorego", "number": "", "old_number": ""}]},
+  {"text": "Bóbr Michał, ulica Szlak 18 (172).", "owner": "Bóbr Michał", "houses": [{"street": "Szlak", "number": "18", "old_number": "172"}]},
+  {"text": "Chmurski Roman, ulica Smoleńsk 25 (66).", "owner": "Chmurski Roman", "houses": [{"street": "Smoleńsk", "number": "25", "old_number": "66"}]},
+  {"text": "Chranicki Augustyn i Wanda, ulica Batorego, grunt.", "owner": "Chranicki Augustyn i Wanda", "houses": [{"street": "Batorego", "number": "", "old_number": ""}]},
+  {"text": "Dallet Selig Berisz, ulica Stradomska 11 (18).", "owner": "Dallet Selig Berisz", "houses": [{"street": "Stradomska", "number": "11", "old_number": "18"}]},
+  {"text": "Dębicki hr. Ludwik Zygmunt i Honorata, ulica Wolska, Wenecya (139).", "owner": "Dębicki hr. Ludwik Zygmunt i Honorata", "houses": [{"street": "Wolska, Wenecya", "number": "", "old_number": "139"}]},
+  {"text": "Deiches Salomon, ulica Kopernika 18 (32).", "owner": "Deiches Salomon", "houses": [{"street": "Kopernika", "number": "18", "old_number": "32"}]},
+  {"text": "Dembitzer Dawid, ulica Sebastyana (74) i (75).", "owner": "Dembitzer Dawid", "houses": [{"street": "Sebastyana", "number": "", "old_number": "74"}, {"street": "Sebastyana", "number": "", "old_number": "75"}]},
+  {"text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica św. Marka 5 (514).", "owner": "Dom ubogich imienia Ludwika i Anny Helclów", "houses": [{"street": "św. Marka", "number": "5", "old_number": "514"}]},
+  {"text": "Dom ubogich imienia Ludwika i Anny Helclów, ulica Polna 25 (55).", "owner": "Dom ubogich imienia Ludwika i Anny Helclów", "houses": [{"street": "Polna", "number": "25", "old_number": "55"}]},
+  {"text": "Drozdowska Marya, ulica Pędzichów 17 (69).", "owner": "Drozdowska Marya", "houses": [{"street": "Pędzichów", "number": "17", "old_number": "69"}]},
+  {"text": "Eber Leib i Jetti, ulica Augustyańska, grunt.", "owner": "Eber Leib i Jetti", "houses": [{"street": "Augustyańska", "number": "", "old_number": ""}]},
+  {"text": "Eber Leib i Jetti, ulica Podgórska (373).", "owner": "Eber Leib i Jetti", "houses": [{"street": "Podgórska", "number": "", "old_number": "373"}]}
+ ]}

@@ -97,10 +97,16 @@ def compare(book):
             rec = {"scan": s, "pos": idx, "A": a, "B": b}
             if a is None or b is None:
                 rec["status"] = "only_one_read"
+            elif row_key(a) == row_key(b) and not has_doubt(a) and not has_doubt(b):
+                rec["status"] = "agree"
+            elif squash(a.get("text")) == squash(b.get("text")) and "?" not in (a.get("text", "") + b.get("text", "")):
+                # Same verbatim transcription, split into fields differently (or a
+                # "doubt" note about a misprint both readers saw): the page reading
+                # agrees; reader A's fields are used.
+                rec["status"] = "agree"
+                rec["agree_on"] = "text"
             elif has_doubt(a) or has_doubt(b):
                 rec["status"] = "doubt"
-            elif row_key(a) == row_key(b):
-                rec["status"] = "agree"
             else:
                 rec["status"] = "disagree"
             stats[rec["status"]] += 1
@@ -141,7 +147,9 @@ def settle(book):
                 for k in ("A", "B"):
                     if r[k] is not None and row_key(r[k]) == row_key(c["row"]):
                         pick, how = r[k], f"C={k}"
-        if pick is not None and not has_doubt(pick):
+        # A "doubt" note alone (a misprint both saw) is fine once C confirmed the
+        # reading; a "?" (unreadable character) never is.
+        if pick is not None and "?" not in json.dumps(pick.get("houses", []), ensure_ascii=False) + pick.get("owner", ""):
             agreed.append({**pick, "scan": r["scan"], "reads": how})
             s2["settled_by_C"] += 1
         else:

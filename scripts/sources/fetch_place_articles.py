@@ -36,6 +36,40 @@ def api(**params):
     raise RuntimeError("Wikipedia keeps answering 429")
 
 
+def page_html(title):
+    """Fallback when the API answers 429: the article page itself.
+    Returns {title, revid, text, categories} or None (404)."""
+    import html as htmlmod
+    import re
+    url = "https://pl.wikipedia.org/wiki/" + quote(title.replace(" ", "_"))
+    for attempt in range(5):
+        r = requests.get(url, headers=HEADERS, timeout=60)
+        if r.status_code == 429:
+            time.sleep(30 * (attempt + 1))
+            continue
+        if r.status_code == 404:
+            return None
+        r.raise_for_status()
+        h = r.text
+        rev = re.search(r'"wgRevisionId":(\d+)', h)
+        t = re.search(r'"wgPageName":"([^"]+)"', h)
+        cats = re.search(r'"wgCategories":\[([^\]]*)\]', h)
+        body = h.split('id="mw-content-text"', 1)[-1].split(">", 1)[-1]
+        body = body.split('id="catlinks"', 1)[0]
+        body = re.sub(r"(?s)<(script|style|table|sup)[^>]*>.*?</\1>", " ", body)
+        body = re.sub(r"(?s)<h[2-4][^>]*>(.*?)</h[2-4]>", lambda m: "\n\n== " + re.sub("<[^>]+>", "", m.group(1)) + " ==\n", body)
+        body = re.sub(r"</(p|li|dd)>", "\n", body)
+        text = htmlmod.unescape(re.sub(r"<[^>]+>", "", body))
+        text = re.sub(r"\[edytuj[^\]]*\]", "", text)
+        text = re.sub(r"[ \t]+", " ", text)
+        text = re.sub(r"\n\s*\n+", "\n\n", text).strip()
+        return {"title": json.loads('"' + t.group(1) + '"').replace("_", " ") if t else title,
+                "revid": int(rev.group(1)) if rev else None,
+                "categories": json.loads("[" + cats.group(1) + "]") if cats else [],
+                "text": text}
+    raise RuntimeError("Wikipedia keeps answering 429")
+
+
 def main():
     places = json.loads(PLACES.read_text(encoding="utf-8"))["places"]
     OUT.mkdir(parents=True, exist_ok=True)
@@ -44,19 +78,16 @@ def main():
         if out.exists() or not p.get("wikipedia"):
             continue
         title = p["wikipedia"]
-        j = api(action="query", prop="extracts|revisions", explaintext=1, redirects=1,
-                titles=title, rvprop="ids")
-        page = j["query"]["pages"][0]
-        if page.get("missing"):
+        page = page_html(title)
+        if page is None:
             print("MISSING", p["id"], title, file=sys.stderr)
             time.sleep(4)
             continue
-        revid = page["revisions"][0]["revid"]
-        t = page["title"]
+        t, revid = page["title"], page["revid"]
         rec = {"title": t, "url": "https://pl.wikipedia.org/wiki/" + quote(t.replace(" ", "_")),
                "revid": revid,
                "permalink": f"https://pl.wikipedia.org/w/index.php?title={quote(t.replace(' ', '_'))}&oldid={revid}",
-               "text": page.get("extract", "")}
+               "text": page["text"]}
         out.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
         print("ok", p["id"], t, len(rec["text"]))
         time.sleep(4)

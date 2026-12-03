@@ -1,0 +1,201 @@
+"""Street patrons by name (iteration 5, plan B5).
+
+For Kraków streets without a story whose name looks like "<first name(s)>
+<surname>" in the genitive ("Leona Petrażyckiego", "Księdza Stanisława
+Truszkowskiego"), generate nominative candidates ("Leon Petrażycki") and look
+them up among humans on Wikidata (exact Polish label or alias). A match is
+kept only when
+  * it is unique (or one candidate has 3× the sitelinks of the next),
+  * the person has a Polish connection (citizenship of a Polish state or a
+    state that ruled Polish lands, or born/died in Poland) or is world-famous
+    (≥ 60 sitelinks), and
+  * the person has a pl.wikipedia article.
+The result is a heuristic: data/research/street_patrons.json carries
+status "ai_draft_unverified" until the owner approves it (one checkbox per
+street in the review doc). Wikidata = CC0.
+
+    python scripts/sources/match_street_patrons.py
+"""
+import json
+import re
+import sys
+import time
+from datetime import date
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "data" / "research" / "street_patrons.json"
+SPARQL = "https://query.wikidata.org/sparql"
+HEADERS = {"User-Agent": "krakow-building-history/1.0 (research; static site)",
+           "Accept": "application/sparql-results+json"}
+
+TITLES = {"księdza": "ks.", "generała": "gen.", "kardynała": "kard.", "biskupa": "bp", "arcybiskupa": "abp",
+          "marszałka": "marsz.", "pułkownika": "płk", "profesora": "prof.", "doktora": "dr", "majora": "mjr",
+          "rotmistrza": "rtm.", "kapitana": "kpt.", "porucznika": "por.", "podpułkownika": "ppłk",
+          "hetmana": "hetm.", "admirała": "adm.", "doktor": "dr", "inżyniera": "inż.", "komandora": "kmdr",
+          "harcmistrza": "hm.", "brata": "br.", "siostry": "s.", "ojca": "o.", "matki": "m."}
+SKIP_FIRST = {"świętego", "świętej", "błogosławionego", "błogosławionej", "króla", "królowej", "papieża",
+              "osiedle", "aleja", "plac", "rondo", "most", "bulwar", "park", "skwer", "kopiec"}
+# States whose citizens count as a Polish connection.
+POLISH_STATES = {"Q36", "Q211274", "Q207272", "Q172107", "Q151624", "Q1649871", "Q28513", "Q131964",
+                 "Q34266", "Q27306", "Q43287", "Q154195", "Q156199", "Q1771194", "Q2264015", "Q7318"}
+
+
+def word_forms(w, last):
+    """Nominative candidates for one genitive word."""
+    lw = w
+    out = set()
+    rules = [
+        ("skiego", "ski"), ("ckiego", "cki"), ("dzkiego", "dzki"), ("ńskiego", "ński"),
+        ("iego", "i"), ("ego", "y"), ("ego", "i"),
+        ("skiej", "ska"), ("ckiej", "cka"), ("dzkiej", "dzka"), ("owej", "owa"), ("ej", "a"),
+        ("ii", "ia"), ("ji", "ja"), ("y", "a"), ("i", "a"), ("y", "o"), ("i", "o"),
+        ("ła", "eł"), ("ka", "ek"), ("ra", "er"), ("nia", "ń"), ("cia", "ć"), ("sia", "ś"), ("zia", "ź"),
+        ("dzia", "dź"), ("ca", "ec"), ("a", ""),
+    ]
+    for suf, rep in rules:
+        if lw.endswith(suf) and len(lw) > len(suf) + 1:
+            out.add(lw[: -len(suf)] + rep)
+    if not out:
+        out.add(lw)
+    return out
+
+
+def candidates(street):
+    words = street.replace("„", "").replace("”", "").split()
+    if len(words) < 2 or any(c.isdigit() for c in street):
+        return None, set()
+    title = ""
+    if words[0].lower() in SKIP_FIRST:
+        return None, set()
+    if words[0].lower() in TITLES:
+        title = TITLES[words[0].lower()]
+        words = words[1:]
+    if len(words) < 2 or len(words) > 4:
+        return None, set()
+    if not all(w[:1].isupper() for w in words):
+        return None, set()
+    # Hyphenated surnames: decline each part ("Sawy-Calińskiego" → "Sawa-Caliński").
+    forms = []
+    for i, w in enumerate(words):
+        parts = w.split("-")
+        pf = [word_forms(p, i == len(words) - 1) for p in parts]
+        combos = {""}
+        for f in pf:
+            combos = {(c + "-" if c else "") + x for c in combos for x in f}
+        forms.append(combos)
+    names = {""}
+    for f in forms:
+        names = {(n + " " if n else "") + x for n in names for x in f}
+    return title, {n for n in names if len(n) > 4}
+
+
+def sparql(query):
+    for attempt in range(6):
+        r = requests.post(SPARQL, data={"query": query}, headers=HEADERS, timeout=180)
+        if r.status_code in (429, 500, 502, 503, 504):
+            time.sleep(20 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        return r.json()["results"]["bindings"]
+    raise RuntimeError("SPARQL keeps failing")
+
+
+def lookup(names):
+    vals = " ".join(json.dumps(n, ensure_ascii=False) + "@pl" for n in names)
+    q = f"""
+SELECT ?name ?p ?pLabel ?pDescription ?links ?birth ?death ?art
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity/"); separator=",") AS ?cit)
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?pc), "entity/"); separator=",") AS ?pcs)
+WHERE {{
+  VALUES ?name {{ {vals} }}
+  {{ ?p rdfs:label ?name }} UNION {{ ?p skos:altLabel ?name }}
+  ?p wdt:P31 wd:Q5 ; wikibase:sitelinks ?links .
+  OPTIONAL {{ ?p wdt:P27 ?c }}
+  OPTIONAL {{ ?p (wdt:P19|wdt:P20)/wdt:P17 ?pc }}
+  OPTIONAL {{ ?p wdt:P569 ?b . BIND(YEAR(?b) AS ?birth) }}
+  OPTIONAL {{ ?p wdt:P570 ?d . BIND(YEAR(?d) AS ?death) }}
+  OPTIONAL {{ ?art schema:about ?p ; schema:isPartOf <https://pl.wikipedia.org/> }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "pl,en". }}
+}} GROUP BY ?name ?p ?pLabel ?pDescription ?links ?birth ?death ?art"""
+    out = {}
+    for b in sparql(q):
+        qid = b["p"]["value"].rsplit("/", 1)[1]
+        rec = out.setdefault(b["name"]["value"], {}).setdefault(qid, {
+            "wikidata": qid, "label": b.get("pLabel", {}).get("value", ""),
+            "description": b.get("pDescription", {}).get("value", ""),
+            "links": int(b["links"]["value"]), "birth": None, "death": None, "wikipedia": "",
+            "states": set()})
+        for k in ("birth", "death"):
+            if k in b and rec[k] is None:
+                rec[k] = int(float(b[k]["value"]))
+        if "art" in b:
+            rec["wikipedia"] = b["art"]["value"]
+        rec["states"] |= set(filter(None, b.get("cit", {}).get("value", "").split(",")))
+        rec["states"] |= set(filter(None, b.get("pcs", {}).get("value", "").split(",")))
+    return out
+
+
+def main():
+    nostory = json.loads(sys.argv[1] and Path(sys.argv[1]).read_text(encoding="utf-8")) if len(sys.argv) > 1 else None
+    if nostory is None:
+        streets = json.loads((ROOT / "data" / "streets.json").read_text(encoding="utf-8"))
+        nostory = []
+        for s in streets:
+            if "(gmina" in s["name"]:
+                continue
+            d = json.loads((ROOT / "data" / "streets" / f"{s['file']}.json").read_text(encoding="utf-8"))
+            st = d.get("story") or {}
+            if not any(st.get(k) for k in ("named_after", "names", "old_names", "wikipedia", "history")):
+                nostory.append([len(d.get("numbers", {})), s["name"]])
+    cand = {}
+    for n, street in nostory:
+        title, names = candidates(street)
+        if names:
+            cand[street] = (n, title, names)
+    allnames = sorted({x for _, _, ns in cand.values() for x in ns})
+    print(f"{len(cand)} streets look like person names; {len(allnames)} candidate names", flush=True)
+    found = {}
+    for i in range(0, len(allnames), 300):
+        found.update(lookup(allnames[i:i + 300]))
+        print(f"  looked up {min(i + 300, len(allnames))}/{len(allnames)}", flush=True)
+        time.sleep(2)
+    out, stats = [], {"streets_considered": len(cand), "matched": 0, "ambiguous": 0, "no_match": 0,
+                      "rejected_no_polish_link": 0, "rejected_no_plwiki": 0}
+    for street, (n, title, names) in sorted(cand.items()):
+        people = {}
+        for nm in names:
+            for qid, rec in found.get(nm, {}).items():
+                people[qid] = rec
+        if not people:
+            stats["no_match"] += 1
+            continue
+        ranked = sorted(people.values(), key=lambda r: -r["links"])
+        if len(ranked) > 1 and ranked[0]["links"] < 3 * max(1, ranked[1]["links"]):
+            stats["ambiguous"] += 1
+            continue
+        p = ranked[0]
+        if not p["wikipedia"]:
+            stats["rejected_no_plwiki"] += 1
+            continue
+        if not (p["states"] & POLISH_STATES) and p["links"] < 60:
+            stats["rejected_no_polish_link"] += 1
+            continue
+        stats["matched"] += 1
+        out.append({"street": street, "addresses": n, "wikidata": p["wikidata"], "label": p["label"],
+                    "description": p["description"], "birth": p["birth"], "death": p["death"],
+                    "wikipedia": p["wikipedia"], "title": title, "sitelinks": p["links"],
+                    "alternatives": [r["wikidata"] for r in ranked[1:4]],
+                    "method": "name-match", "status": "ai_draft_unverified",
+                    "matched_at": date.today().isoformat()})
+    stats["addresses_matched"] = sum(r["addresses"] for r in out)
+    OUT.write_text(json.dumps({"about": __doc__.strip().split("\n\n")[0] + " See the script docstring.",
+                               "stats": stats, "streets": out}, ensure_ascii=False, indent=1) + "\n",
+                   encoding="utf-8")
+    print(json.dumps(stats, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
