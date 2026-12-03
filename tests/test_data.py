@@ -201,3 +201,21 @@ class OwnerListsTests(unittest.TestCase):
                 self.assertIn(r["reads"], ("A=B", "C=A", "C=B"))
                 self.assertTrue(r["page_url"].startswith("https://"))
                 self.assertIn(str(r["scan"]), r["page_url"])
+
+
+class StreetPatronsTests(unittest.TestCase):
+    PATH = ROOT / "data" / "research" / "street_patrons.json"
+
+    @unittest.skipUnless(PATH.exists(), "no street patrons")
+    def test_status_and_fields(self):
+        d = json.loads(self.PATH.read_text(encoding="utf-8"))
+        streets = [s["street"] for s in d["streets"]]
+        self.assertEqual(len(streets), len(set(streets)))
+        for m in d["streets"]:
+            with self.subTest(street=m["street"]):
+                self.assertRegex(m["wikidata"], r"^Q\d+$")
+                self.assertIn(m["method"], ("name-match", "name-match-place"))
+                self.assertIn(m["status"], ("ai_draft_unverified", "verified"))
+                if m["status"] == "verified":
+                    self.assertEqual(m.get("approved_by"), "owner")
+                self.assertTrue(m["wikipedia"].startswith("https://pl.wikipedia.org/"))

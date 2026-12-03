@@ -24,6 +24,7 @@
     shardCache: new Map(),      // file -> Promise<street shard>
     activeIndex: -1,
     currentMatches: [],
+    places: {},                 // id -> district / former-village story (data/places.json)
   };
 
   const streetInput = document.getElementById("street-input");
@@ -41,10 +42,14 @@
   }
 
   async function loadData() {
+    const places = fetch("data/places.json")
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}));
     state.streets = await fetch("data/streets.json").then((r) => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json();
     });
+    state.places = await places;
   }
 
   function loadShard(file) {
@@ -280,18 +285,23 @@
     const patrons = st.named_after || [];
     if (patrons.length) {
       const people = patrons.filter((p) => p.person);
+      const byName = patrons.some((p) => (p.via || []).some((v) => v.startsWith("name-match")));
       const label = people.length === patrons.length
         ? (patrons.length > 1 ? "Patroni ulicy" : "Patron ulicy")
-        : people.length ? "Nazwa ulicy upamiętnia" : "Nazwa ulicy pochodzi od";
+        : people.length ? "Nazwa ulicy upamiętnia"
+          : byName ? "Nazwa ulicy nawiązuje do" : "Nazwa ulicy pochodzi od";
       const items = patrons.map((p) => {
         const name = p.wikipedia ? extLink(p.wikipedia, p.label) : esc(p.label);
         const years = p.years && !/\d{4}/.test(p.description || "") ? ` (${esc(p.years)})` : "";
         const desc = p.description ? ` — ${esc(p.description)}` : "";
-        (p.via || []).forEach((v) => sources.add(v === "osm" ? "OpenStreetMap (name:etymology)" : "Wikidane"));
-        sources.add("Wikidane");
+        (p.via || []).forEach((v) => sources.add(v === "osm" ? "OpenStreetMap (name:etymology)"
+          : v.startsWith("name-match") ? "Wikidane (dopasowanie po nazwie ulicy)" : "Wikidane"));
+        if (!(p.via || []).some((v) => v.startsWith("name-match"))) sources.add("Wikidane");
         return `${name}${years}${desc}`;
       });
-      parts.push(`<p>${esc(label)}: ${items.join("; ")}.</p>`);
+      const matchNote = byName && st.patron_status !== "verified"
+        ? ` <span class="ai-note">(dopasowanie po nazwie ulicy przygotowane automatycznie, niezweryfikowane)</span>` : "";
+      parts.push(`<p>${esc(label)}: ${items.join("; ")}.${matchNote}</p>`);
     }
 
     if (st.names && st.names.length) {
@@ -492,6 +502,37 @@
 
   // "Who lived here": residents and businesses recorded at this address in
   // an old address book; every name was checked on the page image.
+  // "Dzielnica i okolica": a short story of the dzielnica and of the former
+  // village / quarter nearest to the address in the same district.
+  function placeBlock(slot) {
+    if (!slot.district) return "";
+    const district = state.places[`dzielnica-${String(slot.district).padStart(2, "0")}`];
+    const village = slot.place ? state.places[slot.place] : null;
+    if (!district && !village) return "";
+    const refs = [];
+    const para = (story, heading) => {
+      const base = refs.length;
+      (story.sources || []).forEach((s) => refs.push(s));
+      const text = esc(story.text).replace(/\[(\d+(?:,\s*\d+)*)\]/g,
+        (m, nums) => `[${nums.split(",").map((n) => base + Number(n.trim())).join(", ")}]`);
+      return `<p><strong>${esc(heading)}.</strong> ${text}</p>`;
+    };
+    const parts = [];
+    if (district) parts.push(para(district, `Dzielnica ${district.name}`));
+    if (village && village.name !== (district && district.name)) parts.push(para(village, `W rejonie: ${village.name}`));
+    const unverified = [district, village].some((x) => x && x.status !== "verified");
+    const label = unverified
+      ? ` <span class="ai-note">(opis przygotowany przez AI na podstawie podanych źródeł, niezweryfikowany)</span>` : "";
+    const sources = refs.map((s) => `<li>${extLink(s.url, s.title)}</li>`).join("");
+    return `
+      <section class="residents place-story">
+        <h4>Dzielnica i okolica</h4>
+        ${parts.join("")}
+        <p class="source">„W rejonie” = najbliższa dawna wieś lub część miasta w tej samej dzielnicy (według OpenStreetMap).${label}</p>
+        <ol class="sources">${sources}</ol>
+      </section>`;
+  }
+
   // "Dawni właściciele": owners from old owner lists (1884, 1913), each row
   // read twice from the page image; numbered sources = the book pages.
   function ownersBlock(slot) {
@@ -662,6 +703,12 @@
     if (residents) {
       const wrap = document.createElement("div");
       wrap.innerHTML = residents;
+      resultsEl.appendChild(wrap.firstElementChild);
+    }
+    const place = placeBlock(slot);
+    if (place) {
+      const wrap = document.createElement("div");
+      wrap.innerHTML = place;
       resultsEl.appendChild(wrap.firstElementChild);
     }
     const near = nearbyBlock(slot, shard);

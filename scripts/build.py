@@ -306,6 +306,27 @@ def load_street_stories(index: StreetIndex):
         }.items() if v}
         if story.get("named_after") or story.get("names") or story.get("old_names") or story.get("wikipedia"):
             out[canonical] = story
+    # 3. Iteration 5: patrons matched by the street's name (scripts/sources/
+    #    match_street_patrons.py), only for streets with no patron yet; shown
+    #    with a note until the owner approves them (status per street).
+    sp = RESEARCH / "street_patrons.json"
+    if sp.exists():
+        for m in load_json(sp)["streets"]:
+            canonical = index.resolve(m["street"]) or m["street"]
+            story = out.get(canonical, {})
+            if story.get("named_after"):
+                stats["name_match_skipped_has_patron"] += 1
+                continue
+            years = ""
+            if m.get("birth") and m["birth"] > 0:
+                years = f'{m["birth"]}–{m["death"]}' if m.get("death") else f'ur. {m["birth"]}'
+            story["named_after"] = [{"wikidata": m["wikidata"], "label": m["label"],
+                                     "description": m.get("description", ""), "years": years,
+                                     "wikipedia": m.get("wikipedia", ""), "person": bool(m.get("person", True)),
+                                     "via": [m["method"]]}]
+            story["patron_status"] = m.get("status", "ai_draft_unverified")
+            out[canonical] = story
+            stats["name_match_" + m["method"]] += 1
     return out, stats
 
 
@@ -662,6 +683,44 @@ def merge_residents(streets):
         stats["addresses"] += 1
         stats["entries"] += len(rec["entries"])
     return stats
+
+# ---------------------------------------------------------------- district / village stories (iteration 5)
+def load_place_stories():
+    """data/research/places.json + research/places/verified/<id>.json →
+    (stories {id: {...}}, villages_by_district {n: [(lat, lon, id)]}, max_m).
+    Only verifier-checked, non-rejected texts are published; their status
+    stays "ai_draft_unverified" until the owner approves them."""
+    path = RESEARCH / "places.json"
+    if not path.exists():
+        return {}, {}, {}
+    meta = load_json(path)
+    vdir = ROOT / "research" / "places" / "verified"
+    stories, villages = {}, defaultdict(list)
+    for p in meta["places"]:
+        f = vdir / f"{p['id']}.json"
+        if not f.exists():
+            continue
+        v = load_json(f)
+        if v.get("verification", {}).get("verdict") == "rejected" or not v.get("text"):
+            continue
+        stories[p["id"]] = {"name": p["name"], "kind": p["kind"], "district": p["district"],
+                            "text": v["text"], "sources": v["sources"],
+                            "wikipedia": v.get("wikipedia", ""),
+                            "status": v.get("status", "ai_draft_unverified")}
+        if p["kind"] != "dzielnica" and "lat" in p:
+            villages[p["district"]].append((p["lat"], p["lon"], p["id"]))
+    return stories, villages, meta.get("max_m", {})
+
+
+def nearest_village(villages, max_m, district, lat, lon):
+    best = None
+    limit = max_m.get(str(district), max_m.get("default", 1500))
+    for vlat, vlon, vid in villages.get(district, []):
+        d = dist_m(lat, lon, vlat, vlon)
+        if d <= limit and (best is None or d < best[0]):
+            best = (d, vid)
+    return best[1] if best else None
+
 
 # ---------------------------------------------------------------- old owner lists (iteration 5)
 def merge_owner_lists(streets):
@@ -1052,6 +1111,7 @@ def main():
     nearby_counts = Counter()
     stories, story_stats = load_street_stories(index)
     history_stats = merge_street_history(stories, set(streets))
+    place_stories, villages, village_max = load_place_stories()
     for name, st in sorted(streets.items()):
         if not name:
             continue
@@ -1065,6 +1125,12 @@ def main():
                     if d:
                         slot["district"] = d["number"]
                         street_districts[d["number"]] += 1
+                        v = nearest_village(villages, village_max, d["number"], slot["lat"], slot["lon"])
+                        if v:
+                            slot["place"] = v
+                            district_stats["numbers_with_village_story"] += 1
+                        if f"dzielnica-{d['number']:02d}" in place_stories:
+                            district_stats["numbers_with_district_story"] += 1
                         district_stats["numbers_with_district"] += 1
                     else:
                         district_stats["numbers_outside"] += 1
@@ -1128,6 +1194,7 @@ def main():
         street_list.append({"name": name, "search": normalize(name), "file": slug, "entries": len(st["entries"])})
 
     (DATA / "streets.json").write_text(json.dumps(street_list, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (DATA / "places.json").write_text(json.dumps(place_stories, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     old = DATA / "buildings.json"
     if old.exists():
         old.unlink()
@@ -1271,6 +1338,8 @@ def write_report(records, wd_entries, osm, wd, wd_stats, gez_stats, street_list,
         f"| … with notable places within {NEARBY_RADIUS_M} m | {nearby_counts['with_nearby']} | {pct(nearby_counts['with_nearby'], numbers_total)} |",
         f"| … with none within {NEARBY_RADIUS_M} m but some within {NEARBY_FALLBACK_M} m (shown instead) | {nearby_counts['with_fallback']} | {pct(nearby_counts['with_fallback'], numbers_total)} |",
         f"| … with a district (dzielnica) | {ds['numbers_with_district']} | {pct(ds['numbers_with_district'], numbers_total)} |",
+        f"| … with a district story (\"Dzielnica\" paragraph) | {ds.get('numbers_with_district_story', 0)} | {pct(ds.get('numbers_with_district_story', 0), numbers_total)} |",
+        f"| … with a former-village / quarter paragraph (nearest in its district) | {ds.get('numbers_with_village_story', 0)} | {pct(ds.get('numbers_with_village_story', 0), numbers_total)} |",
         f"| … on a street with a street story (\"O ulicy\") | {numbers_story} | {pct(numbers_story, numbers_total)} |",
         f"| … with an AI-researched description (labelled until the owner approves it) | {numbers_ai} | {pct(numbers_ai, numbers_total)} |",
         f"| … with a house owner in 1884 (Nowolecki, double image read) | {extra['owners_stats'].get('addresses_1884', 0)} | {pct(extra['owners_stats'].get('addresses_1884', 0), numbers_total)} |",
