@@ -492,6 +492,35 @@
 
   // "Who lived here": residents and businesses recorded at this address in
   // an old address book; every name was checked on the page image.
+  // "Dawni właściciele": owners from old owner lists (1884, 1913), each row
+  // read twice from the page image; numbered sources = the book pages.
+  function ownersBlock(slot) {
+    const list = slot.owners;
+    if (!list || !list.length) return "";
+    const refs = [];
+    const refIndex = new Map();
+    const items = list.map((o) => {
+      const key = o.source.url;
+      if (!refIndex.has(key)) {
+        refs.push(o.source);
+        refIndex.set(key, refs.length);
+      }
+      const lc = o.old_number ? ` <span class="hint">(l. hip. ${esc(o.old_number)})</span>` : "";
+      return `<li><strong>${esc(o.year)}:</strong> ${esc(o.owner)}${lc} [${refIndex.get(key)}]</li>`;
+    }).join("");
+    const unverified = list.some((o) => o.status !== "verified");
+    const label = unverified
+      ? ` <span class="ai-note">(odczytane przez AI dwukrotnie z obrazu strony, niezweryfikowane)</span>` : "";
+    const sources = refs.map((s) => `<li>${extLink(s.url, s.title)}</li>`).join("");
+    return `
+      <section class="residents owners">
+        <h4>Dawni właściciele</h4>
+        <ul>${items}</ul>
+        <p class="source">Numer domu i nazwisko według spisu właścicieli z danego roku.${label}</p>
+        <ol class="sources">${sources}</ol>
+      </section>`;
+  }
+
   function residentsBlock(slot) {
     const r = slot.residents;
     if (!r || !r.entries || !r.entries.length) return "";
@@ -623,6 +652,12 @@
       resultsEl.appendChild(box);
     }
 
+    const owners = ownersBlock(slot);
+    if (owners) {
+      const wrap = document.createElement("div");
+      wrap.innerHTML = owners;
+      resultsEl.appendChild(wrap.firstElementChild);
+    }
     const residents = residentsBlock(slot);
     if (residents) {
       const wrap = document.createElement("div");

@@ -663,6 +663,45 @@ def merge_residents(streets):
         stats["entries"] += len(rec["entries"])
     return stats
 
+# ---------------------------------------------------------------- old owner lists (iteration 5)
+def merge_owner_lists(streets):
+    """data/research/owner_lists.json -> numbers[n]["owners"] = [{year, owner,
+    old_number, source{title, url}, status}], oldest first. Rows were read
+    twice from the page images (scripts/owner_reads.py, owner_lists.py);
+    status is per batch and only the owner sets "verified"."""
+    stats = Counter()
+    path = RESEARCH / "owner_lists.json"
+    if not path.exists():
+        return stats
+    data = load_json(path)
+    batches = data.get("batches", {})
+    per_batch = defaultdict(set)
+    for r in data["rows"]:
+        st = streets.get(r["street"])
+        if st is None or r["number"] not in st["numbers"]:
+            stats["unmatched"] += 1
+            continue
+        b = batches.get(r["batch"], {})
+        where = f"s. {r['page']} (skan {r['scan']})" if r.get("page") else f"skan {r['scan']}"
+        slot = st["numbers"][r["number"]]
+        slot.setdefault("owners", []).append({
+            "year": r["year"], "owner": r["owner"], "old_number": r.get("old_number", ""),
+            "printed": f"{r['street_printed']} {r['number_printed']}".strip(),
+            "source": {"title": f"{b.get('title', r['batch'])}, {where}", "url": r["page_url"]},
+            "status": b.get("status", "ai_draft_unverified"),
+        })
+        per_batch[r["batch"]].add((r["street"], r["number"]))
+        stats["rows"] += 1
+    for st in streets.values():
+        for slot in st["numbers"].values():
+            if slot.get("owners"):
+                slot["owners"].sort(key=lambda o: o["year"])
+    for k, v in per_batch.items():
+        stats[f"addresses_{k}"] = len(v)
+    stats["addresses"] = len(set().union(*per_batch.values())) if per_batch else 0
+    return stats
+
+
 # ---------------------------------------------------------------- same-named streets
 def split_outside_streets(osm, district_index, municipality_index):
     """Streets whose name exists both in Kraków and in a neighbouring gmina
@@ -962,6 +1001,7 @@ def main():
 
     # ---- "Who lived here": residents/businesses from old address books
     residents_stats = merge_residents(streets)
+    owners_stats = merge_owner_lists(streets)
 
     # ---- AI drafts (labelled, unverified) merged into their entries
     drafts = load_ai_drafts()
@@ -1092,7 +1132,7 @@ def main():
     if old.exists():
         old.unlink()
 
-    extra = {"residents_stats": residents_stats, "gap_stats": gap_stats, "split_stats": split_stats, "history_stats": history_stats,
+    extra = {"residents_stats": residents_stats, "owners_stats": owners_stats, "gap_stats": gap_stats, "split_stats": split_stats, "history_stats": history_stats,
              "nid_entries": len(nid_entries), "photo_count": photo_count, "nid_stats": nid_stats, "stories": stories, "story_stats": story_stats, "district_stats": district_stats,
              "draft_stats": draft_stats, "street_list": street_list}
     write_report(records, wd_entries + nid_entries, osm, wd, wd_stats, gez_stats, street_list, nearby_counts, streets, extra)
@@ -1233,6 +1273,8 @@ def write_report(records, wd_entries, osm, wd, wd_stats, gez_stats, street_list,
         f"| … with a district (dzielnica) | {ds['numbers_with_district']} | {pct(ds['numbers_with_district'], numbers_total)} |",
         f"| … on a street with a street story (\"O ulicy\") | {numbers_story} | {pct(numbers_story, numbers_total)} |",
         f"| … with an AI-researched description (labelled until the owner approves it) | {numbers_ai} | {pct(numbers_ai, numbers_total)} |",
+        f"| … with a house owner in 1884 (Nowolecki, double image read) | {extra['owners_stats'].get('addresses_1884', 0)} | {pct(extra['owners_stats'].get('addresses_1884', 0), numbers_total)} |",
+        f"| … with a house owner in 1913 (address book, double image read) | {extra['owners_stats'].get('addresses_1913', 0)} | {pct(extra['owners_stats'].get('addresses_1913', 0), numbers_total)} |",
         f"| … with a historian-sourced text (cites a page of the historians' library) | {numbers_hist} | {pct(numbers_hist, numbers_total)} |",
         "",
         "## Streets (\"O ulicy\")",

@@ -177,3 +177,27 @@ class PolonaLinkTests(unittest.TestCase):
         for s in lib["sources"] if isinstance(lib, dict) else lib:
             if s["route"] == "polona":
                 self.assertIn("?page={scan}", s["page_url"], s["id"])
+
+
+class OwnerListsTests(unittest.TestCase):
+    """data/research/owner_lists.json (iteration 5): rows from two agreeing
+    image reads; approval per batch by the owner only."""
+    PATH = ROOT / "data" / "research" / "owner_lists.json"
+
+    @unittest.skipUnless(PATH.exists(), "no owner lists yet")
+    def test_batches_and_rows(self):
+        d = json.loads(self.PATH.read_text(encoding="utf-8"))
+        for name, b in d["batches"].items():
+            with self.subTest(batch=name):
+                self.assertIn(b["status"], ("ai_draft_unverified", "verified"))
+                if b["status"] == "verified":
+                    self.assertEqual(b.get("approved_by"), "owner")
+                    self.assertTrue(b.get("approved_at"))
+        for r in d["rows"]:
+            with self.subTest(row=(r["street"], r["number"], r["owner"])):
+                self.assertIn(r["batch"], d["batches"])
+                self.assertTrue(r["owner"].strip())
+                self.assertNotIn("?", r["owner"] + r["number"] + r.get("old_number", ""))
+                self.assertIn(r["reads"], ("A=B", "C=A", "C=B"))
+                self.assertTrue(r["page_url"].startswith("https://"))
+                self.assertIn(str(r["scan"]), r["page_url"])
